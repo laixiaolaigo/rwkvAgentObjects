@@ -1,5 +1,26 @@
 [
   {
+    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
+    "owner": "Alic-Li",
+    "name": "rwkv_lightning_cuda",
+    "category": "inference",
+    "summary": {
+      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
+      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-11-26T07:30:26Z",
+    "stars": 13,
+    "watchers": 0,
+    "forks": 3,
+    "language": "C++",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
     "owner": "cgisky1980",
     "name": "rwkv-rsv",
@@ -8,7 +29,7 @@
       "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
       "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-11-20T22:00:13Z",
+    "lastUpdated": "2026-11-24T20:41:31Z",
     "stars": 4,
     "watchers": 0,
     "forks": 0,
@@ -18,6 +39,27 @@
     "projectType": {
       "en": "Quantization and compression",
       "zh": "量化与压缩"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/btlqql/sglang-rwkv7",
+    "owner": "btlqql",
+    "name": "sglang-rwkv7",
+    "category": "inference",
+    "summary": {
+      "en": "Independent SGLang distribution focused on production-grade RWKV-7 serving, recurrent state caching, speculative decoding, quantization, and broad GPU support.",
+      "zh": "sglang-rwkv7 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-11-23T06:50:17Z",
+    "stars": 1,
+    "watchers": 0,
+    "forks": 0,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "sourcePage": 2,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
     }
   },
   {
@@ -39,27 +81,6 @@
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
-    "owner": "Alic-Li",
-    "name": "rwkv_lightning_cuda",
-    "category": "inference",
-    "summary": {
-      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
-      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-11-18T07:35:10Z",
-    "stars": 13,
-    "watchers": 0,
-    "forks": 3,
-    "language": "C++",
-    "license": null,
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
     }
   },
   {
@@ -99,27 +120,6 @@
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 5,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/btlqql/sglang-rwkv7",
-    "owner": "btlqql",
-    "name": "sglang-rwkv7",
-    "category": "inference",
-    "summary": {
-      "en": "Independent SGLang distribution focused on production-grade RWKV-7 serving, recurrent state caching, speculative decoding, quantization, and broad GPU support.",
-      "zh": "sglang-rwkv7 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-11-16T05:45:29Z",
-    "stars": 1,
-    "watchers": 0,
-    "forks": 0,
-    "language": "Python",
-    "license": "Apache-2.0",
-    "sourcePage": 2,
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
@@ -261,9 +261,9 @@
       "zh": "MagicWX 是面向 RWKV 用户的易用应用或开箱即用工具。"
     },
     "lastUpdated": "2026-11-09T07:39:46Z",
-    "stars": 864,
+    "stars": 866,
     "watchers": 24,
-    "forks": 363,
+    "forks": 365,
     "language": "Kotlin",
     "license": "MIT",
     "sourcePage": 1,
@@ -303,9 +303,9 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14787,
-    "watchers": 137,
-    "forks": 1027,
+    "stars": 14795,
+    "watchers": 136,
+    "forks": 1029,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 1,
@@ -345,9 +345,9 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6503,
+    "stars": 6505,
     "watchers": 47,
-    "forks": 595,
+    "forks": 598,
     "language": "TypeScript",
     "license": "MIT",
     "sourcePage": 1,
@@ -366,7 +366,7 @@
       "zh": "RWKV-X 提供 RWKV 模型训练、微调或架构实验工具。"
     },
     "lastUpdated": "2026-10-29T15:04:59Z",
-    "stars": 61,
+    "stars": 60,
     "watchers": 1,
     "forks": 3,
     "language": "Python",
@@ -597,7 +597,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4469,
+    "stars": 4475,
     "watchers": 37,
     "forks": 616,
     "language": "Jupyter Notebook",
@@ -954,7 +954,7 @@
       "zh": "rwkv-hf-kernels 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
     "lastUpdated": "2026-08-02T12:24:36Z",
-    "stars": 3,
+    "stars": 2,
     "watchers": 0,
     "forks": 0,
     "language": "Python",
@@ -1038,7 +1038,7 @@
       "zh": "用于本地运行 RWKV 语言模型的参考聊天与推理实现。"
     },
     "lastUpdated": "2026-07-19T19:09:29Z",
-    "stars": 9483,
+    "stars": 9478,
     "watchers": 91,
     "forks": 685,
     "language": "Python",
@@ -1416,7 +1416,7 @@
       "zh": "RWKV-LM-V7 提供 RWKV 模型训练、微调或架构实验工具。"
     },
     "lastUpdated": "2026-05-13T05:58:21Z",
-    "stars": 64,
+    "stars": 63,
     "watchers": 0,
     "forks": 14,
     "language": "HIP",
@@ -1668,9 +1668,9 @@
       "zh": "可在 iOS 与 macOS 离线运行 RWKV 等本地语言模型的应用。"
     },
     "lastUpdated": "2026-01-30T20:52:36Z",
-    "stars": 2081,
+    "stars": 2084,
     "watchers": 26,
-    "forks": 188,
+    "forks": 190,
     "language": "C",
     "license": "MIT",
     "sourcePage": 1,
@@ -1752,7 +1752,7 @@
       "zh": "面向多模态任务的 RWKV 视觉扩展，包含模型代码、训练方案与评测。"
     },
     "lastUpdated": "2026-01-13T08:13:18Z",
-    "stars": 248,
+    "stars": 247,
     "watchers": 6,
     "forks": 19,
     "language": "Python",
@@ -2151,7 +2151,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3944,
+    "stars": 3949,
     "watchers": 51,
     "forks": 568,
     "language": "Python",
@@ -2298,7 +2298,7 @@
       "zh": "支持 INT4、INT5、INT8 与 FP16 的 RWKV 量化 CPU 推理运行时。"
     },
     "lastUpdated": "2025-03-23T05:04:42Z",
-    "stars": 1589,
+    "stars": 1591,
     "watchers": 23,
     "forks": 130,
     "language": "C++",
@@ -2487,9 +2487,9 @@
       "zh": "支持知识库、多模型后端与私有化部署的本地优先大模型应用平台。"
     },
     "lastUpdated": "2025-01-23T12:55:35Z",
-    "stars": 6139,
+    "stars": 6137,
     "watchers": 77,
-    "forks": 781,
+    "forks": 780,
     "language": "JavaScript",
     "license": "AGPL-3.0",
     "sourcePage": 6,
