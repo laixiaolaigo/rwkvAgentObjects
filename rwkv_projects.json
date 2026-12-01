@@ -1,26 +1,5 @@
 [
   {
-    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
-    "owner": "Alic-Li",
-    "name": "rwkv_lightning_cuda",
-    "category": "inference",
-    "summary": {
-      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
-      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-11-26T07:30:26Z",
-    "stars": 13,
-    "watchers": 0,
-    "forks": 3,
-    "language": "C++",
-    "license": null,
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
-    }
-  },
-  {
     "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
     "owner": "cgisky1980",
     "name": "rwkv-rsv",
@@ -29,7 +8,7 @@
       "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
       "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-11-24T20:41:31Z",
+    "lastUpdated": "2026-11-30T22:11:49Z",
     "stars": 4,
     "watchers": 0,
     "forks": 0,
@@ -42,6 +21,27 @@
     }
   },
   {
+    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
+    "owner": "Alic-Li",
+    "name": "rwkv_lightning_cuda",
+    "category": "inference",
+    "summary": {
+      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
+      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-11-30T07:37:34Z",
+    "stars": 15,
+    "watchers": 0,
+    "forks": 3,
+    "language": "C++",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/btlqql/sglang-rwkv7",
     "owner": "btlqql",
     "name": "sglang-rwkv7",
@@ -50,7 +50,7 @@
       "en": "Independent SGLang distribution focused on production-grade RWKV-7 serving, recurrent state caching, speculative decoding, quantization, and broad GPU support.",
       "zh": "sglang-rwkv7 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-11-23T06:50:17Z",
+    "lastUpdated": "2026-11-30T07:23:09Z",
     "stars": 1,
     "watchers": 0,
     "forks": 0,
@@ -71,13 +71,55 @@
       "en": "Training and fine-tuning utilities for adapting RWKV models.",
       "zh": "用于适配 RWKV 模型的训练与微调工具。"
     },
-    "lastUpdated": "2026-11-20T18:23:25Z",
+    "lastUpdated": "2026-11-28T03:32:05Z",
     "stars": 3,
     "watchers": 0,
     "forks": 0,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 4,
+    "projectType": {
+      "en": "Training and fine-tuning",
+      "zh": "训练与微调"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/aierwiki/rwkvserve",
+    "owner": "aierwiki",
+    "name": "rwkvserve",
+    "category": "inference",
+    "summary": {
+      "en": "High-performance RWKV serving framework with continuous batching and an OpenAI-compatible API.",
+      "zh": "支持连续批处理与 OpenAI 兼容 API 的高性能 RWKV 推理服务框架。"
+    },
+    "lastUpdated": "2026-11-28T03:32:05Z",
+    "stars": 1,
+    "watchers": 0,
+    "forks": 0,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "sourcePage": 5,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/TimeMobius/RWKV-Megatron",
+    "owner": "TimeMobius",
+    "name": "RWKV-Megatron",
+    "category": "training",
+    "summary": {
+      "en": "Distributed RWKV-6/7 training framework built on NVIDIA Megatron-Core.",
+      "zh": "基于 NVIDIA Megatron-Core 的 RWKV-6/7 分布式训练框架。"
+    },
+    "lastUpdated": "2026-11-27T02:15:45Z",
+    "stars": 52,
+    "watchers": 0,
+    "forks": 0,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "sourcePage": 2,
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
@@ -93,7 +135,7 @@
       "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
     },
     "lastUpdated": "2026-11-17T14:54:05Z",
-    "stars": 5,
+    "stars": 6,
     "watchers": 0,
     "forks": 2,
     "language": "Python",
@@ -102,27 +144,6 @@
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/aierwiki/rwkvserve",
-    "owner": "aierwiki",
-    "name": "rwkvserve",
-    "category": "inference",
-    "summary": {
-      "en": "High-performance RWKV serving framework with continuous batching and an OpenAI-compatible API.",
-      "zh": "支持连续批处理与 OpenAI 兼容 API 的高性能 RWKV 推理服务框架。"
-    },
-    "lastUpdated": "2026-11-16T15:33:45Z",
-    "stars": 1,
-    "watchers": 0,
-    "forks": 0,
-    "language": "Python",
-    "license": "Apache-2.0",
-    "sourcePage": 5,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
     }
   },
   {
@@ -156,7 +177,7 @@
       "zh": "面向 Android、iOS、Windows、macOS 与 Linux 的跨平台、本地优先 RWKV 聊天应用。"
     },
     "lastUpdated": "2026-11-14T10:36:43Z",
-    "stars": 136,
+    "stars": 137,
     "watchers": 3,
     "forks": 15,
     "language": "Dart",
@@ -177,7 +198,7 @@
       "zh": "集成 GPT-SoVITS 语音对话的 RWKV 角色扮演应用。"
     },
     "lastUpdated": "2026-11-12T12:58:19Z",
-    "stars": 30,
+    "stars": 29,
     "watchers": 1,
     "forks": 2,
     "language": "Python",
@@ -207,27 +228,6 @@
     "projectType": {
       "en": "RWKV utility",
       "zh": "RWKV 工具"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/TimeMobius/RWKV-Megatron",
-    "owner": "TimeMobius",
-    "name": "RWKV-Megatron",
-    "category": "training",
-    "summary": {
-      "en": "Distributed RWKV-6/7 training framework built on NVIDIA Megatron-Core.",
-      "zh": "基于 NVIDIA Megatron-Core 的 RWKV-6/7 分布式训练框架。"
-    },
-    "lastUpdated": "2026-11-12T06:36:38Z",
-    "stars": 52,
-    "watchers": 0,
-    "forks": 0,
-    "language": "Python",
-    "license": "Apache-2.0",
-    "sourcePage": 2,
-    "projectType": {
-      "en": "Training and fine-tuning",
-      "zh": "训练与微调"
     }
   },
   {
@@ -261,9 +261,9 @@
       "zh": "MagicWX 是面向 RWKV 用户的易用应用或开箱即用工具。"
     },
     "lastUpdated": "2026-11-09T07:39:46Z",
-    "stars": 866,
+    "stars": 867,
     "watchers": 24,
-    "forks": 365,
+    "forks": 364,
     "language": "Kotlin",
     "license": "MIT",
     "sourcePage": 1,
@@ -305,7 +305,7 @@
     "lastUpdated": "2026-11-04T10:19:05Z",
     "stars": 14795,
     "watchers": 136,
-    "forks": 1029,
+    "forks": 1028,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 1,
@@ -345,9 +345,9 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6505,
+    "stars": 6506,
     "watchers": 47,
-    "forks": 598,
+    "forks": 596,
     "language": "TypeScript",
     "license": "MIT",
     "sourcePage": 1,
@@ -597,9 +597,9 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4475,
+    "stars": 4480,
     "watchers": 37,
-    "forks": 616,
+    "forks": 615,
     "language": "Jupyter Notebook",
     "license": "NOASSERTION",
     "sourcePage": 1,
@@ -681,7 +681,7 @@
       "zh": "Albatross 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
     "lastUpdated": "2026-09-10T07:53:33Z",
-    "stars": 135,
+    "stars": 136,
     "watchers": 1,
     "forks": 29,
     "language": "Cuda",
@@ -1038,9 +1038,9 @@
       "zh": "用于本地运行 RWKV 语言模型的参考聊天与推理实现。"
     },
     "lastUpdated": "2026-07-19T19:09:29Z",
-    "stars": 9478,
+    "stars": 9476,
     "watchers": 91,
-    "forks": 685,
+    "forks": 684,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 1,
@@ -1416,9 +1416,9 @@
       "zh": "RWKV-LM-V7 提供 RWKV 模型训练、微调或架构实验工具。"
     },
     "lastUpdated": "2026-05-13T05:58:21Z",
-    "stars": 63,
+    "stars": 64,
     "watchers": 0,
-    "forks": 14,
+    "forks": 15,
     "language": "HIP",
     "license": "Apache-2.0",
     "sourcePage": 3,
@@ -1668,7 +1668,7 @@
       "zh": "可在 iOS 与 macOS 离线运行 RWKV 等本地语言模型的应用。"
     },
     "lastUpdated": "2026-01-30T20:52:36Z",
-    "stars": 2084,
+    "stars": 2083,
     "watchers": 26,
     "forks": 190,
     "language": "C",
@@ -1689,9 +1689,9 @@
       "zh": "Mini_RWKV_7 提供 RWKV 模型训练、微调或架构实验工具。"
     },
     "lastUpdated": "2026-01-26T05:27:16Z",
-    "stars": 95,
+    "stars": 96,
     "watchers": 1,
-    "forks": 11,
+    "forks": 10,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 4,
@@ -2151,9 +2151,9 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3949,
+    "stars": 3948,
     "watchers": 51,
-    "forks": 568,
+    "forks": 565,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 6,
@@ -2298,7 +2298,7 @@
       "zh": "支持 INT4、INT5、INT8 与 FP16 的 RWKV 量化 CPU 推理运行时。"
     },
     "lastUpdated": "2025-03-23T05:04:42Z",
-    "stars": 1591,
+    "stars": 1592,
     "watchers": 23,
     "forks": 130,
     "language": "C++",
@@ -2361,9 +2361,9 @@
       "zh": "基于 Gradio 的 RWKV 角色扮演 Web 界面。"
     },
     "lastUpdated": "2025-03-05T08:27:48Z",
-    "stars": 251,
+    "stars": 249,
     "watchers": 7,
-    "forks": 27,
+    "forks": 26,
     "language": "Python",
     "license": "GPL-3.0",
     "sourcePage": 6,
@@ -2487,7 +2487,7 @@
       "zh": "支持知识库、多模型后端与私有化部署的本地优先大模型应用平台。"
     },
     "lastUpdated": "2025-01-23T12:55:35Z",
-    "stars": 6137,
+    "stars": 6132,
     "watchers": 77,
     "forks": 780,
     "language": "JavaScript",
@@ -2781,7 +2781,7 @@
       "zh": "AltaeraAI 是面向 RWKV 用户的易用应用或开箱即用工具。"
     },
     "lastUpdated": "2024-06-21T11:52:04Z",
-    "stars": 44,
+    "stars": 45,
     "watchers": 3,
     "forks": 2,
     "language": "Shell",
@@ -3033,8 +3033,8 @@
       "zh": "shady.ai 是面向 RWKV 用户的易用应用或开箱即用工具。"
     },
     "lastUpdated": "2024-02-12T21:28:29Z",
-    "stars": 147,
-    "watchers": 12,
+    "stars": 145,
+    "watchers": 10,
     "forks": 15,
     "language": "Dart",
     "license": "AGPL-3.0",
