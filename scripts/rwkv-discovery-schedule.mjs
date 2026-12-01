@@ -8,7 +8,7 @@ export function discoveryDue(lastCompletedAt, now = new Date()) {
   const previous = Date.parse(lastCompletedAt);
   if (!Number.isFinite(previous)) throw new Error("Invalid discovery completion date");
   // Count UTC calendar days so a slightly delayed Actions run does not skip a day.
-  return Math.floor(now.getTime() / 86400000) - Math.floor(previous / 86400000) >= 5;
+  return Math.floor(now.getTime() / 86400000) - Math.floor(previous / 86400000) >= 1;
 }
 
 async function main() {

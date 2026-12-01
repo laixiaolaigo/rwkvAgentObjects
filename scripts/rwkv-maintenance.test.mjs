@@ -26,12 +26,13 @@ const repository = {
   stargazers_count: 4, subscribers_count: 2, forks_count: 1,
 };
 
-test("five-day cadence survives month/year boundaries and scheduler delays", () => {
+test("daily cadence survives month/year boundaries and scheduler delays", () => {
   assert.equal(discoveryDue(null), true);
-  assert.equal(discoveryDue("2026-10-29T03:20:00Z", new Date("2026-11-02T03:17:00Z")), false);
-  assert.equal(discoveryDue("2026-10-29T03:20:00Z", new Date("2026-11-03T03:17:00Z")), true);
-  assert.equal(discoveryDue("2026-12-29T03:17:00Z", new Date("2027-01-03T03:17:00Z")), true);
-  assert.equal(discoveryDue("2028-02-26T03:17:00Z", new Date("2028-03-02T03:17:00Z")), true);
+  assert.equal(discoveryDue("2026-11-01T03:20:00Z", new Date("2026-11-01T23:59:59Z")), false);
+  assert.equal(discoveryDue("2026-11-01T03:20:00Z", new Date("2026-11-02T03:17:00Z")), true);
+  assert.equal(discoveryDue("2026-10-31T03:20:00Z", new Date("2026-11-01T03:17:00Z")), true);
+  assert.equal(discoveryDue("2026-12-31T03:17:00Z", new Date("2027-01-01T03:17:00Z")), true);
+  assert.equal(discoveryDue("2028-02-29T03:17:00Z", new Date("2028-03-01T03:17:00Z")), true);
   assert.equal(discoveryDue("2026-11-09T03:17:00Z", new Date("2026-11-08T03:17:00Z")), false);
   assert.throws(() => discoveryDue("invalid"));
 });

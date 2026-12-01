@@ -7,7 +7,6 @@ on:
       - master
   workflow_dispatch:
   schedule:
-    # Daily probe; maintenance runs only after five UTC calendar days.
     - cron: "17 3 * * *"
 
 permissions:
@@ -31,7 +30,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check five-day maintenance interval
+      - name: Check daily maintenance interval
         id: schedule
         run: node scripts/rwkv-discovery-schedule.mjs
 
