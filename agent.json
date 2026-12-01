@@ -1,5 +1,92 @@
 ﻿[
     {
+        "创建用户名": "Nice0o0",
+        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
+        "GitHub地址": "https://github.com/Nice0o0/dsh-RWKV-Mount",
+        "项目名称": "dsh-RWKV-Mount",
+        "创建时间": "2026-11-28T17:16:45Z",
+        "最后更新时间": "2026-12-01T02:31:05Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 1,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "DeepSeek Harness host plugin for per-request RWKV-7 state/adapter mounting with base-model capability routing",
+            "zh": "DeepSeek Harness 宿主插件，用于 RWKV-7 请求级 state/adapter 挂载与基模能力路由"
+        },
+        "介绍": {
+            "en": "dsh-rwkv-mount integrates RWKV-7 state/adapter dynamic mounting into DeepSeek Harness. Each user message is first routed by the bare base model against a capability catalog, the selected state_id/adapter_id is mounted for that request, and the original prompt is then executed by the mounted model. It ships pretrained adapters/state files for a 2.9B model and a JSON capability-card configuration.",
+            "zh": "dsh-rwkv-mount 把 RWKV-7 的 state/adapter 动态挂载接入 DeepSeek Harness。每条用户消息先由裸基模依据能力卡片清单进行路由，按请求挂载选中的 state_id/adapter_id，再由挂载后的模型执行原始 prompt。项目随附针对 2.9B 模型的预训练 adapter/state 文件与 JSON 能力卡片配置。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents a three-stage flow per user message: routing by the bare base model via a mount_capability call, request-level mounting of state_id/adapter_id, and execution of the original prompt by the mounted model leading to a tool loop or final answer. The README also notes re-routing triggers (first, explicit, topic-shift, mount-unavailable, filler, retry) and that parallel tool calls are unsupported. Detailed loop internals beyond this description are not documented.",
+            "zh": "README 记录了每条用户消息的三段流程：裸基模通过 mount_capability 调用完成路由，请求级挂载 state_id/adapter_id，挂载后的模型执行原始 prompt 并进入工具循环或给出终答。README 还说明了重路由触发条件（first、explicit、topic-shift、mount-unavailable、filler、retry），并注明不支持并行工具调用。除此之外更细的循环内部实现未文档化。"
+        },
+        "主要能力": {
+            "en": [
+                "Capability-based routing where the bare base model selects which capability to mount",
+                "Per-request state/adapter hot-mounting on the same loaded base model without restart",
+                "Three mounting modes: automatic routing, fixed mounting in settings, and per-message @mount/@state/@adapter overrides",
+                "JSON capability cards as configuration with pre-mount validation against server-side ids",
+                "Built-in trajectory viewer in an RWKV tab showing routing choice, actual mount, and raw bytes sent to the model",
+                "Ships pretrained adapters/state (neko persona, SVG, Markdown tables) for RWKV-7 2.9B"
+            ],
+            "zh": [
+                "按能力路由：由裸基模自行判断该挂载哪个能力",
+                "请求级 state/adapter 热挂载，同一已加载基模无需重启即可切换",
+                "三种挂载方式：自动路由、设置中固定挂载、按消息用 @mount/@state/@adapter 临时覆盖",
+                "以 JSON 能力卡片作为配置，挂载前对服务端 id 做校验",
+                "会话顶部 RWKV 标签页内置轨迹查看器，显示路由选择、实际挂载与模型收到的原始字节",
+                "随附 RWKV-7 2.9B 的预训练 adapter/state（猫娘人格、SVG、Markdown 表格）"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Only one state and one adapter can be mounted at a time; the server API is single-valued",
+                "State/adapter registrations are cleared when the backend restarts and must be re-uploaded",
+                "State weight provenance cannot be validated by the server; wrong state degrades output silently",
+                "Adapters are tied to the 2.9B base model; other base models are rejected via base_fingerprint",
+                "2.9B semantic understanding is limited",
+                "Parallel tool calls are not supported",
+                "Images/attachments become [image]/[file] placeholders",
+                "Training requires a base model of the same precision as the original weights; quantized base models support inference only",
+                "Benchmark numbers reported have wide error margins (~±7%) and prompt sensitivity"
+            ],
+            "zh": [
+                "一次只能挂载一个 state 和一个 adapter，服务端接口为单值",
+                "服务重启后 state/adapter 清空，需要重新上传",
+                "服务端无法校验 state 的权重来源，挂错只会导致输出变差而不报错",
+                "adapter 仅适配 2.9B 基模，其他基模会因 base_fingerprint 被拒绝",
+                "2.9B 的语义理解有限",
+                "不支持并行工具调用",
+                "图片/附件会变成 [image]/[file] 占位符",
+                "训练需要与原权重同精度的基模，量化基模仅支持推理",
+                "基准数字误差约 ±7% 且对 prompt 敏感"
+            ]
+        },
+        "支持平台": {
+            "en": "DeepSeek Harness desktop application plugin, requiring an rwkv_lightning_cuda backend server (CUDA release) serving RWKV-7",
+            "zh": "DeepSeek Harness 桌面端插件，需要运行 rwkv_lightning_cuda 后端服务（CUDA 版本）来提供 RWKV-7"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
+            ],
+            "zh": [
+                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "README clearly identifies the project as a host plugin for DeepSeek Harness that mounts RWKV state/adapters per request, routes by base-model capability selection, and executes the original prompt in a tool loop, matching RWKV Agent host-integrated plugin scope.",
+            "zh": "README 明确说明项目是 DeepSeek Harness 的宿主插件，按请求挂载 RWKV state/adapter，由基模选择能力完成路由，并在工具循环中执行原始 prompt，符合 RWKV Agent 宿主集成插件的范围。"
+        }
+    },
+    {
         "创建用户名": "Fantasia-Infinity",
         "用户头像": "https://avatars.githubusercontent.com/u/26381546?v=4",
         "GitHub地址": "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning",
