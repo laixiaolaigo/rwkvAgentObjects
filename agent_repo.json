@@ -1,10 +1,26 @@
 [
   {
-    "projectName": "nexus",
-    "repositoryUrl": "https://github.com/krfenz/nexus",
-    "lastUpdated": "2026-12-02T13:49:35Z",
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-04T03:16:00Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-RWKV-Mount",
+    "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
+    "lastUpdated": "2026-12-04T01:18:15Z",
     "stars": 1,
     "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-04T00:27:51Z",
+    "stars": 3,
+    "forks": 2,
     "watchers": 0
   },
   {
@@ -16,19 +32,11 @@
     "watchers": 0
   },
   {
-    "projectName": "dsh-RWKV-Mount",
-    "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
-    "lastUpdated": "2026-12-02T09:54:05Z",
+    "projectName": "nexus",
+    "repositoryUrl": "https://github.com/krfenz/nexus",
+    "lastUpdated": "2026-12-02T13:49:35Z",
     "stars": 1,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-01T19:25:17Z",
-    "stars": 5,
-    "forks": 2,
     "watchers": 0
   },
   {
@@ -56,14 +64,6 @@
     "watchers": 1
   },
   {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-11-28T06:23:09Z",
-    "stars": 3,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
     "projectName": "RWKV-SearchReader",
     "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
     "lastUpdated": "2026-11-19T04:03:34Z",
@@ -83,7 +83,7 @@
     "projectName": "RWKV-Agent",
     "repositoryUrl": "https://github.com/No-22-Github/RWKV-Agent",
     "lastUpdated": "2026-11-03T09:25:19Z",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "watchers": 0
   },

@@ -1,161 +1,73 @@
 ﻿[
     {
-        "创建用户名": "krfenz",
-        "用户头像": "https://avatars.githubusercontent.com/u/195314070?v=4",
-        "GitHub地址": "https://github.com/krfenz/nexus",
-        "项目名称": "nexus",
-        "创建时间": "2026-12-02T13:48:54Z",
-        "最后更新时间": "2026-12-02T13:49:35Z",
-        "主要语言": "Python",
+        "创建用户名": "cgisky1980",
+        "作者备注": {
+            "en": "Ai00-X ecosystem maintainer",
+            "zh": "Ai00-X生态维护者"
+        },
+        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
+        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
+        "项目名称": "ai00-x-client",
+        "创建时间": "2026-08-12T06:11:04Z",
+        "最后更新时间": "2026-12-04T03:16:00Z",
+        "主要语言": "Rust",
         "许可证": "MIT",
-        "Stars": 1,
+        "Stars": 5,
         "Watch": 0,
-        "Fork": 0,
+        "Fork": 2,
         "项目类型": {
-            "en": "Research prototype stateful agent architecture / framework with an RWKV-7 backbone option",
-            "zh": "研究原型的有状态 Agent 架构/框架，提供 RWKV-7 骨干网络选项"
+            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
+            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
         },
         "介绍": {
-            "en": "NEXUS is a stateful agent architecture combining SSM backbones (Mamba-2, RWKV-7, xLSTM), Titans-style neural memory, a JEPA world model, liquid dynamics and hyperdimensional computing, with a machine-verified causal-recurrence contract between batched and stepwise execution. The README openly states it is a research prototype whose recurrent core is verified but whose end-to-end RL on the bundled calibration task is not yet competitive.",
-            "zh": "NEXUS 是一个有状态 Agent 架构，结合 SSM 骨干网络（Mamba-2、RWKV-7、xLSTM）、Titans 风格神经记忆、JEPA 世界模型、液体动力学和超维计算，并具备批量与逐步执行之间的机器验证因果递归契约。README 明确说明其为研究原型：递归核心已验证，但在自带校准任务上的端到端强化学习尚不具竞争力。"
+            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
+            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
         },
         "Agent循环判断": {
-            "en": "The README documents a per-timestep loop where sensor observations feed a backbone with explicit dynamic state, combine with neural memory, liquid and HDC modules to produce a policy/value output, and are trained with PPO plus a world-model trainer and curriculum. Detailed control-flow and orchestration logic are only referenced to docs/ARCHITECTURE.md and are not fully described in the README.",
-            "zh": "README 记录了逐步循环：传感器观测送入带显式动态状态的骨干网络，与神经记忆、液体和 HDC 模块组合产生策略/价值输出，并通过 PPO 以及世界模型训练器和课程学习进行训练。具体控制流与编排逻辑仅指向 docs/ARCHITECTURE.md，README 未完整描述。"
+            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
+            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
         },
         "主要能力": {
             "en": [
-                "Three interchangeable backbones (Mamba-2, RWKV-7, xLSTM) threading persistent state explicitly",
-                "Causal equivalence between batched and stepwise execution, locked by regression tests",
-                "Titans-style test-time read/write neural memory and hyperdimensional bind/bundle/permute operations",
-                "JEPA world model with EMA target encoder and latent prediction",
-                "Liquid dynamics cells (LTC, CfC, NCP)",
-                "Tanh-squashed Gaussian policy head and value head",
-                "PPO training, world-model trainer, curriculum and logging",
-                "Built-in environments: point_reach, navigation_2d, block_stack, procedural; MuJoCo, Gymnasium and Habitat wrappers",
-                "Exact checkpoint round-trip and a verification/regression test suite"
+                "Personal assistant with long-term memory",
+                "Autonomous coding Agent with read/edit/run/verify workflows",
+                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
+                "Custom Agents defined with Markdown",
+                "RWKV local inference with remote-model fallback",
+                "Skills, MCP, desktop companion, and remote access"
             ],
             "zh": [
-                "三种可互换骨干网络（Mamba-2、RWKV-7、xLSTM），显式传递持久状态",
-                "批量与逐步执行之间的因果等价性，由回归测试锁定",
-                "Titans 风格测试时读/写神经记忆，以及超维 bind/bundle/permute 运算",
-                "带 EMA 目标编码器和潜在预测的 JEPA 世界模型",
-                "液体动力学单元（LTC、CfC、NCP）",
-                "Tanh 压缩高斯策略头与价值头",
-                "PPO 训练、世界模型训练器、课程学习与日志",
-                "内置环境：point_reach、navigation_2d、block_stack、procedural；以及 MuJoCo、Gymnasium 和 Habitat 封装",
-                "精确的检查点往返与验证/回归测试套件"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Self-described research prototype",
-                "PPO on the bundled point_reach calibration task does not beat a do-nothing policy",
-                "A supervised policy head on the same features reaches oracle performance, so the open gap is RL optimisation over a stateful policy",
-                "Requires Python ≥ 3.10 and PyTorch ≥ 2.3"
-            ],
-            "zh": [
-                "自称研究原型",
-                "在自带 point_reach 校准任务上，PPO 无法击败不做任何动作的策略",
-                "在相同特征上训练的监督策略头可达到 oracle 性能，因此未解决的是有状态策略上的强化学习优化问题",
-                "需要 Python ≥ 3.10 与 PyTorch ≥ 2.3"
+                "带长时记忆的个人助理",
+                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
+                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
+                "通过Markdown定义自定义Agent",
+                "RWKV本地推理与远程模型回退",
+                "Skills、MCP、桌面伴侣和远程访问"
             ]
         },
         "支持平台": {
-            "en": "Python/PyTorch library; environment integrations documented for MuJoCo, Gymnasium and Habitat. No deployment targets beyond these are documented.",
-            "zh": "Python/PyTorch 库；记录了 MuJoCo、Gymnasium 和 Habitat 环境集成。未记录除此之外的部署目标。"
+            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
+            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
         },
         "信息来源": {
             "en": [
-                "https://github.com/krfenz/nexus/blob/564db1937d192871ca1b39c002b442416b3442f3/README.md"
+                "GitHub repository metadata",
+                "Project README",
+                "Repository Agent and runtime architecture"
             ],
             "zh": [
-                "https://github.com/krfenz/nexus/blob/564db1937d192871ca1b39c002b442416b3442f3/README.md"
+                "GitHub仓库元数据",
+                "项目README",
+                "仓库中的Agent与运行时架构"
             ]
         },
         "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
+            "en": "Strict Agent",
+            "zh": "严格Agent"
         },
         "分类依据": {
-            "en": "The README describes an agent-oriented framework with policy/value heads, persistent recurrent state, memory modules, environments and PPO training, with RWKV-7 as one of its interchangeable backbones. Inclusion is based on documented purpose and capabilities, not source-code or runtime verification.",
-            "zh": "README 描述了一个面向 Agent 的框架，包含策略/价值头、持久递归状态、记忆模块、环境与 PPO 训练，并将 RWKV-7 作为可互换骨干网络之一。收录依据为文档所述用途与能力，而非源码或运行时验证。"
-        }
-    },
-    {
-        "创建用户名": "Fantasia-Infinity",
-        "用户头像": "https://avatars.githubusercontent.com/u/26381546?v=4",
-        "GitHub地址": "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning",
-        "项目名称": "RWKV-AgenticLearning",
-        "创建时间": "2026-11-05T21:56:04Z",
-        "最后更新时间": "2026-12-03T00:29:21Z",
-        "许可证": "Apache-2.0",
-        "Stars": 0,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "RWKV agentic SFT/RL research and multi-turn tool evaluation",
-            "zh": "RWKV Agent SFT/RL研究与多轮工具评测"
-        },
-        "介绍": {
-            "en": "Reproducible research on RWKV-7 G1l-1.5B, covering tool-call SFT, multi-turn calculator-tool experiments, DAPO RLVR, and critic-based SAO. Publishes training recipes, data builders, evaluation scripts, result JSONs, and ecosystem audits.",
-            "zh": "围绕RWKV-7 G1l-1.5B开展可复现研究，涵盖工具调用SFT、多轮计算器工具实验、DAPO RLVR和基于critic的SAO，公开训练配方、数据构建脚本、评测代码、结果JSON及生态审计。"
-        },
-        "Agent循环判断": {
-            "en": "The GSM8K-calc evaluator generates model responses across multiple turns, parses and executes calc calls, and appends tool observations to the conversation before the next generation. This is a research tool-use loop with a turn budget.",
-            "zh": "GSM8K-calc评测器支持多轮模型生成，解析并执行calc调用，再将工具观测追加到对话供下一轮生成使用，形成带轮数预算的研究型工具调用闭环。"
-        },
-        "主要能力": {
-            "en": [
-                "Tool-call SFT data construction and evaluation",
-                "Multi-turn calculator-tool rollout and evaluation",
-                "Reproducible DAPO and SAO training recipes",
-                "Published experiment results and RWKV ecosystem audits"
-            ],
-            "zh": [
-                "工具调用SFT数据构建与评测",
-                "多轮计算器工具轨迹生成与评测",
-                "可复现的DAPO与SAO训练配方",
-                "公开实验结果与RWKV生态审计"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Experiments are paused; trained checkpoints and logs remain on the cluster and are not public",
-                "Multi-turn tool RL underperforms the SFT baseline in the reported experiments",
-                "Held-out tool tasks reuse the training task generators with a new seed",
-                "Training depends on skyrl-rwkv, compatible RWKV weights, and substantial GPU resources"
-            ],
-            "zh": [
-                "实验已暂停，训练检查点和日志保留在集群，未公开发布",
-                "已报告的多轮工具RL实验效果低于SFT基线",
-                "工具留出集复用训练任务生成器，仅更换随机种子",
-                "训练依赖skyrl-rwkv、兼容RWKV权重及较多GPU资源"
-            ]
-        },
-        "支持平台": {
-            "en": "Python and shell scripts; training recipes use skyrl-rwkv and 2×NVIDIA A100-40GB, with Slurm templates",
-            "zh": "Python与Shell脚本；训练配方使用skyrl-rwkv和2张NVIDIA A100-40GB，提供Slurm模板"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/README.md",
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/tools/eval_gsm8k_calc.py",
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/recipes/README.md"
-            ],
-            "zh": [
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/README.md",
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/tools/eval_gsm8k_calc.py",
-                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/recipes/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Research Agent and evaluation",
-            "zh": "研究型Agent与评测"
-        },
-        "分类依据": {
-            "en": "Includes an implemented multi-turn model/tool/observation loop, reproducible SFT/RL recipes, and published results, verified through source review.",
-            "zh": "已实现多轮模型生成、工具执行与观测反馈闭环，并公开SFT/RL配方及实验结果，已通过源码核验。"
+            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
+            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
         }
     },
     {
@@ -164,7 +76,7 @@
         "GitHub地址": "https://github.com/Nice0o0/dsh-RWKV-Mount",
         "项目名称": "dsh-RWKV-Mount",
         "创建时间": "2026-11-28T17:16:45Z",
-        "最后更新时间": "2026-12-02T09:54:05Z",
+        "最后更新时间": "2026-12-04T01:18:15Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 1,
@@ -246,65 +158,81 @@
         }
     },
     {
-        "创建用户名": "cgisky1980",
-        "作者备注": {
-            "en": "Ai00-X ecosystem maintainer",
-            "zh": "Ai00-X生态维护者"
-        },
-        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
-        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
-        "项目名称": "ai00-x-client",
-        "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-01T19:25:17Z",
-        "主要语言": "Rust",
+        "创建用户名": "No-22-Github",
+        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
+        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+        "项目名称": "dsh-rwkv-plugin",
+        "创建时间": "2026-11-03T11:41:16Z",
+        "最后更新时间": "2026-12-04T00:27:51Z",
+        "主要语言": "TypeScript",
         "许可证": "MIT",
-        "Stars": 5,
+        "Stars": 3,
         "Watch": 0,
         "Fork": 2,
         "项目类型": {
-            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
-            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
+            "en": "RWKV Agent plugin for DeepSeek Harness",
+            "zh": "DeepSeek Harness的RWKV Agent插件"
         },
         "介绍": {
-            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
-            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
+            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
+            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
         },
         "Agent循环判断": {
-            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
-            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
+            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
+            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
         },
         "主要能力": {
             "en": [
-                "Personal assistant with long-term memory",
-                "Autonomous coding Agent with read/edit/run/verify workflows",
-                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
-                "Custom Agents defined with Markdown",
-                "RWKV local inference with remote-model fallback",
-                "Skills, MCP, desktop companion, and remote access"
+                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
+                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
+                "rwkv_lightning CUDA and iRWKV continuation backends",
+                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
+                "Settings UI for models, initial states, sampling, and guard policies",
+                "Raw prompt and model-output traces in the RWKV conversation tab"
             ],
             "zh": [
-                "带长时记忆的个人助理",
-                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
-                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
-                "通过Markdown定义自定义Agent",
-                "RWKV本地推理与远程模型回退",
-                "Skills、MCP、桌面伴侣和远程访问"
+                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
+                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
+                "rwkv_lightning CUDA与iRWKV续写后端",
+                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
+                "通过设置页管理模型、初始state、采样和兜底策略",
+                "在会话RWKV标签页查看提示词原文和模型原始输出"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Requires DeepSeek Harness and a configured RWKV inference service",
+                "Only one tool call per step; parallel tool calls are not supported",
+                "No context compression; long conversations can exhaust the context window",
+                "Text-only input; images and file attachments become placeholders"
+            ],
+            "zh": [
+                "依赖DeepSeek Harness及已配置的RWKV推理服务",
+                "每步只调用一个工具，不支持并行工具调用",
+                "没有上下文压缩，长会话可能撑满上下文窗口",
+                "仅支持文字输入，图片和文件附件会转换为占位符"
             ]
         },
         "支持平台": {
-            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
-            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
+            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
+            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
         },
+        "关联项目": [
+            "https://github.com/deepseek-ai/deepseek-harness",
+            "https://github.com/No-22-Github/RWKV-Agent"
+        ],
         "信息来源": {
             "en": [
-                "GitHub repository metadata",
-                "Project README",
-                "Repository Agent and runtime architecture"
+                "GitHub repository page and push activity",
+                "Project README and INSTALL.md",
+                "docs/how-it-works.md",
+                "src/index.ts, package.json, and LICENSE"
             ],
             "zh": [
-                "GitHub仓库元数据",
-                "项目README",
-                "仓库中的Agent与运行时架构"
+                "GitHub仓库页面与推送活动",
+                "项目README和INSTALL.md",
+                "docs/how-it-works.md工作原理文档",
+                "src/index.ts、package.json和LICENSE"
             ]
         },
         "分类结论": {
@@ -312,8 +240,167 @@
             "zh": "严格Agent"
         },
         "分类依据": {
-            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
-            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
+            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
+            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
+        }
+    },
+    {
+        "创建用户名": "Fantasia-Infinity",
+        "用户头像": "https://avatars.githubusercontent.com/u/26381546?v=4",
+        "GitHub地址": "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning",
+        "项目名称": "RWKV-AgenticLearning",
+        "创建时间": "2026-11-05T21:56:04Z",
+        "最后更新时间": "2026-12-03T00:29:21Z",
+        "许可证": "Apache-2.0",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV agentic SFT/RL research and multi-turn tool evaluation",
+            "zh": "RWKV Agent SFT/RL研究与多轮工具评测"
+        },
+        "介绍": {
+            "en": "Reproducible research on RWKV-7 G1l-1.5B, covering tool-call SFT, multi-turn calculator-tool experiments, DAPO RLVR, and critic-based SAO. Publishes training recipes, data builders, evaluation scripts, result JSONs, and ecosystem audits.",
+            "zh": "围绕RWKV-7 G1l-1.5B开展可复现研究，涵盖工具调用SFT、多轮计算器工具实验、DAPO RLVR和基于critic的SAO，公开训练配方、数据构建脚本、评测代码、结果JSON及生态审计。"
+        },
+        "Agent循环判断": {
+            "en": "The GSM8K-calc evaluator generates model responses across multiple turns, parses and executes calc calls, and appends tool observations to the conversation before the next generation. This is a research tool-use loop with a turn budget.",
+            "zh": "GSM8K-calc评测器支持多轮模型生成，解析并执行calc调用，再将工具观测追加到对话供下一轮生成使用，形成带轮数预算的研究型工具调用闭环。"
+        },
+        "主要能力": {
+            "en": [
+                "Tool-call SFT data construction and evaluation",
+                "Multi-turn calculator-tool rollout and evaluation",
+                "Reproducible DAPO and SAO training recipes",
+                "Published experiment results and RWKV ecosystem audits"
+            ],
+            "zh": [
+                "工具调用SFT数据构建与评测",
+                "多轮计算器工具轨迹生成与评测",
+                "可复现的DAPO与SAO训练配方",
+                "公开实验结果与RWKV生态审计"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Experiments are paused; trained checkpoints and logs remain on the cluster and are not public",
+                "Multi-turn tool RL underperforms the SFT baseline in the reported experiments",
+                "Held-out tool tasks reuse the training task generators with a new seed",
+                "Training depends on skyrl-rwkv, compatible RWKV weights, and substantial GPU resources"
+            ],
+            "zh": [
+                "实验已暂停，训练检查点和日志保留在集群，未公开发布",
+                "已报告的多轮工具RL实验效果低于SFT基线",
+                "工具留出集复用训练任务生成器，仅更换随机种子",
+                "训练依赖skyrl-rwkv、兼容RWKV权重及较多GPU资源"
+            ]
+        },
+        "支持平台": {
+            "en": "Python and shell scripts; training recipes use skyrl-rwkv and 2×NVIDIA A100-40GB, with Slurm templates",
+            "zh": "Python与Shell脚本；训练配方使用skyrl-rwkv和2张NVIDIA A100-40GB，提供Slurm模板"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/README.md",
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/tools/eval_gsm8k_calc.py",
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/recipes/README.md"
+            ],
+            "zh": [
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/README.md",
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/tools/eval_gsm8k_calc.py",
+                "https://github.com/Fantasia-Infinity/RWKV-AgenticLearning/blob/d8b55ce5fbbf6cf0f84cbfebd13a463346db0f9c/recipes/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Research Agent and evaluation",
+            "zh": "研究型Agent与评测"
+        },
+        "分类依据": {
+            "en": "Includes an implemented multi-turn model/tool/observation loop, reproducible SFT/RL recipes, and published results, verified through source review.",
+            "zh": "已实现多轮模型生成、工具执行与观测反馈闭环，并公开SFT/RL配方及实验结果，已通过源码核验。"
+        }
+    },
+    {
+        "创建用户名": "krfenz",
+        "用户头像": "https://avatars.githubusercontent.com/u/195314070?v=4",
+        "GitHub地址": "https://github.com/krfenz/nexus",
+        "项目名称": "nexus",
+        "创建时间": "2026-12-02T13:48:54Z",
+        "最后更新时间": "2026-12-02T13:49:35Z",
+        "主要语言": "Python",
+        "许可证": "MIT",
+        "Stars": 1,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "Research prototype stateful agent architecture / framework with an RWKV-7 backbone option",
+            "zh": "研究原型的有状态 Agent 架构/框架，提供 RWKV-7 骨干网络选项"
+        },
+        "介绍": {
+            "en": "NEXUS is a stateful agent architecture combining SSM backbones (Mamba-2, RWKV-7, xLSTM), Titans-style neural memory, a JEPA world model, liquid dynamics and hyperdimensional computing, with a machine-verified causal-recurrence contract between batched and stepwise execution. The README openly states it is a research prototype whose recurrent core is verified but whose end-to-end RL on the bundled calibration task is not yet competitive.",
+            "zh": "NEXUS 是一个有状态 Agent 架构，结合 SSM 骨干网络（Mamba-2、RWKV-7、xLSTM）、Titans 风格神经记忆、JEPA 世界模型、液体动力学和超维计算，并具备批量与逐步执行之间的机器验证因果递归契约。README 明确说明其为研究原型：递归核心已验证，但在自带校准任务上的端到端强化学习尚不具竞争力。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents a per-timestep loop where sensor observations feed a backbone with explicit dynamic state, combine with neural memory, liquid and HDC modules to produce a policy/value output, and are trained with PPO plus a world-model trainer and curriculum. Detailed control-flow and orchestration logic are only referenced to docs/ARCHITECTURE.md and are not fully described in the README.",
+            "zh": "README 记录了逐步循环：传感器观测送入带显式动态状态的骨干网络，与神经记忆、液体和 HDC 模块组合产生策略/价值输出，并通过 PPO 以及世界模型训练器和课程学习进行训练。具体控制流与编排逻辑仅指向 docs/ARCHITECTURE.md，README 未完整描述。"
+        },
+        "主要能力": {
+            "en": [
+                "Three interchangeable backbones (Mamba-2, RWKV-7, xLSTM) threading persistent state explicitly",
+                "Causal equivalence between batched and stepwise execution, locked by regression tests",
+                "Titans-style test-time read/write neural memory and hyperdimensional bind/bundle/permute operations",
+                "JEPA world model with EMA target encoder and latent prediction",
+                "Liquid dynamics cells (LTC, CfC, NCP)",
+                "Tanh-squashed Gaussian policy head and value head",
+                "PPO training, world-model trainer, curriculum and logging",
+                "Built-in environments: point_reach, navigation_2d, block_stack, procedural; MuJoCo, Gymnasium and Habitat wrappers",
+                "Exact checkpoint round-trip and a verification/regression test suite"
+            ],
+            "zh": [
+                "三种可互换骨干网络（Mamba-2、RWKV-7、xLSTM），显式传递持久状态",
+                "批量与逐步执行之间的因果等价性，由回归测试锁定",
+                "Titans 风格测试时读/写神经记忆，以及超维 bind/bundle/permute 运算",
+                "带 EMA 目标编码器和潜在预测的 JEPA 世界模型",
+                "液体动力学单元（LTC、CfC、NCP）",
+                "Tanh 压缩高斯策略头与价值头",
+                "PPO 训练、世界模型训练器、课程学习与日志",
+                "内置环境：point_reach、navigation_2d、block_stack、procedural；以及 MuJoCo、Gymnasium 和 Habitat 封装",
+                "精确的检查点往返与验证/回归测试套件"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Self-described research prototype",
+                "PPO on the bundled point_reach calibration task does not beat a do-nothing policy",
+                "A supervised policy head on the same features reaches oracle performance, so the open gap is RL optimisation over a stateful policy",
+                "Requires Python ≥ 3.10 and PyTorch ≥ 2.3"
+            ],
+            "zh": [
+                "自称研究原型",
+                "在自带 point_reach 校准任务上，PPO 无法击败不做任何动作的策略",
+                "在相同特征上训练的监督策略头可达到 oracle 性能，因此未解决的是有状态策略上的强化学习优化问题",
+                "需要 Python ≥ 3.10 与 PyTorch ≥ 2.3"
+            ]
+        },
+        "支持平台": {
+            "en": "Python/PyTorch library; environment integrations documented for MuJoCo, Gymnasium and Habitat. No deployment targets beyond these are documented.",
+            "zh": "Python/PyTorch 库；记录了 MuJoCo、Gymnasium 和 Habitat 环境集成。未记录除此之外的部署目标。"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/krfenz/nexus/blob/564db1937d192871ca1b39c002b442416b3442f3/README.md"
+            ],
+            "zh": [
+                "https://github.com/krfenz/nexus/blob/564db1937d192871ca1b39c002b442416b3442f3/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README describes an agent-oriented framework with policy/value heads, persistent recurrent state, memory modules, environments and PPO training, with RWKV-7 as one of its interchangeable backbones. Inclusion is based on documented purpose and capabilities, not source-code or runtime verification.",
+            "zh": "README 描述了一个面向 Agent 的框架，包含策略/价值头、持久递归状态、记忆模块、环境与 PPO 训练，并将 RWKV-7 作为可互换骨干网络之一。收录依据为文档所述用途与能力，而非源码或运行时验证。"
         }
     },
     {
@@ -489,93 +576,6 @@
         }
     },
     {
-        "创建用户名": "No-22-Github",
-        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
-        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-        "项目名称": "dsh-rwkv-plugin",
-        "创建时间": "2026-11-03T11:41:16Z",
-        "最后更新时间": "2026-11-28T06:23:09Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 3,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "RWKV Agent plugin for DeepSeek Harness",
-            "zh": "DeepSeek Harness的RWKV Agent插件"
-        },
-        "介绍": {
-            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
-            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
-        },
-        "Agent循环判断": {
-            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
-            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
-        },
-        "主要能力": {
-            "en": [
-                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
-                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
-                "rwkv_lightning CUDA and iRWKV continuation backends",
-                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
-                "Settings UI for models, initial states, sampling, and guard policies",
-                "Raw prompt and model-output traces in the RWKV conversation tab"
-            ],
-            "zh": [
-                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
-                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
-                "rwkv_lightning CUDA与iRWKV续写后端",
-                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
-                "通过设置页管理模型、初始state、采样和兜底策略",
-                "在会话RWKV标签页查看提示词原文和模型原始输出"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Requires DeepSeek Harness and a configured RWKV inference service",
-                "Only one tool call per step; parallel tool calls are not supported",
-                "No context compression; long conversations can exhaust the context window",
-                "Text-only input; images and file attachments become placeholders"
-            ],
-            "zh": [
-                "依赖DeepSeek Harness及已配置的RWKV推理服务",
-                "每步只调用一个工具，不支持并行工具调用",
-                "没有上下文压缩，长会话可能撑满上下文窗口",
-                "仅支持文字输入，图片和文件附件会转换为占位符"
-            ]
-        },
-        "支持平台": {
-            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
-            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
-        },
-        "关联项目": [
-            "https://github.com/deepseek-ai/deepseek-harness",
-            "https://github.com/No-22-Github/RWKV-Agent"
-        ],
-        "信息来源": {
-            "en": [
-                "GitHub repository page and push activity",
-                "Project README and INSTALL.md",
-                "docs/how-it-works.md",
-                "src/index.ts, package.json, and LICENSE"
-            ],
-            "zh": [
-                "GitHub仓库页面与推送活动",
-                "项目README和INSTALL.md",
-                "docs/how-it-works.md工作原理文档",
-                "src/index.ts、package.json和LICENSE"
-            ]
-        },
-        "分类结论": {
-            "en": "Strict Agent",
-            "zh": "严格Agent"
-        },
-        "分类依据": {
-            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
-            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
-        }
-    },
-    {
         "创建用户名": "w1c2j3",
         "作者备注": {
             "en": "RWKV ecosystem developer",
@@ -701,7 +701,7 @@
         "最后更新时间":  "2026-11-03T09:25:19Z",
         "主要语言":  "Go",
         "许可证":  null,
-        "Stars":  4,
+        "Stars":  5,
         "Watch":  0,
         "Fork":  1,
         "项目类型":  {

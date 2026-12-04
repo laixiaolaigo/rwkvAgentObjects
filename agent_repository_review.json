@@ -2820,5 +2820,379 @@
         "quote": "- [RWKV-Runner](https://github.com/josStorer/RWKV-Runner) - Multi-model desktop runner"
       }
     ]
+  },
+  {
+    "repositoryUrl": "https://github.com/eDurphy/PII-RM-Agent",
+    "lastPushed": "2026-12-03T18:09:32Z",
+    "reviewedAt": "2026-12-04T04:23:40.923Z",
+    "commitSha": "091cccbcfd390ee241dd8ba757f6ea5ccff08662",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The README describes an offline PII redaction CLI built around deterministic regex plus a ternary RWKV-6-derived NER model, with an encrypted local mapping vault and a decryption command. It uses RWKV as a component of a named-entity-recognition pipeline rather than documenting an autonomous Agent, tool-use loop, plugin host integration, or agent tool-use training/evaluation. The 'Agent' label and 'Decrypter module' do not establish agent behavior; the README is insufficient to judge Agent relevance, so deferral is appropriate rather than exclusion.",
+    "reasonLocalized": {
+      "en": "The README describes an offline PII redaction CLI built around deterministic regex plus a ternary RWKV-6-derived NER model, with an encrypted local mapping vault and a decryption command. It uses RWKV as a component of a named-entity-recognition pipeline rather than documenting an autonomous Agent, tool-use loop, plugin host integration, or agent tool-use training/evaluation. The 'Agent' label and 'Decrypter module' do not establish agent behavior; the README is insufficient to judge Agent relevance, so deferral is appropriate rather than exclusion.",
+      "zh": "README 描述了一个离线 PII 脱敏命令行工具，由确定性正则表达式与基于 RWKV-6 的三元 NER 模型组成，并配有本地加密映射库及解密命令。它将 RWKV 作为命名实体识别流程的组件，而非记录可自主行动的 Agent、工具调用循环、宿主机插件集成或 Agent 工具使用训练/评测。'Agent' 名称与 'Decrypter 模块' 不足以证明 Agent 行为；README 信息不足以判定 Agent 相关性，因此宜推迟而非排除。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "**PII-RM Agent** is an offline, local-first CLI/desktop tool designed to strip Personally Identifiable Information (PII) from native European CVs"
+      },
+      {
+        "path": "README.md",
+        "quote": "combines deterministic regular expressions with a pure-C ternary neural NER model (`RWKV-6` + `SiLUNS`)"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/hongweifei/rwkv8-anima",
+    "lastPushed": "2026-12-04T03:22:37Z",
+    "reviewedAt": "2026-12-04T04:23:45.764Z",
+    "commitSha": "7235d740eba922c8f218e9ac4342a418fc1b5040",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a RWKV-8-based anime image generation model: a VQ tokenizer plus a label-conditioned autoregressive image language model with incremental sampling. It is a generative image model, not an Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation. The 'incremental inference' and 'generate_batch' features are model sampling mechanics, not an agent execution loop.",
+    "reasonLocalized": {
+      "en": "The README describes a RWKV-8-based anime image generation model: a VQ tokenizer plus a label-conditioned autoregressive image language model with incremental sampling. It is a generative image model, not an Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation. The 'incremental inference' and 'generate_batch' features are model sampling mechanics, not an agent execution loop.",
+      "zh": "README 描述的是基于 RWKV-8 的动漫图像生成模型：VQ 分词器加标签条件的自回归图像语言模型，支持增量采样。它属于生成式图像模型，不是 Agent 应用、框架、宿主集成插件，也不是以 Agent 工具调用训练或评测为核心的项目。文中“增量推理”与 generate_batch 属于模型采样机制，而非 Agent 执行循环。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "基于 RWKV-8 的动漫图像生成模型。"
+      },
+      {
+        "path": "README.md",
+        "quote": "图像先经矢量量化压缩为离散码，再由主干以标签为条件逐 token 生成，最后解码回像素。"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/ModelCloud/GPTQModel",
+    "lastPushed": "2026-12-04T04:22:11Z",
+    "reviewedAt": "2026-12-04T04:23:56.013Z",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "Model output failed validation after 3 attempts: Model review was not valid JSON",
+    "invalidModelOutput": true
+  },
+  {
+    "repositoryUrl": "https://github.com/x-cmd-install/gpt_academic",
+    "lastPushed": "2026-12-04T02:54:40Z",
+    "reviewedAt": "2026-12-04T04:23:58.030Z",
+    "commitSha": "4d996cd209eb506bc751c11d784aa17b998ab4d9",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is an auto-generated x-cmd install/code-stats card for gpt_academic. It mentions rwkv only in a list of supported LLM backends and does not describe an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. There is insufficient described Agent functionality to include or exclude.",
+    "reasonLocalized": {
+      "en": "The supplied README is an auto-generated x-cmd install/code-stats card for gpt_academic. It mentions rwkv only in a list of supported LLM backends and does not describe an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. There is insufficient described Agent functionality to include or exclude.",
+      "zh": "提供的 README 是 x-cmd 自动生成的 gpt_academic 安装与代码统计卡片。其中仅在支持的 LLM 后端列表中提及 rwkv，并未描述 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评测项目。所描述的 Agent 功能不足以纳入或排除。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/ThinkersJournal/fuel",
+    "lastPushed": "2026-12-04T03:37:39Z",
+    "reviewedAt": "2026-12-04T04:24:00.340Z",
+    "commitSha": "183c48fdb53b7f8bbaf9b31438aa7c95cbd6c289",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "This is a general-purpose Rust ML framework (a Candle-derived tensor/nn library) with model inference examples. The README only lists an RWKV v5/v6 inference example among many LLM examples; it documents no RWKV Agent application, agent framework, host-integrated plugin, or agent tool-use training/evaluation project. A single RWKV model example inside a broad ML library is outside the directory scope.",
+    "reasonLocalized": {
+      "en": "This is a general-purpose Rust ML framework (a Candle-derived tensor/nn library) with model inference examples. The README only lists an RWKV v5/v6 inference example among many LLM examples; it documents no RWKV Agent application, agent framework, host-integrated plugin, or agent tool-use training/evaluation project. A single RWKV model example inside a broad ML library is outside the directory scope.",
+      "zh": "这是一个通用的 Rust 机器学习框架（源自 Candle 的张量/神经网络库），附带模型推理示例。README 仅在众多 LLM 示例中列出一个 RWKV v5/v6 推理示例；未描述任何 RWKV Agent 应用、Agent 框架、宿主集成插件，也未涉及 Agent 工具使用训练或评估。一个广泛 ML 库中的单个 RWKV 模型示例不属于本目录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "- [RWKV v5 and v6](./fuel-examples/examples/rwkv/): An RNN with transformer level LLM\n  performance."
+      },
+      {
+        "path": "README.md",
+        "quote": "Fuel is a minimalist ML framework for Rust with a focus on performance (including GPU support) \nand ease of use."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/veritaswiki/lectio",
+    "lastPushed": "2026-12-04T01:47:36Z",
+    "reviewedAt": "2026-12-04T04:24:03.174Z",
+    "commitSha": "8466ed279ac169100361aff9db837c0d71dedc0f",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes Lectio as a local-first incremental reading, vocabulary, and spaced-repetition workbench that uses an RWKV-7 model as a neural memory/recall-probability stream alongside FSRS-6. RWKV is used here as a scheduling model inside a learning app, not as the basis of an Agent application, Agent framework, host-integrated plugin, or Agent tool-use training/evaluation project. No agent loop, tool-use, or agentic behavior is documented, so the project falls outside the Agent directory scope.",
+    "reasonLocalized": {
+      "en": "The README describes Lectio as a local-first incremental reading, vocabulary, and spaced-repetition workbench that uses an RWKV-7 model as a neural memory/recall-probability stream alongside FSRS-6. RWKV is used here as a scheduling model inside a learning app, not as the basis of an Agent application, Agent framework, host-integrated plugin, or Agent tool-use training/evaluation project. No agent loop, tool-use, or agentic behavior is documented, so the project falls outside the Agent directory scope.",
+      "zh": "README 将 Lectio 描述为本地优先的渐进阅读、词汇与间隔重复工作台，并使用 RWKV-7 模型作为神经记忆/回忆概率流，与 FSRS-6 并行。此处的 RWKV 是学习应用内的排程模型，而非 Agent 应用、Agent 框架、宿主集成插件或 Agent 工具使用训练/评估项目。README 未描述任何 Agent 循环、工具调用或代理行为，因此该项目不在 Agent 目录范围内。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Local-first incremental reading, distillation, and RWKV-7 / FSRS-6 spaced repetition workbench."
+      },
+      {
+        "path": "README.md",
+        "quote": "**Real-time recall probability $R(t)$**: Runs **RWKV-7** (`rwkv-v1-5k` / `rwkv-v1-100` / `rwkv-v5o`, five-stream coupled `user / preset / deck / note / card` state via Rust/PyO3 + wgpu) alongside pure TypeScript **FSRS-6**"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/andysingal/llm-course",
+    "lastPushed": "2026-12-04T01:33:14Z",
+    "reviewedAt": "2026-12-04T04:24:05.547Z",
+    "commitSha": "6c273be4ad96945bb9d761882fb56590ade0f82b",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is a broad awesome-style link directory for LLMs, vision models, AIGC, datasets, and applications across many model families. It does not describe an RWKV Agent application, framework, host-integrated plugin, or an Agent tool-use training/evaluation project. It is a general curated list, not an RWKV Agent project.",
+    "reasonLocalized": {
+      "en": "The README is a broad awesome-style link directory for LLMs, vision models, AIGC, datasets, and applications across many model families. It does not describe an RWKV Agent application, framework, host-integrated plugin, or an Agent tool-use training/evaluation project. It is a general curated list, not an RWKV Agent project.",
+      "zh": "该 README 是一个覆盖大语言模型、视觉模型、AIGC、数据集和应用的大型 awesome 风格链接目录，涵盖众多模型系列。它并未描述 RWKV Agent 应用、框架、宿主集成插件，或 Agent 工具使用训练/评测项目，只是一份通用资源清单，不属于 RWKV Agent 项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "This repository lists some awesome public projects about Large Language Model, Vision Foundation Model, AI Generated Content, the related Datasets and Applications."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/jxzzlfh/awesome-stars",
+    "lastPushed": "2026-12-04T01:29:52Z",
+    "reviewedAt": "2026-12-04T04:24:07.993Z",
+    "commitSha": "56fc067b9006c7a77f1f836b41976040486b82dd",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is a generated list of the author's GitHub stars grouped by language, not a project that is itself an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. Occasional Agent-related entries like x-cmd are merely items in this starred list and do not make the repository an Agent project.",
+    "reasonLocalized": {
+      "en": "The README is a generated list of the author's GitHub stars grouped by language, not a project that is itself an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. Occasional Agent-related entries like x-cmd are merely items in this starred list and do not make the repository an Agent project.",
+      "zh": "该 README 是一份按语言分组的个人 GitHub star 收藏清单，本身并非 RWKV Agent 应用、框架、插件，也不是 Agent 工具调用训练或评测项目。清单里偶尔出现的 Agent 相关条目（如 x-cmd）只是被收藏的项目，并不能使本仓库成为 Agent 项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/aziis98/stellarium",
+    "lastPushed": "2026-12-04T01:27:25Z",
+    "reviewedAt": "2026-12-04T04:24:10.155Z",
+    "commitSha": "bf6dfa8986425723645d3c104e41c75e5c420a3f",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is a generated 'Awesome Stars' list of the owner's starred repositories, not a project README describing an RWKV Agent. The README does not define a single project's purpose or capabilities, so relevance cannot be judged; deferring rather than excluding.",
+    "reasonLocalized": {
+      "en": "The supplied README is a generated 'Awesome Stars' list of the owner's starred repositories, not a project README describing an RWKV Agent. The README does not define a single project's purpose or capabilities, so relevance cannot be judged; deferring rather than excluding.",
+      "zh": "提供的 README 是自动生成的“Awesome Stars”星标仓库清单，并非描述 RWKV Agent 的项目 README。该 README 未定义单一项目的用途或能力，因此无法判断相关性；故选择 defer 而非 exclude。"
+    },
+    "evidence": []
+  },
+  {
+    "repositoryUrl": "https://github.com/saforem2/awesome-stars",
+    "lastPushed": "2026-12-04T01:25:29Z",
+    "reviewedAt": "2026-12-04T04:24:12.575Z",
+    "commitSha": "d60a79b65e3907a7056a690d59120cccaacf7bef",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is a generated list of the user's starred GitHub repositories, not an RWKV Agent application, framework, plugin, or evaluation project. It does not describe any project's own purpose or capabilities beyond one-line directory listings, so relevance cannot be judged and the item is deferred rather than excluded.",
+    "reasonLocalized": {
+      "en": "The supplied README is a generated list of the user's starred GitHub repositories, not an RWKV Agent application, framework, plugin, or evaluation project. It does not describe any project's own purpose or capabilities beyond one-line directory listings, so relevance cannot be judged and the item is deferred rather than excluded.",
+      "zh": "所提供的 README 是用户收藏的 GitHub 仓库自动生成清单，并非 RWKV Agent 应用、框架、插件或评测项目。除了一行目录条目外，它没有描述任何项目自身的目的或能力，因此无法判断相关性，予以延后而非排除。"
+    },
+    "evidence": []
+  },
+  {
+    "repositoryUrl": "https://github.com/KABBOUCHI/starred",
+    "lastPushed": "2026-12-04T01:24:39Z",
+    "reviewedAt": "2026-12-04T04:24:16.296Z",
+    "commitSha": "61d7f20971140ad066e05afb6571656875432662",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is an auto-generated 'Awesome Stars' list of the owner's GitHub stars organized by language. It contains no description of an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. It is a general link collection, not a project with documented Agent capabilities.",
+    "reasonLocalized": {
+      "en": "The supplied README is an auto-generated 'Awesome Stars' list of the owner's GitHub stars organized by language. It contains no description of an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. It is a general link collection, not a project with documented Agent capabilities.",
+      "zh": "提供的 README 是按语言分类、自动生成的“Awesome Stars”收藏列表，仅列出该用户加星的仓库，并未描述任何 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评估项目。它只是通用链接汇总，不是具备已记录 Agent 能力的项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/xplutoy/yx-awesome-stars",
+    "lastPushed": "2026-12-04T01:24:36Z",
+    "reviewedAt": "2026-12-04T04:24:18.706Z",
+    "commitSha": "c5d41a113b5d1396b9327e406054fa547b9bae13",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is a generic generated 'Awesome Stars' list of the user's GitHub stars, not a README for an RWKV Agent project. It contains no described project purpose, Agent behavior, or RWKV-specific capabilities; the content is a vague aggregated link list, which is insufficient to judge Agent relevance.",
+    "reasonLocalized": {
+      "en": "The supplied README is a generic generated 'Awesome Stars' list of the user's GitHub stars, not a README for an RWKV Agent project. It contains no described project purpose, Agent behavior, or RWKV-specific capabilities; the content is a vague aggregated link list, which is insufficient to judge Agent relevance.",
+      "zh": "提供的 README 只是用户 GitHub 星标的自动生成“Awesome Stars”列表，并非某个 RWKV Agent 项目的说明文档。它没有描述项目目的、Agent 行为或 RWKV 相关能力，内容只是模糊的聚合链接列表，不足以判断其 Agent 相关性。"
+    },
+    "evidence": []
+  },
+  {
+    "repositoryUrl": "https://github.com/wangjiezhe/awesome-stars",
+    "lastPushed": "2026-12-04T01:24:01Z",
+    "reviewedAt": "2026-12-04T04:24:22.871Z",
+    "commitSha": "d536f22cd6a8d5115fcfec6698ee0c4229fdb236",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is a generated 'Awesome Stars' list of the owner's GitHub stars, organized by programming language. It is a general link directory, not an RWKV Agent application, framework, plugin, or a project for Agent tool-use training/evaluation. No RWKV Agent project purpose or capability is documented.",
+    "reasonLocalized": {
+      "en": "The supplied README is a generated 'Awesome Stars' list of the owner's GitHub stars, organized by programming language. It is a general link directory, not an RWKV Agent application, framework, plugin, or a project for Agent tool-use training/evaluation. No RWKV Agent project purpose or capability is documented.",
+      "zh": "提供的 README 是由工具生成的“Awesome Stars”个人 GitHub 星标列表，按编程语言分类，属于通用链接目录，不是 RWKV Agent 应用、框架、插件，也不是 Agent 工具使用训练/评测项目。README 未描述任何 RWKV Agent 项目的用途或能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Izumiko/mystars",
+    "lastPushed": "2026-12-04T01:22:34Z",
+    "reviewedAt": "2026-12-04T04:24:25.001Z",
+    "commitSha": "e586e3781613b81c47f0c01eea198584f602ad0f",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is an auto-generated 'Awesome Stars' curated list of the owner's GitHub stars, organized by language. It is a link collection, not an RWKV Agent application, framework, plugin, or agent training/evaluation project, and no RWKV Agent capabilities are described.",
+    "reasonLocalized": {
+      "en": "The supplied README is an auto-generated 'Awesome Stars' curated list of the owner's GitHub stars, organized by language. It is a link collection, not an RWKV Agent application, framework, plugin, or agent training/evaluation project, and no RWKV Agent capabilities are described.",
+      "zh": "提供的 README 是按语言分类自动生成的“Awesome Stars”星标列表，仅收集链接，并非 RWKV Agent 应用、框架、插件或 Agent 训练/评测项目，也未描述任何 RWKV Agent 能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/missuo/awesome-stars",
+    "lastPushed": "2026-12-04T01:22:30Z",
+    "reviewedAt": "2026-12-04T04:24:27.563Z",
+    "commitSha": "31c8660de7d73057418d8bb28bc1748200c1c998",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is the generated 'Awesome Stars' list of a user's starred GitHub repositories, organized by programming language. It is a personal link directory, not documentation of an RWKV Agent application, framework, plugin, or tool-use training/evaluation project. No single project's purpose or capabilities are described in detail, and nothing in the README ties the contents to RWKV Agents, so scope cannot be judged; defer rather than exclude.",
+    "reasonLocalized": {
+      "en": "The supplied README is the generated 'Awesome Stars' list of a user's starred GitHub repositories, organized by programming language. It is a personal link directory, not documentation of an RWKV Agent application, framework, plugin, or tool-use training/evaluation project. No single project's purpose or capabilities are described in detail, and nothing in the README ties the contents to RWKV Agents, so scope cannot be judged; defer rather than exclude.",
+      "zh": "提供的 README 是自动生成的“Awesome Stars”个人 GitHub 星标仓库列表，按编程语言分类。它是一个个人链接目录，而非某个 RWKV Agent 应用、框架、插件或工具使用训练/评测项目的文档。README 未详细描述任何单个项目的用途或能力，也未将内容与 RWKV Agent 关联，因此无法判断范围；按规则使用 defer 而非 exclude。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)"
+      },
+      {
+        "path": "README.md",
+        "quote": "> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/TrumanDu/trumandu-stars",
+    "lastPushed": "2026-12-04T01:22:23Z",
+    "reviewedAt": "2026-12-04T04:24:29.898Z",
+    "commitSha": "7f3097ba341230388717d911d8d37f7ef18b727f",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is an auto-generated 'Awesome Stars' list of the maintainer's starred GitHub repositories. It is not itself an RWKV Agent application, framework, plugin, or tool-use training/evaluation project, and it contains no described Agent capabilities. Nothing establishes it as in-scope or out-of-scope for the directory, and the entry content is too vague to judge, so defer.",
+    "reasonLocalized": {
+      "en": "The supplied README is an auto-generated 'Awesome Stars' list of the maintainer's starred GitHub repositories. It is not itself an RWKV Agent application, framework, plugin, or tool-use training/evaluation project, and it contains no described Agent capabilities. Nothing establishes it as in-scope or out-of-scope for the directory, and the entry content is too vague to judge, so defer.",
+      "zh": "提供的 README 是自动生成的「Awesome Stars」收藏列表，用于罗列作者标星的 GitHub 仓库。它本身不是 RWKV Agent 应用、框架、插件，也不是 Agent 工具使用训练或评测项目，且未描述任何 Agent 能力。无法据此判定其属于或不属于本目录范围，内容过于宽泛，故选择 defer（推迟判断）。"
+    },
+    "evidence": []
+  },
+  {
+    "repositoryUrl": "https://github.com/nitish3128/real_project",
+    "lastPushed": "2026-12-04T01:22:16Z",
+    "reviewedAt": "2026-12-04T04:24:33.322Z",
+    "commitSha": "479d28f482e6cfef3ca8b81bcf0832c65805157a",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is a general 'Awesome Projects' curated list of thousands of starred repositories across many categories. It does not describe a single RWKV Agent application, framework, plugin, or tool-use training/evaluation project. No RWKV Agent project purpose or capabilities are documented, so it is outside scope.",
+    "reasonLocalized": {
+      "en": "The README is a general 'Awesome Projects' curated list of thousands of starred repositories across many categories. It does not describe a single RWKV Agent application, framework, plugin, or tool-use training/evaluation project. No RWKV Agent project purpose or capabilities are documented, so it is outside scope.",
+      "zh": "该 README 是一个通用“Awesome Projects”精选列表，收录了数千个跨多个类别的星标仓库，并未描述任何单一的 RWKV Agent 应用、框架、插件或 Agent 工具调用训练/评估项目。文档未记载任何 RWKV Agent 项目的用途或能力，因此不在收录范围内。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated collection of 4,864 starred repositories, organized by use case for the open source community."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/SSK015/my-awesome-stars",
+    "lastPushed": "2026-12-04T01:21:49Z",
+    "reviewedAt": "2026-12-04T04:24:36.770Z",
+    "commitSha": "099fb43f2a5a7fc1b3a4458d5ad8ae2dbbea4986",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is an auto-generated 'Awesome Stars' list of the owner's starred GitHub repositories grouped by language. It is a link directory, not an RWKV Agent application, framework, plugin, or training/evaluation project, and it describes no agent capabilities of its own.",
+    "reasonLocalized": {
+      "en": "The README is an auto-generated 'Awesome Stars' list of the owner's starred GitHub repositories grouped by language. It is a link directory, not an RWKV Agent application, framework, plugin, or training/evaluation project, and it describes no agent capabilities of its own.",
+      "zh": "该 README 是自动生成的“Awesome Stars”收藏列表，按语言归类收录作者星标的 GitHub 仓库，属于链接目录，而非 RWKV Agent 应用、框架、插件或训练/评测项目，其本身未描述任何代理能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/felladrin/awesome-stars",
+    "lastPushed": "2026-12-04T01:21:44Z",
+    "reviewedAt": "2026-12-04T04:24:39.423Z",
+    "commitSha": "503a359000ecedd885bb05e98f70b0c71dbd6073",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is an auto-generated list of the owner's GitHub stars, organized by topic tags. It is not itself an RWKV Agent application, framework, host plugin, or tool-use training/evaluation project, and it describes no Agent capabilities or execution loop. Individual linked repositories are only one-line star entries, not project READMEs, so the README does not establish an in-scope project.",
+    "reasonLocalized": {
+      "en": "The supplied README is an auto-generated list of the owner's GitHub stars, organized by topic tags. It is not itself an RWKV Agent application, framework, host plugin, or tool-use training/evaluation project, and it describes no Agent capabilities or execution loop. Individual linked repositories are only one-line star entries, not project READMEs, so the README does not establish an in-scope project.",
+      "zh": "提供的 README 是仓库所有者 GitHub 星标项目的自动生成列表，按主题标签组织。它本身并不是 RWKV Agent 应用、框架、宿主插件，也不是 Agent 工具使用训练或评测项目，且未描述任何 Agent 能力或执行循环。其中链接的各个仓库仅是一行星标条目，而非项目 README，因此该 README 未确立任何范围内项目。"
+    },
+    "evidence": [
+      {
+        "path": "readme.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/kohei-shinden/awesome-stars",
+    "lastPushed": "2026-12-04T01:21:39Z",
+    "reviewedAt": "2026-12-04T04:24:41.763Z",
+    "commitSha": "0cb82c1669357c0c428e0b5ccb0a607b4605cafd",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is a generated 'awesome-stars' list that only aggregates repository names and one-line descriptions; it is not an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project, and the project has no documented Agent purpose or capabilities of its own.",
+    "reasonLocalized": {
+      "en": "The supplied README is a generated 'awesome-stars' list that only aggregates repository names and one-line descriptions; it is not an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project, and the project has no documented Agent purpose or capabilities of its own.",
+      "zh": "提供的 README 是自动生成的“awesome-stars”收藏列表，仅汇总仓库名称和一句话描述；它本身不是 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评估项目，也没有自身关于 Agent 用途或能力的文档说明。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred)."
+      },
+      {
+        "path": "README.md",
+        "quote": "- [kohei-shinden/awesome-stars](https://github.com/kohei-shinden/awesome-stars) - A curated list of my GitHub stars!"
+      }
+    ]
   }
 ]
