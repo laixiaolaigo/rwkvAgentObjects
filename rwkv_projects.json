@@ -1,5 +1,47 @@
 [
   {
+    "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
+    "owner": "cgisky1980",
+    "name": "rwkv-rsv",
+    "category": "inference",
+    "summary": {
+      "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
+      "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-04T19:38:58Z",
+    "stars": 4,
+    "watchers": 0,
+    "forks": 0,
+    "language": "Rust",
+    "license": "MIT",
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Quantization and compression",
+      "zh": "量化与压缩"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
+    "owner": "rwkv-rs",
+    "name": "any2rwkv",
+    "category": "training",
+    "summary": {
+      "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
+      "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
+    },
+    "lastUpdated": "2026-12-04T11:06:20Z",
+    "stars": 6,
+    "watchers": 0,
+    "forks": 2,
+    "language": "Python",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Training and fine-tuning",
+      "zh": "训练与微调"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
     "owner": "Alic-Li",
     "name": "rwkv_lightning_cuda",
@@ -18,27 +60,6 @@
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
-    "owner": "cgisky1980",
-    "name": "rwkv-rsv",
-    "category": "inference",
-    "summary": {
-      "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
-      "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-11-30T22:11:49Z",
-    "stars": 4,
-    "watchers": 0,
-    "forks": 0,
-    "language": "Rust",
-    "license": "MIT",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Quantization and compression",
-      "zh": "量化与压缩"
     }
   },
   {
@@ -120,27 +141,6 @@
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 2,
-    "projectType": {
-      "en": "Training and fine-tuning",
-      "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
-    "owner": "rwkv-rs",
-    "name": "any2rwkv",
-    "category": "training",
-    "summary": {
-      "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
-      "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
-    },
-    "lastUpdated": "2026-11-17T14:54:05Z",
-    "stars": 6,
-    "watchers": 0,
-    "forks": 2,
-    "language": "Python",
-    "license": null,
-    "sourcePage": 1,
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
@@ -303,7 +303,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14796,
+    "stars": 14795,
     "watchers": 137,
     "forks": 1028,
     "language": "Python",
@@ -597,7 +597,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4483,
+    "stars": 4485,
     "watchers": 37,
     "forks": 616,
     "language": "Jupyter Notebook",
@@ -2151,7 +2151,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3949,
+    "stars": 3950,
     "watchers": 51,
     "forks": 564,
     "language": "Python",
