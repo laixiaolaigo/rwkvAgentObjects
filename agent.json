@@ -1,5 +1,90 @@
 ﻿[
     {
+        "创建用户名": "w1c2j3",
+        "用户头像": "https://avatars.githubusercontent.com/u/184242919?v=4",
+        "GitHub地址": "https://github.com/w1c2j3/rwkv-pi",
+        "项目名称": "rwkv-pi",
+        "创建时间": "2026-11-08T10:03:49Z",
+        "最后更新时间": "2026-12-06T08:55:55Z",
+        "主要语言": "TypeScript",
+        "许可证": null,
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV provider/plugin for the Pi coding agent, with tool-use training and evaluation pipelines",
+            "zh": "Pi 编码智能体的 RWKV 提供方/插件，附带工具使用训练与评估流水线"
+        },
+        "介绍": {
+            "en": "rwkv-pi connects the Pi coding agent to an RWKV model served by the rwkv_lightning_cuda engine. A shared renderer translates Pi messages, tools, and observations into Lightning text-continuation prompts, and validated text/tool calls are returned to Pi's tools for the next turn. The same renderer and native tokenizer are used to pack training data so prompts and SFT rows match.",
+            "zh": "rwkv-pi 将 Pi 编码智能体连接到由 rwkv_lightning_cuda 引擎服务的 RWKV 模型。共享渲染器把 Pi 的消息、工具和观察结果转换为 Lightning 文本续写提示，经验证的文本与工具调用再返回给 Pi 工具进入下一回合。同一渲染器和原生分词器也用于打包训练数据，使提示与 SFT 行保持一致。"
+        },
+        "Agent循环判断": {
+            "en": "The README states that Pi keeps its real agent loop, tools, sessions, and terminal interface. RWKV produces text continuations (with SSE streaming) that are parsed into validated text and tool calls; real Pi tools then execute and feed results into the next turn. Subagents, teacher takeover on stall, repeat-failure limits, and tool-result token budgeting are documented. Exact internal loop implementation details are not shown in the README.",
+            "zh": "README 说明 Pi 保留其真实智能体循环、工具、会话和终端界面。RWKV 生成文本续写（含 SSE 流），被解析为经过验证的文本和工具调用；真实的 Pi 工具随后执行，结果进入下一回合。README 记录了子代理、停滞时教师接管、重复失败限制和工具结果 token 预算。具体内部循环实现细节未在 README 中展示。"
+        },
+        "主要能力": {
+            "en": [
+                "Runs RWKV as a plain text-continuation model behind Pi's agent loop with tool use",
+                "XML tool-call envelopes or native Pi JSON tool calls, with recovery of malformed complete calls",
+                "Configurable tools including read, write, edit, bash, grep, find, ls",
+                "Optional plugins: strong-model and subagents",
+                "Isolated batch harness runs and Harbor benchmark/batch evaluation runner",
+                "Collaboration mode where RWKV runs first and a teacher takes over on stall",
+                "Dataset extraction, tokenization, and online RL rollout/training CLI",
+                "Pinned Lightning-native tokenizer with doctor parity checks",
+                "Context modes: full, epoch, worklist, working-set; thinking-history replay options"
+            ],
+            "zh": [
+                "在 Pi 智能体循环后以纯文本续写模型运行 RWKV 并支持工具使用",
+                "XML 工具调用信封或原生 Pi JSON 工具调用，可恢复格式错误但完整的调用",
+                "可配置工具，包括 read、write、edit、bash、grep、find、ls",
+                "可选插件：strong-model 与 subagents",
+                "隔离批量测试运行与 Harbor 基准/批评估运行器",
+                "协作模式：RWKV 先运行，停滞时由教师接管",
+                "数据集提取、分词打包，以及在线 RL rollout/训练 CLI",
+                "固定版本的 Lightning 原生分词器，doctor 进行一致性校验",
+                "上下文模式：full、epoch、worklist、working-set；思考历史重放选项"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Requires Node.js 22.19+, a running rwkv_lightning_cuda server, and Linux with bubblewrap",
+                "Installer needs git, g++, and Python 3 for optional components",
+                "Input is never silently truncated; requests fail if context is exhausted",
+                "Repository contains code only; datasets, questions, trajectories, and evaluation reports are kept on private storage",
+                "Tests use tiny engineering-only inputs and are not evidence of model capability; real execution requires private artifacts and authorization"
+            ],
+            "zh": [
+                "需要 Node.js 22.19+、运行中的 rwkv_lightning_cuda 服务器，以及带 bubblewrap 的 Linux",
+                "安装器依赖 git、g++，可选组件需要 Python 3",
+                "输入不会被静默截断；上下文耗尽时请求会失败",
+                "仓库仅包含代码；数据集、问题、轨迹和评估报告保存在私有存储中",
+                "测试仅使用小型工程输入，不能作为模型能力证据；真实执行需要私有制品与授权"
+            ]
+        },
+        "支持平台": {
+            "en": "Linux (documented), Node.js 22.19+; requires bubblewrap for sandboxed runs and subagents",
+            "zh": "Linux（已记录）、Node.js 22.19+；沙箱运行和子代理需要 bubblewrap"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/w1c2j3/rwkv-pi/blob/b52294624c91545ecbac80784b69b89a9a4f0a86/README.md"
+            ],
+            "zh": [
+                "https://github.com/w1c2j3/rwkv-pi/blob/b52294624c91545ecbac80784b69b89a9a4f0a86/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "README describes an RWKV integration for the Pi coding agent that preserves Pi's real agent loop and tools, plus harnesses, benchmarks, subagents, and training-data packing, clearly matching the Agent application and tool-use training/evaluation scope.",
+            "zh": "README 描述了面向 Pi 编码智能体的 RWKV 集成，保留 Pi 的真实智能体循环与工具，并提供测试框架、基准、子代理和训练数据打包，明确符合智能体应用与工具使用训练/评估范围。"
+        }
+    },
+    {
         "创建用户名": "cgisky1980",
         "作者备注": {
             "en": "Ai00-X ecosystem maintainer",
@@ -9,7 +94,7 @@
         "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
         "项目名称": "ai00-x-client",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-05T01:18:30Z",
+        "最后更新时间": "2026-12-06T02:21:23Z",
         "主要语言": "Rust",
         "许可证": "MIT",
         "Stars": 5,

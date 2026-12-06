@@ -1,8 +1,16 @@
 [
   {
+    "projectName": "rwkv-pi",
+    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
+    "lastUpdated": "2026-12-06T08:55:55Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-05T01:18:30Z",
+    "lastUpdated": "2026-12-06T02:21:23Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
