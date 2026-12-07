@@ -4062,5 +4062,466 @@
         "quote": "Nimformer is a Nim framework for transformer inference and training with Metal and Vulkan GPU backends."
       }
     ]
+  },
+  {
+    "repositoryUrl": "https://github.com/kdubovikov/interpctl",
+    "lastPushed": "2026-12-07T12:03:15Z",
+    "reviewedAt": "2026-12-07T13:36:03.358Z",
+    "commitSha": "aef2b025a4848a184d016910242b737ecba0055c",
+    "reviewMethod": "readme",
+    "reviewStatus": "included",
+    "reason": "The README presents interpctl as an interpretability operations framework explicitly designed to be driven by coding agents through a stable one-op-per-call CLI vocabulary, with JSON outputs, journaling and built-in guardrails; it directly discusses agent workflows and design for agents, making it an Agent-oriented tool despite not being an RWKV-specific agent. It supports RWKV-7 via the fla extra and recurrent models.",
+    "reasonLocalized": {
+      "en": "The README presents interpctl as an interpretability operations framework explicitly designed to be driven by coding agents through a stable one-op-per-call CLI vocabulary, with JSON outputs, journaling and built-in guardrails; it directly discusses agent workflows and design for agents, making it an Agent-oriented tool despite not being an RWKV-specific agent. It supports RWKV-7 via the fla extra and recurrent models.",
+      "zh": "README 明确说明 interpctl 被设计为由编码智能体（coding agents）通过稳定的“每次一操作”命令行词汇驱动，输出 JSON、带日志记录和内置校验防护，并直接讨论面向智能体的设计，因此属于 Agent 工具用途。它通过 fla 额外依赖支持 RWKV-7 与循环模型。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "It was built so that coding agents can do interpretability work through a small, stable vocabulary of ops (84,\neach documented in full by `interpctl help <op>`), with the checks that keep the numbers honest built in"
+      },
+      {
+        "path": "README.md",
+        "quote": "`interpctl` was specifically designed to be driven by coding agents\n  and tested with that workflow in mind: persistent model server, one-op-per-call CLI with compact JSON output,"
+      },
+      {
+        "path": "README.md",
+        "quote": "fla DeltaNet / Gated DeltaNet / RWKV-7 with the `fla` extra"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Drix10/ai-resources",
+    "lastPushed": "2026-12-06T14:05:04Z",
+    "reviewedAt": "2026-12-07T13:36:13.070Z",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "Model output failed validation after 3 attempts: Model review was not valid JSON",
+    "invalidModelOutput": true
+  },
+  {
+    "repositoryUrl": "https://github.com/MyrtleSoftware/vollo-model-zoo",
+    "lastPushed": "2026-12-07T13:30:24Z",
+    "reviewedAt": "2026-12-07T13:36:16.017Z",
+    "commitSha": "f28bd93f82d1a066d0d90a2558783703468d0551",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README presents this repository as a model zoo of PyTorch example models (including RWKV-6 and RWKV-7 time-mixing layers) intended to be compiled with the Vollo SDK for low-latency FPGA inference. It describes neural network architectures and benchmarking, not Agent applications, Agent frameworks, host-integrated Agent plugins, or Agent tool-use training/evaluation. The RWKV entries are single linear-attention/RNN layers with no Agent behavior, so the project is outside the Agent directory scope.",
+    "reasonLocalized": {
+      "en": "The README presents this repository as a model zoo of PyTorch example models (including RWKV-6 and RWKV-7 time-mixing layers) intended to be compiled with the Vollo SDK for low-latency FPGA inference. It describes neural network architectures and benchmarking, not Agent applications, Agent frameworks, host-integrated Agent plugins, or Agent tool-use training/evaluation. The RWKV entries are single linear-attention/RNN layers with no Agent behavior, so the project is outside the Agent directory scope.",
+      "zh": "README 将该仓库说明为一个 PyTorch 示例模型集合（包括 RWKV-6 和 RWKV-7 的 time-mixing 层），用于通过 Vollo SDK 编译以在 FPGA 上做低延迟推理。其内容是神经网络架构与基准测试，而非 Agent 应用、Agent 框架、宿主集成插件或 Agent 工具使用训练/评估。RWKV 条目只是单个线性注意力/RNN 层，没有 Agent 行为，因此不属于 Agent 目录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "This repo is a collection of example models (written in PyTorch) that you can\ncompile with the [Vollo SDK](https://vollo.myrtle.ai/latest/installation.html)\nto perform low-latency inference on a variety of FPGA accelerators."
+      },
+      {
+        "path": "README.md",
+        "quote": "[RWKV-6 (\"Finch\")](https://arxiv.org/abs/2404.05892) is a linear-attention RNN\nwith a matrix-valued state per head."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Interconnects-AI/tracked-models",
+    "lastPushed": "2026-12-07T13:07:03Z",
+    "reviewedAt": "2026-12-07T13:36:18.883Z",
+    "commitSha": "2c3594b7946b70efe492ebb8cb4165910cc0c10f",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "This repository is a curated CSV directory of HuggingFace models tracked for analytics by the ATOM Project. It does not describe any Agent application, framework, plugin, tool-use training, or evaluation system; RWKV appears only as one model family intentionally omitted from an arXiv mention list. It is outside the RWKV Agent directory scope.",
+    "reasonLocalized": {
+      "en": "This repository is a curated CSV directory of HuggingFace models tracked for analytics by the ATOM Project. It does not describe any Agent application, framework, plugin, tool-use training, or evaluation system; RWKV appears only as one model family intentionally omitted from an arXiv mention list. It is outside the RWKV Agent directory scope.",
+      "zh": "该仓库是 ATOM Project 用于分析追踪的 HuggingFace 模型 CSV 清单，并未描述任何 Agent 应用、框架、插件、工具使用训练或评测系统；RWKV 仅在 arXiv 提及列表中被特意省略的模型家族中出现。它不属于 RWKV Agent 目录的收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "LLaVA, Vicuna, Alpaca,\nOpenLLaMA, RWKV, LLaDA, and CogVLM/CogVideo are intentionally omitted from\nthis curated list"
+      },
+      {
+        "path": "README.md",
+        "quote": "The core HuggingFace models used to track metrics for [The ATOM Project](https://www.atomproject.ai/)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/phronic/laminar-open",
+    "lastPushed": "2026-12-07T12:54:23Z",
+    "reviewedAt": "2026-12-07T13:36:22.564Z",
+    "commitSha": "12dc086b3409869aeeb2e59325c1c6e12604e2f1",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes Laminar as a bare-metal C++/HIP/HSA LLM inference engine and OpenAI-compatible HTTP/SSE server for AMD Instinct GPUs. Its agent-related content covers the company's internal agent-assisted development process and sandboxed coding agents used to build and verify the engine, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. The only RWKV reference is a passing mention in a list of hybrid/recurrent model architectures supported by the Tandem State Cache, which is an ordinary inference feature rather than an Agent capability. The project is therefore outside the directory's scope.",
+    "reasonLocalized": {
+      "en": "The README describes Laminar as a bare-metal C++/HIP/HSA LLM inference engine and OpenAI-compatible HTTP/SSE server for AMD Instinct GPUs. Its agent-related content covers the company's internal agent-assisted development process and sandboxed coding agents used to build and verify the engine, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. The only RWKV reference is a passing mention in a list of hybrid/recurrent model architectures supported by the Tandem State Cache, which is an ordinary inference feature rather than an Agent capability. The project is therefore outside the directory's scope.",
+      "zh": "README 将 Laminar 描述为面向 AMD Instinct GPU 的裸金属 C++/HIP/HSA 大模型推理引擎，以及兼容 OpenAI 的 HTTP/SSE 服务器。其与 agent 相关的内容主要是公司内部使用 agent 辅助开发以及受沙箱约束的编码 agent 来构建和验证该引擎，而不是 RWKV Agent 应用、框架、宿主集成插件，或 Agent 工具使用训练/评测项目。唯一提到 RWKV 的地方是在 Tandem State Cache 支持的混合/循环模型架构列表中的顺带提及，属于普通推理特性而非 Agent 能力。因此该项目不在本目录收录范围内。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "**Bare-metal, zero-Python, GPU-resident LLM inference for AMD Instinct.**"
+      },
+      {
+        "path": "README.md",
+        "quote": "Runs in lockstep with `PagedKVCacheManager` for hybrid attention + recurrent/linear models (Mamba/SSM, DeltaNet/KDA, RWKV, Linear Attention)"
+      },
+      {
+        "path": "README.md",
+        "quote": "**Different by construction:** an open engine and a managed control plane, built ground up AI first and human approved."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/junwangchen1541/junwangchen1541",
+    "lastPushed": "2026-12-07T12:42:29Z",
+    "reviewedAt": "2026-12-07T13:36:25.058Z",
+    "commitSha": "ff181937debff0b43f853751f3bfcfdc9b1084e0",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is a personal profile/resume page for an undergraduate student. It mentions RWKV architecture only once as a personal interest topic and lists an Agent competition result; it does not describe any RWKV Agent application, framework, plugin, or training/evaluation project. No project with a described purpose and capabilities is present.",
+    "reasonLocalized": {
+      "en": "The README is a personal profile/resume page for an undergraduate student. It mentions RWKV architecture only once as a personal interest topic and lists an Agent competition result; it does not describe any RWKV Agent application, framework, plugin, or training/evaluation project. No project with a described purpose and capabilities is present.",
+      "zh": "该 README 是一名本科生的个人简介/简历页面。它仅在一次个人关注方向中提到 RWKV 架构，并列出一次 Agent 算法竞赛成绩；并未描述任何 RWKV Agent 应用、框架、插件或训练/评测项目。不存在具有明确用途与能力描述的项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "**近期关注**：多模态遥感、视觉基础模型、RWKV 架构与大模型应用、华为昇腾算子开发"
+      },
+      {
+        "path": "README.md",
+        "quote": "我是君往臣，中国海洋大学软件工程专业在读本科生，关注深度学习、遥感智能与算法竞赛。"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/presire/hazkey-community",
+    "lastPushed": "2026-12-07T12:32:14Z",
+    "reviewedAt": "2026-12-07T13:36:30.072Z",
+    "commitSha": "f96055f750784461c631bfe02a025ae82f2921d5",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a Japanese input method (IME) for Fcitx 5 and IBus that uses an RWKV-7-based neural kana-kanji conversion model (Nagamochi). This is text conversion/inference within an IME, not an RWKV Agent application, framework, host-integrated agent plugin, or Agent tool-use training/evaluation project. The RWKV mention relates only to a conversion model backend, which is a keyword-level model integration, not Agent functionality.",
+    "reasonLocalized": {
+      "en": "The README describes a Japanese input method (IME) for Fcitx 5 and IBus that uses an RWKV-7-based neural kana-kanji conversion model (Nagamochi). This is text conversion/inference within an IME, not an RWKV Agent application, framework, host-integrated agent plugin, or Agent tool-use training/evaluation project. The RWKV mention relates only to a conversion model backend, which is a keyword-level model integration, not Agent functionality.",
+      "zh": "README 描述的是面向 Fcitx 5 和 IBus 的日语输入法，使用基于 RWKV-7 的神经假名汉字转换模型（Nagamochi）。这属于输入法中的文本转换/推理，并非 RWKV Agent 应用、框架、宿主集成的 Agent 插件，也不是 Agent 工具使用训练或评测项目。RWKV 的出现仅作为转换模型后端，属于关键词层面的模型集成，而非 Agent 功能。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Hazkey Communityでは、標準のzenz系列に加えて、Qwen3ベースの**jinen-v2**モデルおよびRWKV-7ベースの**Nagamochi**モデル (実験的) に対応しています。"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/yuxuetr/llm-dag-tracer",
+    "lastPushed": "2026-12-07T12:31:48Z",
+    "reviewedAt": "2026-12-07T13:36:32.603Z",
+    "commitSha": "f90dd0d2eff1ca5b136ff033973f60ca0189b443",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "This README describes a zero-weight model architecture DAG and per-operator shape/dtype/FLOPs tracer with a Rust/PyO3 contract and safetensors auditing. It is a static architecture-analysis and trace-extraction tool, not an RWKV Agent application, framework, host-integrated plugin, or project for Agent tool-use training/evaluation. The only RWKV mention is a single entry in a list of hybrid linear-attention/SSM Decode caches, which is a keyword mention rather than documented Agent capability.",
+    "reasonLocalized": {
+      "en": "This README describes a zero-weight model architecture DAG and per-operator shape/dtype/FLOPs tracer with a Rust/PyO3 contract and safetensors auditing. It is a static architecture-analysis and trace-extraction tool, not an RWKV Agent application, framework, host-integrated plugin, or project for Agent tool-use training/evaluation. The only RWKV mention is a single entry in a list of hybrid linear-attention/SSM Decode caches, which is a keyword mention rather than documented Agent capability.",
+      "zh": "该 README 描述的是一个零权重模型架构 DAG 与逐算子 shape/dtype/FLOPs 追踪器，带有 Rust/PyO3 契约和 safetensors 审计功能。它是静态架构分析与轨迹提取工具，并非 RWKV Agent 应用、框架、宿主集成插件，也不是面向 Agent 工具使用训练或评估的项目。唯一的 RWKV 提及只是混合线性注意力/SSM Decode 缓存列表中的一项，属于关键词提及而非文档化的 Agent 能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Zero-weight Hugging Face multi-modality architecture DAG and per-operator tensor shape/dtype/FLOPs extractor"
+      },
+      {
+        "path": "README.md",
+        "quote": "hybrid linear-attention/SSM Decode caches (`Qwen3.5` GatedDeltaNet, `Bamba`, `GraniteMoeHybrid`, `RWKV`, `Zamba`)"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/christopherthompson81/inference.rs",
+    "lastPushed": "2026-12-07T12:23:53Z",
+    "reviewedAt": "2026-12-07T13:36:35.868Z",
+    "commitSha": "d74bf58cee08236c389f35afeaae8cd417ecf410",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README presents a general-purpose multi-modal model inference engine and server (a mistral.rs fork). RWKV-6/7 and ARWKV/QRWKV6 appear only as supported architectures in the model list, and the documented agent features (agentic loop, coding agent, tool calls) are generic engine/server capabilities, not RWKV-specific Agent applications, frameworks, plugins, or Agent tool-use training/evaluation projects. This is outside the directory's scope.",
+    "reasonLocalized": {
+      "en": "The README presents a general-purpose multi-modal model inference engine and server (a mistral.rs fork). RWKV-6/7 and ARWKV/QRWKV6 appear only as supported architectures in the model list, and the documented agent features (agentic loop, coding agent, tool calls) are generic engine/server capabilities, not RWKV-specific Agent applications, frameworks, plugins, or Agent tool-use training/evaluation projects. This is outside the directory's scope.",
+      "zh": "README 介绍的是一个通用多模态模型推理引擎与服务器（mistral.rs 的分支）。RWKV-6/7 与 ARWKV/QRWKV6 仅作为支持模型列表中的架构出现，README 记载的 Agent 功能（agentic 循环、编码 agent、工具调用）属于通用引擎/服务器能力，而非 RWKV 专属的 Agent 应用、框架、插件，也不是 Agent 工具使用训练或评测项目，因此不在本目录范围内。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Mamba, Falcon-Mamba, Mamba-2 (Mamba-Codestral), RWKV-6, RWKV-7, the RWKV-Qwen hybrids ARWKV and QRWKV6, HunYuan, Kimi-Linear, LFM2 and more, dense and MoE"
+      },
+      {
+        "path": "README.md",
+        "quote": "inference.rs loads a model from a Hugging Face repo, a local directory or a GGUF file."
+      },
+      {
+        "path": "README.md",
+        "quote": "**Agentic loop:** a server-side [agentic loop](https://github.com/christopherthompson81/inference.rs/blob/master/docs/src/content/docs/guides/agents/index.md) that runs tools and feeds results back."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/espnet/espnet",
+    "lastPushed": "2026-12-07T13:26:21Z",
+    "reviewedAt": "2026-12-07T13:36:38.949Z",
+    "commitSha": "6cbffcc0ba05e3bd027b3dc4891521fb7cfe1bf8",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "ESPnet is an end-to-end speech processing toolkit covering ASR, TTS, translation, enhancement, diarization and related tasks. The README mentions an MCP server that exposes speech tasks as tools to agents and a spoken-dialogue template, but the project itself is a speech toolkit, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; the single RWKV mention is a Transducer decoder/attention variant, not an Agent capability.",
+    "reasonLocalized": {
+      "en": "ESPnet is an end-to-end speech processing toolkit covering ASR, TTS, translation, enhancement, diarization and related tasks. The README mentions an MCP server that exposes speech tasks as tools to agents and a spoken-dialogue template, but the project itself is a speech toolkit, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; the single RWKV mention is a Transducer decoder/attention variant, not an Agent capability.",
+      "zh": "ESPnet 是一个端到端语音处理工具包，涵盖语音识别、语音合成、翻译、增强、说话人分离等任务。README 提到一个把语音任务作为工具提供给智能体的 MCP 服务器以及语音对话模板，但项目本身是语音工具包，并非 RWKV 智能体应用、框架、宿主集成插件或智能体工具使用训练/评测项目；唯一一次 RWKV 提及是 Transducer 解码器/注意力变体，并非智能体能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "ESPnet is an end-to-end speech processing toolkit built on [PyTorch](https://pytorch.org/)."
+      },
+      {
+        "path": "README.md",
+        "quote": "Decoder w/ parameters shared across blocks supporting RNN, stateless w/ 1D Conv, [MEGA](https://arxiv.org/abs/2209.10655), and [RWKV](https://arxiv.org/abs/2305.13048)."
+      },
+      {
+        "path": "README.md",
+        "quote": "An [MCP](https://modelcontextprotocol.io/) server offering the same six tasks as tools, so Claude, Cursor or another agent calls them itself."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/paiml/apr-cookbook",
+    "lastPushed": "2026-12-07T12:09:53Z",
+    "reviewedAt": "2026-12-07T13:36:42.141Z",
+    "commitSha": "4b5c24c5cdf2dbfa9bff5e5ad2b661de1ae8f808",
+    "reviewMethod": "readme",
+    "reviewStatus": "deferred",
+    "reason": "The supplied README is truncated and describes apr-cookbook as an umbrella cookbook of executable pure-Rust examples for the PAIML sovereign AI stack (bundling, training, inference, serving, deployment). RWKV-7 appears only once, as an architecture descriptor covered by family-smoke recipes alongside many other model families; there is no described RWKV-focused Agent application, framework, plugin, or tool-use training/evaluation project. The Agent-related entries are isolated example names (e.g., tool-use, MCP, chat) rather than a clearly described RWKV Agent project, so the README is insufficient to classify confidently either way.",
+    "reasonLocalized": {
+      "en": "The supplied README is truncated and describes apr-cookbook as an umbrella cookbook of executable pure-Rust examples for the PAIML sovereign AI stack (bundling, training, inference, serving, deployment). RWKV-7 appears only once, as an architecture descriptor covered by family-smoke recipes alongside many other model families; there is no described RWKV-focused Agent application, framework, plugin, or tool-use training/evaluation project. The Agent-related entries are isolated example names (e.g., tool-use, MCP, chat) rather than a clearly described RWKV Agent project, so the README is insufficient to classify confidently either way.",
+      "zh": "提供的 README 被截断，其内容将 apr-cookbook 描述为 PAIML 主权 AI 栈的纯 Rust 可执行示例合集（打包、训练、推理、服务、部署）。RWKV-7 仅作为众多模型家族之一在 family-smoke 配方中被提及，没有描述任何以 RWKV 为核心的 Agent 应用、框架、插件，或 Agent 工具使用训练/评估项目。与 Agent 相关的条目只是零散的示例名称（如 tool-use、MCP、chat），并非清晰描述的 RWKV Agent 项目，因此 README 信息不足以明确归类。"
+    },
+    "evidence": []
+  },
+  {
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastPushed": "2026-12-07T13:20:22Z",
+    "reviewedAt": "2026-12-07T13:36:48.317Z",
+    "commitSha": "233e4a6e374763c88ff6ff62f43334305edd82d8",
+    "reviewMethod": "readme",
+    "reviewStatus": "included",
+    "reason": "README describes an RWKV-based desktop assistant with an Agent system (personal assistant, coding, knowledge-work, and custom agents), local RWKV inference via llama.cpp, smart routing to remote APIs, and ecosystem support for Skills and MCP. This clearly matches RWKV Agent applications and frameworks.",
+    "reasonLocalized": {
+      "en": "README describes an RWKV-based desktop assistant with an Agent system (personal assistant, coding, knowledge-work, and custom agents), local RWKV inference via llama.cpp, smart routing to remote APIs, and ecosystem support for Skills and MCP. This clearly matches RWKV Agent applications and frameworks.",
+      "zh": "README 描述了一个基于 RWKV 的桌面助手，包含 Agent 系统（个人助理、编码、知识工作与自定义 Agent），通过 llama.cpp 进行本地 RWKV 推理，智能路由到远程 API，并支持 Skills 与 MCP 生态。明确符合 RWKV Agent 应用与框架的收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "It integrates an Agent system, local inference engines, and desktop companion forms into a single standalone desktop application."
+      },
+      {
+        "path": "README.md",
+        "quote": "**RWKV Local Inference**: runs RWKV models locally for LLM text inference first"
+      },
+      {
+        "path": "README.md",
+        "quote": "**Agent System**: personal assistant, coding agent, knowledge-work agent, custom agents"
+      },
+      {
+        "path": "README.md",
+        "quote": "Supports Skills, MCP (including MCP App), custom Agents, and on-demand Mini Apps."
+      },
+      {
+        "path": "README.md",
+        "quote": "llama.cpp | RWKV (LLM), Qwen3 (ASR / TTS) | Local inference engine"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/leuas/incremental_reader_native",
+    "lastPushed": "2026-12-07T11:57:10Z",
+    "reviewedAt": "2026-12-07T13:36:50.578Z",
+    "commitSha": "05a37e319d9d2ccb7a2821f1c51d97bb7caa0d4a",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a native macOS incremental-reading and spaced-repetition app that uses an on-device RWKV model for review scheduling. It is an RWKV-powered application, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; no agentic behavior or execution loop is documented.",
+    "reasonLocalized": {
+      "en": "The README describes a native macOS incremental-reading and spaced-repetition app that uses an on-device RWKV model for review scheduling. It is an RWKV-powered application, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; no agentic behavior or execution loop is documented.",
+      "zh": "README 描述的是一个原生 macOS 渐进阅读与间隔重复应用，使用端侧 RWKV 模型进行复习调度。它是 RWKV 驱动的应用，而非 RWKV Agent 应用、框架、宿主集成插件或 Agent 工具使用训练/评估项目；未记录任何 Agent 行为或执行循环。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A fully native macOS app (SwiftUI + AppKit + Rust) for incremental reading and spaced-repetition scheduling on Apple Silicon."
+      },
+      {
+        "path": "README.md",
+        "quote": "Review scheduling is powered by an on-device RWKV model."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/clanker25/LlamaFactory",
+    "lastPushed": "2026-12-07T11:30:32Z",
+    "reviewedAt": "2026-12-07T13:36:53.442Z",
+    "commitSha": "6859dfc02dae114fed405db289a8cd0ea1403753",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes LlamaFactory as a general-purpose LLM fine-tuning framework (training, tuning, inference, deployment). Although it mentions 'tool using' as a supported task and 'agent tuning' in the changelog, it is not an RWKV Agent application, framework, plugin, or an Agent tool-use training/evaluation project. It concerns general LLM training and the keyword mentions do not establish Agent relevance.",
+    "reasonLocalized": {
+      "en": "The README describes LlamaFactory as a general-purpose LLM fine-tuning framework (training, tuning, inference, deployment). Although it mentions 'tool using' as a supported task and 'agent tuning' in the changelog, it is not an RWKV Agent application, framework, plugin, or an Agent tool-use training/evaluation project. It concerns general LLM training and the keyword mentions do not establish Agent relevance.",
+      "zh": "README 将 LlamaFactory 描述为通用的大语言模型微调框架（训练、调优、推理、部署）。虽然它把“tool using”列为支持的任务，并在更新日志中提到“agent tuning”，但它并非 RWKV Agent 应用、框架、插件，也不是 Agent 工具使用训练或评测项目；它关注通用 LLM 训练，仅有关键词提及不足以确立 Agent 相关性。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Easily fine-tune 100+ large language models with zero-code [CLI](#quickstart) and [Web UI](#fine-tuning-with-llama-board-gui-powered-by-gradio)"
+      },
+      {
+        "path": "README.md",
+        "quote": "Integrated methods**: (Continuous) pre-training, (multimodal) supervised fine-tuning, reward modeling, PPO, DPO, KTO, ORPO, etc."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/danbev/learning-ai",
+    "lastPushed": "2026-12-07T11:30:05Z",
+    "reviewedAt": "2026-12-07T13:36:55.908Z",
+    "commitSha": "4aa3dca2ba96987cea7c13d36b83eba28532611b",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a personal notes-and-exploration repository focused on AI/ML fundamentals, model architectures, inference, hardware acceleration, and assorted code examples. It only lists an RWKV architecture note and general Agent/ReAct/RAG notes; it documents no RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. It is therefore outside scope.",
+    "reasonLocalized": {
+      "en": "The README describes a personal notes-and-exploration repository focused on AI/ML fundamentals, model architectures, inference, hardware acceleration, and assorted code examples. It only lists an RWKV architecture note and general Agent/ReAct/RAG notes; it documents no RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. It is therefore outside scope.",
+      "zh": "该 README 描述的是一个个人笔记与探索仓库，侧重 AI/ML 基础、模型架构、推理、硬件加速及各类代码示例。其中仅列出 RWKV 架构笔记以及通用的 Agent/ReAct/RAG 笔记，并未记录任何 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评估项目，因此不在收录范围内。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "This repository contains notes and code examples related to AI/ML, with a focus on\nunderstanding the fundamentals of large language models, inference engines, and hardware acceleration."
+      },
+      {
+        "path": "README.md",
+        "quote": "  * [RWKV](./notes/architectures/rwkv.md)"
+      },
+      {
+        "path": "README.md",
+        "quote": "### Agents & Applications\n\n* [Agents Overview](./notes/agents/)"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/jiangge/pi-cache-optimizer",
+    "lastPushed": "2026-12-07T11:20:35Z",
+    "reviewedAt": "2026-12-07T13:36:58.549Z",
+    "commitSha": "e299b80427f1b273a0759c630c73649480d1643a",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a Pi extension that optimizes provider-side prompt/KV cache hit rates, cache keys, footer statistics, and compat diagnostics. It is not an RWKV Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation; RWKV is not mentioned, and the caching/observability tooling is outside the Agent scope defined here.",
+    "reasonLocalized": {
+      "en": "The README describes a Pi extension that optimizes provider-side prompt/KV cache hit rates, cache keys, footer statistics, and compat diagnostics. It is not an RWKV Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation; RWKV is not mentioned, and the caching/observability tooling is outside the Agent scope defined here.",
+      "zh": "该 README 描述的是一个 Pi 扩展，用于优化服务端提示词/KV 缓存命中率、缓存键、页脚统计和兼容性诊断。它不是 RWKV Agent 应用、框架、宿主集成插件，也不专注于 Agent 工具使用训练或评估；文中未提及 RWKV，且此类缓存与可观测性工具不属于此处定义的 Agent 范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Pi extension for improving provider-side KV / prompt cache hit rates."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Nice0o0/RWKV-Infer4CUDA",
+    "lastPushed": "2026-12-07T11:09:26Z",
+    "reviewedAt": "2026-12-07T13:37:01.280Z",
+    "commitSha": "2aa51d904cc656628ad7a5b3cbcb41fdd0c0ec60",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README documents a pure-CUDA RWKV-7 inference engine, quantization tooling, streaming CLI, and OpenAI-compatible serving stack with continuous batching and caching. It describes no Agent application, agent framework, host-integrated agent plugin, or agent tool-use training/evaluation. The chat-completions HTTP endpoint is a general model-serving interface, which the curation criteria explicitly treat as insufficient for inclusion.",
+    "reasonLocalized": {
+      "en": "The README documents a pure-CUDA RWKV-7 inference engine, quantization tooling, streaming CLI, and OpenAI-compatible serving stack with continuous batching and caching. It describes no Agent application, agent framework, host-integrated agent plugin, or agent tool-use training/evaluation. The chat-completions HTTP endpoint is a general model-serving interface, which the curation criteria explicitly treat as insufficient for inclusion.",
+      "zh": "README 描述的是一个纯 CUDA 的 RWKV-7 推理引擎、量化工具、流式 CLI 以及兼容 OpenAI 的服务栈（含连续批处理与缓存）。它没有描述 Agent 应用、Agent 框架、宿主集成的 Agent 插件，也没有 Agent 工具使用训练或评测。其中的 chat-completions HTTP 接口属于通用模型服务接口，按筛选标准本身不足以入选。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "lightweight, standalone CUDA inference engine and OpenAI-compatible serving stack built specifically for **RWKV-7**"
+      },
+      {
+        "path": "README.md",
+        "quote": "OpenAI-compatible HTTP server (`/v1/chat/completions`, `/v1/batch/completions`, `/v1/models`, `/state/*`), continuous batching, VRAM/RAM prefix caching, SQLite state persistence"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Thibault-GAREL/Transformer_alternative",
+    "lastPushed": "2026-12-07T10:25:50Z",
+    "reviewedAt": "2026-12-07T13:37:06.211Z",
+    "commitSha": "4031d4665e78ba22cee94525f01c5c0b969eec97",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README is a set of educational notes surveying Transformer alternatives (SSMs, linear attention, RWKV/xLSTM, hybrids, diffusion, test-time memory). It briefly mentions RWKV-7 only as an architecture reference and does not describe an RWKV Agent application, framework, plugin, or agent tool-use training/evaluation project; it is outside the Agent directory scope.",
+    "reasonLocalized": {
+      "en": "The README is a set of educational notes surveying Transformer alternatives (SSMs, linear attention, RWKV/xLSTM, hybrids, diffusion, test-time memory). It briefly mentions RWKV-7 only as an architecture reference and does not describe an RWKV Agent application, framework, plugin, or agent tool-use training/evaluation project; it is outside the Agent directory scope.",
+      "zh": "该 README 是一组教学笔记，综述 Transformer 的替代方案（SSM、线性注意力、RWKV/xLSTM、混合架构、扩散、测试时记忆）。它仅简要提及 RWKV-7 作为架构参考，并未描述 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评测项目，因此超出 Agent 目录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "These learning notes are the third of a series, after [Original LLM]"
+      },
+      {
+        "path": "README.md",
+        "quote": "RWKV-7 generalises the delta rule, and xLSTM-7B trains **3.5x faster** than a transformer of equal size through multiplicative gating."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/clanker25/ollama",
+    "lastPushed": "2026-12-07T10:01:15Z",
+    "reviewedAt": "2026-12-07T13:37:09.741Z",
+    "commitSha": "1c01895c1431d75abbea3fbb6c8778f872cd9591",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes Ollama, a local/cloud model runner with a REST API, CLI, SDKs and a large catalog of third-party community integrations. It does not document an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project; RWKV-Runner appears only as one line in a list of desktop clients, which is a keyword mention rather than a described RWKV Agent capability.",
+    "reasonLocalized": {
+      "en": "The README describes Ollama, a local/cloud model runner with a REST API, CLI, SDKs and a large catalog of third-party community integrations. It does not document an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project; RWKV-Runner appears only as one line in a list of desktop clients, which is a keyword mention rather than a described RWKV Agent capability.",
+      "zh": "该 README 介绍的是 Ollama——一个本地/云端模型运行器，提供 REST API、CLI、SDK 以及大量第三方社区集成列表。它并未描述 RWKV Agent 应用、框架、插件或 Agent 工具调用训练/评估项目；RWKV-Runner 仅作为桌面客户端列表中的一行出现，属于关键词提及而非已描述的 RWKV Agent 能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Ollama has a REST API for running and managing models."
+      },
+      {
+        "path": "README.md",
+        "quote": "- [RWKV-Runner](https://github.com/josStorer/RWKV-Runner) - Multi-model desktop runner"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/cocomohacomo/edge-rag-api",
+    "lastPushed": "2026-12-07T09:16:56Z",
+    "reviewedAt": "2026-12-07T13:37:12.206Z",
+    "commitSha": "ae18e842e06f5da28982663c693e7f06a547f9d3",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes an offline Windows RAG prototype focused on document ingestion, Japanese BM25/bigram search, and an evidence-extraction answering pipeline. RWKV/llama.cpp appears only as an optional local LLM connection for answer generation; the project is not an RWKV Agent application or framework, and no agent loop, tool use, or host-integrated plugin is documented.",
+    "reasonLocalized": {
+      "en": "The README describes an offline Windows RAG prototype focused on document ingestion, Japanese BM25/bigram search, and an evidence-extraction answering pipeline. RWKV/llama.cpp appears only as an optional local LLM connection for answer generation; the project is not an RWKV Agent application or framework, and no agent loop, tool use, or host-integrated plugin is documented.",
+      "zh": "README 描述的是一个 Windows 离线 RAG 原型，重点是文档入库、日文 BM25/bigram 检索和基于证据摘录的回答流水线。RWKV/llama.cpp 仅作为可选的本地 LLM 接入用于生成回答；该项目并非 RWKV Agent 应用或框架，也未记录 Agent 循环、工具调用或宿主集成插件。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "初版はBM25/日本語文字bigramによる語彙検索です。ONNX埋め込み・ベクトル検索は未実装。"
+      },
+      {
+        "path": "README.md",
+        "quote": "ローカルRWKV/llama.cppを接続する場合は、llama-serverをloopbackで起動したうえで `config/config.json` の `llm.enabled` を `true` にします。"
+      }
+    ]
   }
 ]
