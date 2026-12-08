@@ -1,90 +1,11 @@
 ﻿[
     {
-        "创建用户名": "kdubovikov",
-        "用户头像": "https://avatars.githubusercontent.com/u/832185?v=4",
-        "GitHub地址": "https://github.com/kdubovikov/interpctl",
-        "项目名称": "interpctl",
-        "创建时间": "2026-12-01T14:03:33Z",
-        "最后更新时间": "2026-12-07T12:03:15Z",
-        "主要语言": "Python",
-        "许可证": "Apache-2.0",
-        "Stars": 0,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "Agent-driven interpretability operations framework/CLI",
-            "zh": "由智能体驱动的可解释性操作框架/命令行工具"
-        },
-        "介绍": {
-            "en": "interpctl is an interface and validation framework for running mechanistic-interpretability operations one call at a time against a long-running server holding a Hugging Face causal LM. A thin CLI or HTTP client sends one operation per call and gets JSON back, so researchers or coding agents can inspect results and decide the next step. It includes built-in validation (controls, identity checks, edit gates, claim checking) and supports dense transformers plus linear-recurrent/hybrid models including RWKV-7 via the fla extra.",
-            "zh": "interpctl 是一个接口与验证框架，用于针对长期运行、加载 Hugging Face 因果语言模型的服务端逐次执行机制可解释性操作。轻量命令行或 HTTP 客户端每次发送一个操作并以 JSON 返回结果，使研究者或编码智能体可查看结果并决定下一步。它内置验证（controls、恒等检查、编辑门控、声明检查），支持稠密 Transformer 以及线性循环/混合模型，包括通过 fla 额外依赖支持的 RWKV-7。"
-        },
-        "Agent循环判断": {
-            "en": "The README documents an agent-directed workflow rather than an autonomous internal loop: a coding agent working through a shell issues one op per CLI call, reads the compact JSON result, and decides what to try next. It states the project was designed and tested for that workflow, but does not document an autonomous planning loop inside interpctl itself.",
-            "zh": "README 描述的是面向智能体的工作流，而非其内部的自主循环：编码智能体通过 shell 每次调用一个操作，读取紧凑的 JSON 结果，再决定下一步尝试什么。它说明项目为该工作流设计和测试，但未记录 interpctl 自身内部的自主规划循环。"
-        },
-        "主要能力": {
-            "en": [
-                "Persistent model server with one-op-per-call CLI and JSON output",
-                "84 documented ops with per-op help",
-                "Session journaling to journal.jsonl and file-backed .npy arrays",
-                "Built-in validation: controls, per-op identity checks, edit gate with same-norm random control, edit_check_inert, claim checker",
-                "Dense transformer support (Qwen3, Llama, Gemma-2 and others) and linear-recurrent/hybrid models including RWKV-7 via the fla extra",
-                "Intervention and sweep ops (patch_sweep, head_sweep, atp, ablate, etc.) and weight-edit sessions with export/import and LoRA export",
-                "Token-authenticated server bound to loopback by default"
-            ],
-            "zh": [
-                "常驻模型服务端，命令行每次一操作并输出 JSON",
-                "84 个已记录操作，支持 interpctl help <op> 逐项查阅",
-                "会话日志写入 journal.jsonl，大数组以 .npy 文件保存",
-                "内置验证：controls、逐操作恒等检查、带同范数随机对照的编辑门控、edit_check_inert、声明检查器",
-                "支持稠密 Transformer（Qwen3、Llama、Gemma-2 等）以及线性循环/混合模型，包括通过 fla 额外依赖支持的 RWKV-7",
-                "干预与扫描操作（patch_sweep、head_sweep、atp、ablate 等）以及可导出/导入和导出 LoRA 的权重编辑会话",
-                "默认绑定回环地址、带令牌认证的服务端"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "README states it does not test whether these tools make an agent a better interpretability researcher",
-                "Remote/vLLM execution is described as future work",
-                "Some op/family combinations are refused, and fla columns require CUDA and some are still unchecked",
-                "Support for non-Qwen dense families such as Llama-3.2 real checkpoint column not filled"
-            ],
-            "zh": [
-                "README 表示未测试这些工具是否让智能体成为更好的可解释性研究者",
-                "远程/vLLM 执行被描述为未来工作",
-                "部分操作/模型族组合会被拒绝，fla 列需要 CUDA 且部分仍未检查",
-                "除 Qwen 外的稠密模型族（如 Llama-3.2 真实检查点列）尚未填充"
-            ]
-        },
-        "支持平台": {
-            "en": "Python >= 3.11 on CPU, CUDA and MPS; optional fla extra requires CUDA; remote GPU serving described via server binding and SSH tunnel",
-            "zh": "Python >= 3.11，支持 CPU、CUDA 与 MPS；可选 fla 额外依赖需要 CUDA；远程 GPU 服务通过服务端绑定和 SSH 隧道描述"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/kdubovikov/interpctl/blob/aef2b025a4848a184d016910242b737ecba0055c/README.md"
-            ],
-            "zh": [
-                "https://github.com/kdubovikov/interpctl/blob/aef2b025a4848a184d016910242b737ecba0055c/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "The README explicitly frames interpctl as a framework built for coding agents to perform interpretability work through a stable op vocabulary, with agent-oriented design (single-op CLI, JSON, journaling, guardrails), and it documents support for RWKV-7 among linear-recurrent models.",
-            "zh": "README 明确将 interpctl 定位为供编码智能体通过稳定操作词汇执行可解释性工作的框架，具有面向智能体的设计（单操作命令行、JSON、日志、校验防护），并说明在线性循环模型中支持 RWKV-7。"
-        }
-    },
-    {
         "创建用户名": "cgisky1980",
         "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
         "GitHub地址": "https://github.com/cgisky1980/AI00-X",
         "项目名称": "AI00-X",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-07T13:20:22Z",
+        "最后更新时间": "2026-12-08T03:13:36Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 5,
@@ -167,7 +88,7 @@
         "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
         "项目名称": "ai00-x-client",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-07T13:20:22Z",
+        "最后更新时间": "2026-12-08T03:13:36Z",
         "主要语言": "Rust",
         "许可证": "MIT",
         "Stars": 5,
@@ -234,7 +155,7 @@
         "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
         "项目名称": "dsh-rwkv-plugin",
         "创建时间": "2026-11-03T11:41:16Z",
-        "最后更新时间": "2026-12-07T07:49:32Z",
+        "最后更新时间": "2026-12-08T00:59:24Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 3,
@@ -313,6 +234,85 @@
         "分类依据": {
             "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
             "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
+        }
+    },
+    {
+        "创建用户名": "kdubovikov",
+        "用户头像": "https://avatars.githubusercontent.com/u/832185?v=4",
+        "GitHub地址": "https://github.com/kdubovikov/interpctl",
+        "项目名称": "interpctl",
+        "创建时间": "2026-12-01T14:03:33Z",
+        "最后更新时间": "2026-12-07T12:03:15Z",
+        "主要语言": "Python",
+        "许可证": "Apache-2.0",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "Agent-driven interpretability operations framework/CLI",
+            "zh": "由智能体驱动的可解释性操作框架/命令行工具"
+        },
+        "介绍": {
+            "en": "interpctl is an interface and validation framework for running mechanistic-interpretability operations one call at a time against a long-running server holding a Hugging Face causal LM. A thin CLI or HTTP client sends one operation per call and gets JSON back, so researchers or coding agents can inspect results and decide the next step. It includes built-in validation (controls, identity checks, edit gates, claim checking) and supports dense transformers plus linear-recurrent/hybrid models including RWKV-7 via the fla extra.",
+            "zh": "interpctl 是一个接口与验证框架，用于针对长期运行、加载 Hugging Face 因果语言模型的服务端逐次执行机制可解释性操作。轻量命令行或 HTTP 客户端每次发送一个操作并以 JSON 返回结果，使研究者或编码智能体可查看结果并决定下一步。它内置验证（controls、恒等检查、编辑门控、声明检查），支持稠密 Transformer 以及线性循环/混合模型，包括通过 fla 额外依赖支持的 RWKV-7。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents an agent-directed workflow rather than an autonomous internal loop: a coding agent working through a shell issues one op per CLI call, reads the compact JSON result, and decides what to try next. It states the project was designed and tested for that workflow, but does not document an autonomous planning loop inside interpctl itself.",
+            "zh": "README 描述的是面向智能体的工作流，而非其内部的自主循环：编码智能体通过 shell 每次调用一个操作，读取紧凑的 JSON 结果，再决定下一步尝试什么。它说明项目为该工作流设计和测试，但未记录 interpctl 自身内部的自主规划循环。"
+        },
+        "主要能力": {
+            "en": [
+                "Persistent model server with one-op-per-call CLI and JSON output",
+                "84 documented ops with per-op help",
+                "Session journaling to journal.jsonl and file-backed .npy arrays",
+                "Built-in validation: controls, per-op identity checks, edit gate with same-norm random control, edit_check_inert, claim checker",
+                "Dense transformer support (Qwen3, Llama, Gemma-2 and others) and linear-recurrent/hybrid models including RWKV-7 via the fla extra",
+                "Intervention and sweep ops (patch_sweep, head_sweep, atp, ablate, etc.) and weight-edit sessions with export/import and LoRA export",
+                "Token-authenticated server bound to loopback by default"
+            ],
+            "zh": [
+                "常驻模型服务端，命令行每次一操作并输出 JSON",
+                "84 个已记录操作，支持 interpctl help <op> 逐项查阅",
+                "会话日志写入 journal.jsonl，大数组以 .npy 文件保存",
+                "内置验证：controls、逐操作恒等检查、带同范数随机对照的编辑门控、edit_check_inert、声明检查器",
+                "支持稠密 Transformer（Qwen3、Llama、Gemma-2 等）以及线性循环/混合模型，包括通过 fla 额外依赖支持的 RWKV-7",
+                "干预与扫描操作（patch_sweep、head_sweep、atp、ablate 等）以及可导出/导入和导出 LoRA 的权重编辑会话",
+                "默认绑定回环地址、带令牌认证的服务端"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "README states it does not test whether these tools make an agent a better interpretability researcher",
+                "Remote/vLLM execution is described as future work",
+                "Some op/family combinations are refused, and fla columns require CUDA and some are still unchecked",
+                "Support for non-Qwen dense families such as Llama-3.2 real checkpoint column not filled"
+            ],
+            "zh": [
+                "README 表示未测试这些工具是否让智能体成为更好的可解释性研究者",
+                "远程/vLLM 执行被描述为未来工作",
+                "部分操作/模型族组合会被拒绝，fla 列需要 CUDA 且部分仍未检查",
+                "除 Qwen 外的稠密模型族（如 Llama-3.2 真实检查点列）尚未填充"
+            ]
+        },
+        "支持平台": {
+            "en": "Python >= 3.11 on CPU, CUDA and MPS; optional fla extra requires CUDA; remote GPU serving described via server binding and SSH tunnel",
+            "zh": "Python >= 3.11，支持 CPU、CUDA 与 MPS；可选 fla 额外依赖需要 CUDA；远程 GPU 服务通过服务端绑定和 SSH 隧道描述"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/kdubovikov/interpctl/blob/aef2b025a4848a184d016910242b737ecba0055c/README.md"
+            ],
+            "zh": [
+                "https://github.com/kdubovikov/interpctl/blob/aef2b025a4848a184d016910242b737ecba0055c/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README explicitly frames interpctl as a framework built for coding agents to perform interpretability work through a stable op vocabulary, with agent-oriented design (single-op CLI, JSON, journaling, guardrails), and it documents support for RWKV-7 among linear-recurrent models.",
+            "zh": "README 明确将 interpctl 定位为供编码智能体通过稳定操作词汇执行可解释性工作的框架，具有面向智能体的设计（单操作命令行、JSON、日志、校验防护），并说明在线性循环模型中支持 RWKV-7。"
         }
     },
     {
@@ -2743,7 +2743,7 @@
         "最后更新时间": "2026-08-09T04:39:41Z",
         "主要语言": "Python",
         "许可证": null,
-        "Stars": 8,
+        "Stars": 9,
         "Watch": 0,
         "Fork": 3,
         "项目类型": {

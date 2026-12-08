@@ -1,16 +1,8 @@
 [
   {
-    "projectName": "interpctl",
-    "repositoryUrl": "https://github.com/kdubovikov/interpctl",
-    "lastUpdated": "2026-12-07T12:03:15Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-07T13:20:22Z",
+    "lastUpdated": "2026-12-08T03:13:36Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -18,7 +10,7 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-07T13:20:22Z",
+    "lastUpdated": "2026-12-08T03:13:36Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -26,9 +18,17 @@
   {
     "projectName": "dsh-rwkv-plugin",
     "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-07T07:49:32Z",
+    "lastUpdated": "2026-12-08T00:59:24Z",
     "stars": 3,
     "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "interpctl",
+    "repositoryUrl": "https://github.com/kdubovikov/interpctl",
+    "lastUpdated": "2026-12-07T12:03:15Z",
+    "stars": 0,
+    "forks": 0,
     "watchers": 0
   },
   {
@@ -307,7 +307,7 @@
     "projectName": "rwkv-skills",
     "repositoryUrl": "https://github.com/rwkv-rs/rwkv-skills",
     "lastUpdated": "2026-08-09T04:39:41Z",
-    "stars": 8,
+    "stars": 9,
     "forks": 3,
     "watchers": 0
   },
