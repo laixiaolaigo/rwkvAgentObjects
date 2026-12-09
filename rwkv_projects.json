@@ -1,5 +1,47 @@
 [
   {
+    "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
+    "owner": "cgisky1980",
+    "name": "rwkv-rsv",
+    "category": "inference",
+    "summary": {
+      "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
+      "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-09T15:39:35Z",
+    "stars": 4,
+    "watchers": 0,
+    "forks": 0,
+    "language": "Rust",
+    "license": "MIT",
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Quantization and compression",
+      "zh": "量化与压缩"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
+    "owner": "Alic-Li",
+    "name": "rwkv_lightning_cuda",
+    "category": "inference",
+    "summary": {
+      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
+      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-09T15:31:43Z",
+    "stars": 17,
+    "watchers": 0,
+    "forks": 5,
+    "language": "C++",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
     "owner": "rwkv-rs",
     "name": "any2rwkv",
@@ -8,7 +50,7 @@
       "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
       "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
     },
-    "lastUpdated": "2026-12-08T12:36:49Z",
+    "lastUpdated": "2026-12-09T09:53:55Z",
     "stars": 6,
     "watchers": 0,
     "forks": 2,
@@ -21,21 +63,21 @@
     }
   },
   {
-    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
-    "owner": "Alic-Li",
-    "name": "rwkv_lightning_cuda",
+    "repositoryUrl": "https://github.com/BBuf/flash-rwkv",
+    "owner": "BBuf",
+    "name": "flash-rwkv",
     "category": "inference",
     "summary": {
-      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
-      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+      "en": "flash-rwkv provides RWKV inference, deployment, runtime, or serving support.",
+      "zh": "flash-rwkv 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-12-08T10:52:11Z",
-    "stars": 17,
-    "watchers": 0,
-    "forks": 5,
-    "language": "C++",
+    "lastUpdated": "2026-12-09T02:14:04Z",
+    "stars": 32,
+    "watchers": 1,
+    "forks": 2,
+    "language": "Python",
     "license": null,
-    "sourcePage": 1,
+    "sourcePage": 7,
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
@@ -81,27 +123,6 @@
     "projectType": {
       "en": "Inference backend",
       "zh": "推理后端"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/cgisky1980/rwkv-rsv",
-    "owner": "cgisky1980",
-    "name": "rwkv-rsv",
-    "category": "inference",
-    "summary": {
-      "en": "RWKV-7 inference engine in Rust (Vulkan compute shaders) with fp16/any4/int8 quantization paths",
-      "zh": "rwkv-rsv 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-12-04T19:38:58Z",
-    "stars": 4,
-    "watchers": 0,
-    "forks": 0,
-    "language": "Rust",
-    "license": "MIT",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Quantization and compression",
-      "zh": "量化与压缩"
     }
   },
   {
@@ -282,7 +303,7 @@
       "zh": "MagicWX 是面向 RWKV 用户的易用应用或开箱即用工具。"
     },
     "lastUpdated": "2026-11-09T07:39:46Z",
-    "stars": 868,
+    "stars": 869,
     "watchers": 24,
     "forks": 364,
     "language": "Kotlin",
@@ -324,7 +345,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14802,
+    "stars": 14804,
     "watchers": 137,
     "forks": 1026,
     "language": "Python",
@@ -347,7 +368,7 @@
     "lastUpdated": "2026-11-03T01:56:26Z",
     "stars": 102,
     "watchers": 3,
-    "forks": 6,
+    "forks": 7,
     "language": "Python",
     "license": null,
     "sourcePage": 2,
@@ -366,7 +387,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6508,
+    "stars": 6506,
     "watchers": 47,
     "forks": 594,
     "language": "TypeScript",
@@ -618,7 +639,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4490,
+    "stars": 4492,
     "watchers": 37,
     "forks": 617,
     "language": "Jupyter Notebook",
@@ -723,7 +744,7 @@
       "zh": "wkvm 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
     "lastUpdated": "2026-09-10T03:18:12Z",
-    "stars": 359,
+    "stars": 357,
     "watchers": 9,
     "forks": 14,
     "language": "Python",
@@ -1038,7 +1059,7 @@
       "zh": "用于本地运行 RWKV 语言模型的参考聊天与推理实现。"
     },
     "lastUpdated": "2026-07-19T19:09:29Z",
-    "stars": 9474,
+    "stars": 9475,
     "watchers": 91,
     "forks": 682,
     "language": "Python",
@@ -1668,9 +1689,9 @@
       "zh": "可在 iOS 与 macOS 离线运行 RWKV 等本地语言模型的应用。"
     },
     "lastUpdated": "2026-01-30T20:52:36Z",
-    "stars": 2085,
+    "stars": 2084,
     "watchers": 26,
-    "forks": 191,
+    "forks": 190,
     "language": "C",
     "license": "MIT",
     "sourcePage": 1,
@@ -2151,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3948,
+    "stars": 3947,
     "watchers": 51,
     "forks": 565,
     "language": "Python",
@@ -2853,27 +2874,6 @@
     "projectType": {
       "en": "Quantization and compression",
       "zh": "量化与压缩"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/BBuf/flash-rwkv",
-    "owner": "BBuf",
-    "name": "flash-rwkv",
-    "category": "inference",
-    "summary": {
-      "en": "flash-rwkv provides RWKV inference, deployment, runtime, or serving support.",
-      "zh": "flash-rwkv 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2024-05-26T05:58:10Z",
-    "stars": 32,
-    "watchers": 1,
-    "forks": 2,
-    "language": "Python",
-    "license": null,
-    "sourcePage": 7,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
     }
   },
   {
