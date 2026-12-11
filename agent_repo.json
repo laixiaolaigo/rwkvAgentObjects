@@ -1,16 +1,24 @@
 [
   {
-    "projectName": "neural-sym",
-    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
-    "lastUpdated": "2026-12-10T14:36:08Z",
-    "stars": 0,
+    "projectName": "dsh-RWKV-Mount",
+    "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
+    "lastUpdated": "2026-12-11T11:46:04Z",
+    "stars": 1,
     "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "rwkv-pi",
+    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
+    "lastUpdated": "2026-12-11T02:05:07Z",
+    "stars": 0,
+    "forks": 1,
     "watchers": 0
   },
   {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-10T09:55:02Z",
+    "lastUpdated": "2026-12-11T01:40:33Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -18,17 +26,17 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-10T09:55:02Z",
+    "lastUpdated": "2026-12-11T01:40:33Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
   },
   {
-    "projectName": "rwkv-pi",
-    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
-    "lastUpdated": "2026-12-10T08:01:11Z",
+    "projectName": "neural-sym",
+    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
+    "lastUpdated": "2026-12-10T14:36:08Z",
     "stars": 0,
-    "forks": 1,
+    "forks": 0,
     "watchers": 0
   },
   {
@@ -44,14 +52,6 @@
     "repositoryUrl": "https://github.com/kdubovikov/interpctl",
     "lastUpdated": "2026-12-07T12:03:15Z",
     "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "dsh-RWKV-Mount",
-    "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
-    "lastUpdated": "2026-12-04T01:18:15Z",
-    "stars": 1,
     "forks": 0,
     "watchers": 0
   },
