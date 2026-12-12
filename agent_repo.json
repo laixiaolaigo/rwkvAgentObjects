@@ -1,8 +1,56 @@
 [
   {
+    "projectName": "found-rl",
+    "repositoryUrl": "https://github.com/ys-qu/found-rl",
+    "lastUpdated": "2026-12-12T16:25:20Z",
+    "stars": 10,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
+    "projectName": "neural-sym",
+    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
+    "lastUpdated": "2026-12-12T18:14:04Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI00-X",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastUpdated": "2026-12-12T17:29:07Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-12T17:29:07Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "memopet",
+    "repositoryUrl": "https://github.com/Nice0o0/memopet",
+    "lastUpdated": "2026-12-12T16:39:17Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "stateswap",
+    "repositoryUrl": "https://github.com/Nice0o0/stateswap",
+    "lastUpdated": "2026-12-12T11:02:19Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 1
+  },
+  {
     "projectName": "dsh-RWKV-Mount",
     "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
-    "lastUpdated": "2026-12-11T11:46:04Z",
+    "lastUpdated": "2026-12-12T10:56:23Z",
     "stars": 1,
     "forks": 0,
     "watchers": 0
@@ -13,30 +61,6 @@
     "lastUpdated": "2026-12-11T02:05:07Z",
     "stars": 0,
     "forks": 1,
-    "watchers": 0
-  },
-  {
-    "projectName": "AI00-X",
-    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-11T01:40:33Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-11T01:40:33Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "neural-sym",
-    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
-    "lastUpdated": "2026-12-10T14:36:08Z",
-    "stars": 0,
-    "forks": 0,
     "watchers": 0
   },
   {
@@ -78,22 +102,6 @@
     "stars": 4,
     "forks": 1,
     "watchers": 0
-  },
-  {
-    "projectName": "memopet",
-    "repositoryUrl": "https://github.com/Nice0o0/memopet",
-    "lastUpdated": "2026-11-28T16:15:43Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "stateswap",
-    "repositoryUrl": "https://github.com/Nice0o0/stateswap",
-    "lastUpdated": "2026-11-28T15:54:52Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 1
   },
   {
     "projectName": "RWKV-SearchReader",

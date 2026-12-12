@@ -1,11 +1,467 @@
 ﻿[
     {
+        "创建用户名": "ys-qu",
+        "用户头像": "https://avatars.githubusercontent.com/u/107629689?v=4",
+        "GitHub地址": "https://github.com/ys-qu/found-rl",
+        "项目名称": "found-rl",
+        "创建时间": "2026-01-01T23:24:00Z",
+        "最后更新时间": "2026-12-12T16:25:20Z",
+        "主要语言": "Python",
+        "许可证": "NOASSERTION",
+        "Stars": 10,
+        "Watch": 0,
+        "Fork": 1,
+        "项目类型": {
+            "en": "Foundation model-enhanced reinforcement learning framework for autonomous driving with RWKV/Visual RWKV as a VLM expert",
+            "zh": "以 RWKV/Visual RWKV 作为 VLM 专家的基础模型增强自动驾驶强化学习框架"
+        },
+        "介绍": {
+            "en": "Found-RL integrates vision-language models, including Visual RWKV, with reinforcement learning to improve autonomous driving in the CARLA simulator, using an asynchronous batch inference framework for VLM feedback and supporting VLM action guidance and CLIP-based reward shaping.",
+            "zh": "Found-RL 将包括 Visual RWKV 在内的视觉语言模型与强化学习结合，以提升 CARLA 仿真器中的自动驾驶性能，采用异步批量推理框架获取 VLM 反馈，并支持 VLM 动作引导与基于 CLIP 的奖励塑形。"
+        },
+        "Agent循环判断": {
+            "en": "The README describes an asynchronous batch inference framework that decouples heavy VLM reasoning from the real-time simulation loop and uses VLM outputs for action guidance (VMR/AWAG) or CLIP reward shaping within CARLA RL training; a conventional conversational agent loop is not documented.",
+            "zh": "README 描述了异步批量推理框架，将繁重的 VLM 推理与实时仿真循环解耦，并在 CARLA 强化学习训练中利用 VLM 输出进行动作引导（VMR/AWAG）或 CLIP 奖励塑形；未记录传统对话式智能体循环。"
+        },
+        "主要能力": {
+            "en": [
+                "Supports multiple RL algorithms (DrQv2, SAC, TD3, PPO, DDPG), with DrQv2 and SAC supporting VLM feedback",
+                "Integrates fine-tuned VLM experts including Visual RWKV, Qwen, InternVL, and CLIP",
+                "Provides VLM action guidance via VMR and AWAG",
+                "Provides CLIP-based safety-aware reward shaping",
+                "Asynchronous batch inference for VLM requests",
+                "Evaluation on CARLA benchmarks such as Leaderboard and NoCrash"
+            ],
+            "zh": [
+                "支持多种强化学习算法（DrQv2、SAC、TD3、PPO、DDPG），其中 DrQv2 和 SAC 支持 VLM 反馈",
+                "集成了包括 Visual RWKV、Qwen、InternVL 和 CLIP 在内的微调 VLM 专家",
+                "通过 VMR 和 AWAG 提供 VLM 动作引导",
+                "提供基于 CLIP 的安全感知奖励塑形",
+                "对 VLM 请求进行异步批量推理",
+                "在 Leaderboard、NoCrash 等 CARLA 基准上评测"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Only DrQv2 and SAC support learning from VLM feedback per the README",
+                "CLIP-based reward shaping is stated as not supported for SAC so far",
+                "VLM-only evaluation requires large models and is described as very long and not recommended",
+                "Experiments tested VLMs with BEV inputs; RGB-version VLMs require enabling the RGB camera"
+            ],
+            "zh": [
+                "README 称仅 DrQv2 和 SAC 支持从 VLM 反馈中学习",
+                "截至说明，SAC 不支持基于 CLIP 的奖励塑形",
+                "仅 VLM 评测需要大型模型，被描述为耗时很长且不推荐",
+                "实验中的 VLM 使用 BEV 输入；RGB 版 VLM 需启用 RGB 相机"
+            ]
+        },
+        "支持平台": {
+            "en": "Python 3.10 with CARLA 0.9.15 simulator and CUDA-capable GPU",
+            "zh": "Python 3.10，配合 CARLA 0.9.15 仿真器与支持 CUDA 的 GPU"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+            ],
+            "zh": [
+                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README explicitly names Visual RWKV among integrated VLM experts and documents VLM-guided action/feedback behavior within an autonomous-driving agent, supporting inclusion as an RWKV-related Agent application.",
+            "zh": "README 明确将 Visual RWKV 列为集成的 VLM 专家之一，并记录了自动驾驶智能体中的 VLM 动作引导/反馈行为，支持将其归类为 RWKV 相关的 Agent 应用。"
+        }
+    },
+    {
+        "创建用户名": "GenildoNogueira",
+        "用户头像": "https://avatars.githubusercontent.com/u/64094937?v=4",
+        "GitHub地址": "https://github.com/GenildoNogueira/neural-sym",
+        "项目名称": "neural-sym",
+        "创建时间": "2026-11-25T11:03:03Z",
+        "最后更新时间": "2026-12-12T18:14:04Z",
+        "主要语言": "Rust",
+        "许可证": "MIT",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV-7-based neuro-symbolic agent framework and CLI",
+            "zh": "基于 RWKV-7 的神经符号智能体框架与 CLI"
+        },
+        "介绍": {
+            "en": "NeuralSym is a pure-Rust neuro-symbolic engine focused on x86-64/ARM64 and embedded Linux. It separates natural-language interpretation (native RWKV-7 model) from factual truth (deterministic redb + Tantivy memory) and formal verification (exact decimal math, SMT logic proofs, and isolated WebAssembly execution). It exposes fact, eval, logic, schema, dataset, ask, and chat subcommands.",
+            "zh": "NeuralSym 是纯 Rust 的神经符号引擎，面向 x86-64/ARM64 与嵌入式 Linux。它将自然语言理解（原生 RWKV-7 模型）与事实真值（确定性 redb + Tantivy 记忆）以及形式验证（精确十进制运算、SMT 逻辑证明、隔离 WebAssembly 执行）分离。提供 fact、eval、logic、schema、dataset、ask、chat 子命令。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents an Orchestrator loop Generate→Verify→Repair bounded by max_steps (default 6). The model emits typed ISA actions (QueryFact, SearchFacts, TraverseGraph, EvalMath, CheckLogic, RunWasmCheck, SearchContext, ReadSpans, ProposeAnswer); the orchestrator executes tools, appends tool JSON to history, verifies citations/content, and blocks with REPAIR REQUIRED on failures. A Typestate transition from Unverified to Verified gates the final answer.",
+            "zh": "README 记录了 Orchestrator 的 Generate→Verify→Repair 循环，受 max_steps（默认 6）限制。模型输出类型化 ISA 动作（QueryFact、SearchFacts、TraverseGraph、EvalMath、CheckLogic、RunWasmCheck、SearchContext、ReadSpans、ProposeAnswer）；编排器执行工具、将工具 JSON 追加到历史、校验引用/内容，失败时以 REPAIR REQUIRED 阻止。Unverified 到 Verified 的 Typestate 迁移控制最终答案。"
+        },
+        "主要能力": {
+            "en": [
+                "Constrained ISA decoding (Op, Ptr, Lit, Num, End) with typed entity pointers instead of 65k-token head for actions",
+                "Tool actions for memory query/search/traverse, math eval, Z3 logic check, Wasm sandbox, and long-document span search/read",
+                "Citation verification and content grounding with deterministic @slot template rendering",
+                "Verified self-play dataset generation (dataset generate) and SFT conversion for RWKV-7 G1 Dual-Head ISA",
+                "Native RWKV-7 Goose inference with O(1) state, chunk4 prefill, W8A8/Q4A8 quantization, sparse ReLU² FFN and SparseMoeFfn",
+                "Optional features: wasm-sandbox (Wasmtime), z3-solver/z3-static",
+                "Continuous chat session with temperature/top-p/presence sampling"
+            ],
+            "zh": [
+                "受约束的 ISA 解码（Op、Ptr、Lit、Num、End），用类型化实体指针替代 65k token 的动作头",
+                "工具动作：记忆查询/搜索/遍历、数学求值、Z3 逻辑检查、Wasm 沙箱、长文档片段搜索/读取",
+                "引用校验与内容接地，配合确定性 @slot 模板渲染",
+                "验证自博弈数据集生成（dataset generate）与 RWKV-7 G1 Dual-Head ISA 的 SFT 转换",
+                "原生 RWKV-7 Goose 推理：O(1) 状态、chunk4 预填充、W8A8/Q4A8 量化、稀疏 ReLU² FFN 与 SparseMoeFfn",
+                "可选特性：wasm-sandbox（Wasmtime）、z3-solver/z3-static",
+                "连续聊天会话，支持 temperature/top-p/presence 采样"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "README documents x86-64/ARM64 and embedded Linux targets; other platforms are undocumented",
+                "Z3 logic and Wasm sandbox require optional Cargo features and additional toolchains (LLVM/Clang)",
+                "ISA mode requires a checkpoint with isa_ptr_dim > 0; checkpoints without Dual-Head ISA fall back to other modes",
+                "Some commands require the custom-rwkv feature build"
+            ],
+            "zh": [
+                "README 记录的是 x86-64/ARM64 和嵌入式 Linux 目标；其他平台未说明",
+                "Z3 逻辑和 Wasm 沙箱需要可选 Cargo 特性及额外工具链（LLVM/Clang）",
+                "ISA 模式需要 isa_ptr_dim > 0 的检查点；无 Dual-Head ISA 的检查点需回退到其他模式",
+                "部分命令需要启用 custom-rwkv 特性构建"
+            ]
+        },
+        "支持平台": {
+            "en": "x86-64 and ARM64 CPUs on Linux, including embedded Linux; no other platforms documented",
+            "zh": "Linux 上的 x86-64 与 ARM64 CPU，包括嵌入式 Linux；未记录其他平台"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/GenildoNogueira/neural-sym/blob/8164834fbe64cf3aa317c00e6d5ae54724edaa90/README.md"
+            ],
+            "zh": [
+                "https://github.com/GenildoNogueira/neural-sym/blob/8164834fbe64cf3aa317c00e6d5ae54724edaa90/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README explicitly documents an RWKV-7-native agent application with an agent loop, tool-use actions, verification, and training of the action head, matching the scope of RWKV Agent applications and frameworks.",
+            "zh": "README 明确记录了原生 RWKV-7 的智能体应用，包含智能体循环、工具调用动作、验证和动作头训练，符合 RWKV 智能体应用与框架的范围。"
+        }
+    },
+    {
+        "创建用户名": "cgisky1980",
+        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
+        "GitHub地址": "https://github.com/cgisky1980/AI00-X",
+        "项目名称": "AI00-X",
+        "创建时间": "2026-08-12T06:11:04Z",
+        "最后更新时间": "2026-12-12T17:29:07Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 5,
+        "Watch": 0,
+        "Fork": 2,
+        "项目类型": {
+            "en": "RWKV-based desktop Agent application / framework",
+            "zh": "基于 RWKV 的桌面 Agent 应用 / 框架"
+        },
+        "介绍": {
+            "en": "Ai00-X is an AI personal-assistant desktop client built on Tauri 2.0 with Rust and TypeScript. It combines an Agent system, RWKV local inference via llama.cpp, and desktop companion forms, using a hybrid approach where RWKV local inference handles what it can and falls back to remote LLM APIs (Anthropic/OpenAI/Gemini) for complex tasks.",
+            "zh": "Ai00-X 是一个基于 Tauri 2.0、使用 Rust 与 TypeScript 构建的 AI 个人助理桌面客户端。它整合了 Agent 系统、通过 llama.cpp 的 RWKV 本地推理，以及桌面宠物形态，采用混合方案：RWKV 本地推理处理可承担的任务，复杂任务回退到远程 LLM API（Anthropic/OpenAI/Gemini）。"
+        },
+        "Agent循环判断": {
+            "en": "The README describes the Code Agent as having an Agentic mode (autonomous read/edit/run/verify), a Plan mode (plan-then-execute), a Debug mode (instrument to root cause), and a Review mode. The Personal Assistant orchestrates Code/Cowork/custom Agents on demand. Detailed execution-loop mechanics, tool-call sequencing, and orchestration internals are not documented in the README.",
+            "zh": "README 描述 Code Agent 具备 Agentic 模式（自主读取/编辑/运行/验证）、Plan 模式（先规划后执行）、Debug 模式（插桩定位根因）与 Review 模式。个人助理按需编排 Code/Cowork/自定义 Agent。详细的执行循环机制、工具调用顺序与编排内部细节 README 未说明。"
+        },
+        "主要能力": {
+            "en": [
+                "Agent system: personal assistant with long-term memory and personality, Code Agent, Cowork Agent with PDF/DOCX/XLSX/PPTX handling, and Markdown-defined custom agents",
+                "RWKV local LLM inference via llama.cpp with zero API cost and local privacy",
+                "Smart routing that falls back to remote Anthropic/OpenAI/Gemini APIs for complex tasks",
+                "Local Qwen3 ASR/TTS, ACE-Step music generation, and SA3 audio generation",
+                "Ecosystem support for Skills, MCP (including MCP App), custom Agents, and Mini Apps",
+                "Desktop companion pet forms via overlay/underlay",
+                "Remote access via phone browser, Telegram, Feishu, and WeChat"
+            ],
+            "zh": [
+                "Agent 系统：具备长期记忆与人格的个人助理、Code Agent、可处理 PDF/DOCX/XLSX/PPTX 的 Cowork Agent，以及用 Markdown 定义的自定义 Agent",
+                "通过 llama.cpp 的 RWKV 本地 LLM 推理，零 API 成本且数据本地私密",
+                "智能路由：复杂任务回退到远程 Anthropic/OpenAI/Gemini API",
+                "本地 Qwen3 ASR/TTS、ACE-Step 音乐生成与 SA3 音频生成",
+                "生态支持 Skills、MCP（含 MCP App）、自定义 Agent 与按需 Mini App",
+                "通过 overlay/underlay 实现桌面宠物形态",
+                "通过手机浏览器、Telegram、飞书、微信进行远程访问"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Agent loop internals, tool-call sequencing, and orchestration mechanics are not documented in the README",
+                "Remote command channels (phone browser, Telegram, Feishu, WeChat) are described only as supported features without setup detail",
+                "The README notes the desktop client depends on separately deployed backend services configured via a unified API",
+                "Claims are documentation-based; no source-code or runtime verification was performed"
+            ],
+            "zh": [
+                "README 未说明 Agent 循环内部机制、工具调用顺序与编排细节",
+                "远程命令渠道（手机浏览器、Telegram、飞书、微信）仅作为支持功能提及，未给出配置细节",
+                "README 指出桌面客户端依赖需单独部署的后端服务，并通过统一 API 配置",
+                "所有结论基于文档，未进行源码或运行时验证"
+            ]
+        },
+        "支持平台": {
+            "en": "Desktop via Tauri 2.0 on Windows, macOS, and Linux; remote commands via phone browser, Telegram, Feishu, and WeChat",
+            "zh": "通过 Tauri 2.0 支持 Windows、macOS 与 Linux 桌面端；通过手机浏览器、Telegram、飞书与微信进行远程命令"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
+            ],
+            "zh": [
+                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "README documents an Agent system with RWKV local inference, agent categories (personal assistant, coding, knowledge-work, custom), and MCP/Skills ecosystem, matching RWKV Agent applications and frameworks.",
+            "zh": "README 记载了包含 RWKV 本地推理的 Agent 系统、Agent 分类（个人助理、编码、知识工作、自定义）以及 MCP/Skills 生态，符合 RWKV Agent 应用与框架的收录标准。"
+        }
+    },
+    {
+        "创建用户名": "cgisky1980",
+        "作者备注": {
+            "en": "Ai00-X ecosystem maintainer",
+            "zh": "Ai00-X生态维护者"
+        },
+        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
+        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
+        "项目名称": "ai00-x-client",
+        "创建时间": "2026-08-12T06:11:04Z",
+        "最后更新时间": "2026-12-12T17:29:07Z",
+        "主要语言": "Rust",
+        "许可证": "MIT",
+        "Stars": 5,
+        "Watch": 0,
+        "Fork": 2,
+        "项目类型": {
+            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
+            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
+        },
+        "介绍": {
+            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
+            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
+        },
+        "Agent循环判断": {
+            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
+            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
+        },
+        "主要能力": {
+            "en": [
+                "Personal assistant with long-term memory",
+                "Autonomous coding Agent with read/edit/run/verify workflows",
+                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
+                "Custom Agents defined with Markdown",
+                "RWKV local inference with remote-model fallback",
+                "Skills, MCP, desktop companion, and remote access"
+            ],
+            "zh": [
+                "带长时记忆的个人助理",
+                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
+                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
+                "通过Markdown定义自定义Agent",
+                "RWKV本地推理与远程模型回退",
+                "Skills、MCP、桌面伴侣和远程访问"
+            ]
+        },
+        "支持平台": {
+            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
+            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
+        },
+        "信息来源": {
+            "en": [
+                "GitHub repository metadata",
+                "Project README",
+                "Repository Agent and runtime architecture"
+            ],
+            "zh": [
+                "GitHub仓库元数据",
+                "项目README",
+                "仓库中的Agent与运行时架构"
+            ]
+        },
+        "分类结论": {
+            "en": "Strict Agent",
+            "zh": "严格Agent"
+        },
+        "分类依据": {
+            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
+            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
+        }
+    },
+    {
+        "创建用户名": "Nice0o0",
+        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
+        "GitHub地址": "https://github.com/Nice0o0/memopet",
+        "项目名称": "memopet",
+        "创建时间": "2026-09-29T11:34:53Z",
+        "最后更新时间": "2026-12-12T16:39:17Z",
+        "主要语言": "Python",
+        "许可证": "MIT",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV persistent-state virtual companion",
+            "zh": "RWKV持久状态电子宠物"
+        },
+        "介绍": {
+            "en": "A virtual pet whose memory is an RWKV-7 recurrent-state tensor. Experiences shape its state, which can be saved, restored, exported, and forked into independently evolving companions.",
+            "zh": "以RWKV-7循环状态张量作为记忆的电子宠物。交互经历塑造状态，可保存、恢复、导出，或分身为独立成长的伙伴。"
+        },
+        "Agent循环判断": {
+            "en": "Updates persistent recurrent state through interactions and idle-triggered dreams. It is a stateful companion application rather than a general-purpose tool-execution Agent.",
+            "zh": "通过交互和空闲触发的梦机制更新持久循环状态，属于有状态陪伴应用，而非通用工具执行Agent。"
+        },
+        "主要能力": {
+            "en": [
+                "Persistent RWKV memory and streaming conversations",
+                "Dream generation and persona states",
+                "State saves, restoration, export, and forking"
+            ],
+            "zh": [
+                "持久RWKV记忆与流式对话",
+                "梦机制与人格状态",
+                "状态存档、恢复、导出与分身"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Requires stateswap, compatible model weights, and a supported local runtime",
+                "Small-model factual recall is limited"
+            ],
+            "zh": [
+                "需要stateswap、兼容模型权重及本地运行时",
+                "小模型对事实的记忆能力有限"
+            ]
+        },
+        "支持平台": {
+            "en": "Python 3.12 and local NVIDIA GPU inference with a web interface",
+            "zh": "Python 3.12、本地NVIDIA GPU推理与网页界面"
+        },
+        "信息来源": {
+            "en": [
+                "GitHub repository metadata and public counters",
+                "Project README",
+                "Source review: memopet/pet.py"
+            ],
+            "zh": [
+                "GitHub仓库元数据与公开计数",
+                "项目README",
+                "源码核验：memopet/pet.py"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent companion application",
+            "zh": "Agent陪伴应用"
+        },
+        "分类依据": {
+            "en": "Updates persistent recurrent state through interactions and idle-triggered dreams. It is a stateful companion application rather than a general-purpose tool-execution Agent.",
+            "zh": "提供跨重启持久状态、交互、梦机制、分身和存档，依赖 stateswap 及本地 RWKV 权重；适合交互应用分类。"
+        }
+    },
+    {
+        "创建用户名": "Nice0o0",
+        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
+        "GitHub地址": "https://github.com/Nice0o0/stateswap",
+        "项目名称": "stateswap",
+        "创建时间": "2026-08-30T15:28:20Z",
+        "最后更新时间": "2026-12-12T11:02:19Z",
+        "主要语言": "Python",
+        "许可证": "MIT",
+        "Stars": 1,
+        "Watch": 1,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV persona-state training and hot-swap runtime",
+            "zh": "RWKV人格状态训练与热切换运行时"
+        },
+        "介绍": {
+            "en": "An RWKV-7 initial-state tuning and serving project. It freezes the base-model weights, trains compact S0 states for personas or task modes, and hot-swaps them per session through an OpenAI-compatible API and WebUI. It also provides state mixing, low-rank and int8 compression, O(1) recurrent multi-turn sessions, evaluation tools, and reproducible state-behavior research.",
+            "zh": "面向RWKV-7的初始状态微调与服务项目。它冻结基座模型权重，为人格或任务模式训练紧凑的S0状态，并通过OpenAI兼容API与WebUI按Session热切换；同时提供状态混合、低秩与int8压缩、O(1)循环多轮会话、评测工具及可复现的状态行为研究。"
+        },
+        "Agent循环判断": {
+            "en": "The repository does not implement an autonomous plan-act-observe tool loop. Its session state, persona registry, hot-swap API, and task-mode states can serve as identity and recurrent-memory infrastructure inside an agent system, but external orchestration is required for tool selection and execution.",
+            "zh": "仓库没有实现自主的“规划、行动、观察”工具循环。其Session状态、人格注册表、热切换API与任务模式状态可作为Agent系统中的身份和循环记忆基础设施，但工具选择与执行仍需要外部编排。"
+        },
+        "主要能力": {
+            "en": [
+                "S0 state tuning for personas, styles, and task modes with frozen model weights",
+                "Millisecond persona hot-swap and per-session O(1) recurrent conversation state",
+                "OpenAI-compatible API, streaming chat WebUI, persona mixer, and training interface",
+                "Int8 and low-rank state compression plus state arithmetic and editing",
+                "Reproducible evaluation and research artifacts for RWKV initial-state behavior"
+            ],
+            "zh": [
+                "冻结模型权重的人格、风格与任务模式S0状态微调",
+                "毫秒级人格热切换与每Session O(1)循环会话状态",
+                "OpenAI兼容API、流式聊天WebUI、人格混合器与训练界面",
+                "int8与低秩状态压缩，以及状态算术和编辑",
+                "可复现的RWKV初始状态行为评测与研究产物"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Not a complete autonomous agent and does not provide a tool-execution loop",
+                "S0 tuning changes behavior and task priors but cannot add new factual knowledge",
+                "The documented reproduction stack targets Windows or Linux with an NVIDIA GPU and Python 3.12+",
+                "Conversation quality remains bounded by the frozen base model"
+            ],
+            "zh": [
+                "不是完整自主Agent，也不提供工具执行循环",
+                "S0微调可改变行为与任务先验，但不能注入新的事实知识",
+                "文档中的复现环境主要面向Windows或Linux、NVIDIA GPU与Python 3.12+",
+                "会话质量仍受冻结基座模型能力上限约束"
+            ]
+        },
+        "支持平台": {
+            "en": "Documented for Windows and Linux with NVIDIA CUDA GPUs; exposes local Python, HTTP API, and browser WebUI interfaces",
+            "zh": "文档主要支持Windows与Linux上的NVIDIA CUDA GPU，并提供本地Python、HTTP API和浏览器WebUI接口"
+        },
+        "信息来源": {
+            "en": [
+                "GitHub repository metadata",
+                "Project README and architecture documentation",
+                "Published benchmark and research reports in the repository"
+            ],
+            "zh": [
+                "GitHub仓库元数据",
+                "项目README与架构文档",
+                "仓库内发布的基准与研究报告"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent persona and state infrastructure",
+            "zh": "Agent人格与状态基础设施"
+        },
+        "分类依据": {
+            "en": "The project provides reusable persona, task-mode, and recurrent-session state infrastructure that can materially shape an RWKV agent, but it does not independently choose tools or run an autonomous agent loop.",
+            "zh": "项目提供可复用的人格、任务模式与循环Session状态基础设施，能够实质性支撑RWKV Agent，但自身不负责工具选择，也不运行自主Agent循环。"
+        }
+    },
+    {
         "创建用户名": "Nice0o0",
         "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
         "GitHub地址": "https://github.com/Nice0o0/dsh-RWKV-Mount",
         "项目名称": "dsh-RWKV-Mount",
         "创建时间": "2026-11-28T17:16:45Z",
-        "最后更新时间": "2026-12-11T11:46:04Z",
+        "最后更新时间": "2026-12-12T10:56:23Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 1,
@@ -169,235 +625,6 @@
         "分类依据": {
             "en": "README describes an RWKV integration for the Pi coding agent that preserves Pi's real agent loop and tools, plus harnesses, benchmarks, subagents, and training-data packing, clearly matching the Agent application and tool-use training/evaluation scope.",
             "zh": "README 描述了面向 Pi 编码智能体的 RWKV 集成，保留 Pi 的真实智能体循环与工具，并提供测试框架、基准、子代理和训练数据打包，明确符合智能体应用与工具使用训练/评估范围。"
-        }
-    },
-    {
-        "创建用户名": "cgisky1980",
-        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
-        "GitHub地址": "https://github.com/cgisky1980/AI00-X",
-        "项目名称": "AI00-X",
-        "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-11T01:40:33Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 5,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "RWKV-based desktop Agent application / framework",
-            "zh": "基于 RWKV 的桌面 Agent 应用 / 框架"
-        },
-        "介绍": {
-            "en": "Ai00-X is an AI personal-assistant desktop client built on Tauri 2.0 with Rust and TypeScript. It combines an Agent system, RWKV local inference via llama.cpp, and desktop companion forms, using a hybrid approach where RWKV local inference handles what it can and falls back to remote LLM APIs (Anthropic/OpenAI/Gemini) for complex tasks.",
-            "zh": "Ai00-X 是一个基于 Tauri 2.0、使用 Rust 与 TypeScript 构建的 AI 个人助理桌面客户端。它整合了 Agent 系统、通过 llama.cpp 的 RWKV 本地推理，以及桌面宠物形态，采用混合方案：RWKV 本地推理处理可承担的任务，复杂任务回退到远程 LLM API（Anthropic/OpenAI/Gemini）。"
-        },
-        "Agent循环判断": {
-            "en": "The README describes the Code Agent as having an Agentic mode (autonomous read/edit/run/verify), a Plan mode (plan-then-execute), a Debug mode (instrument to root cause), and a Review mode. The Personal Assistant orchestrates Code/Cowork/custom Agents on demand. Detailed execution-loop mechanics, tool-call sequencing, and orchestration internals are not documented in the README.",
-            "zh": "README 描述 Code Agent 具备 Agentic 模式（自主读取/编辑/运行/验证）、Plan 模式（先规划后执行）、Debug 模式（插桩定位根因）与 Review 模式。个人助理按需编排 Code/Cowork/自定义 Agent。详细的执行循环机制、工具调用顺序与编排内部细节 README 未说明。"
-        },
-        "主要能力": {
-            "en": [
-                "Agent system: personal assistant with long-term memory and personality, Code Agent, Cowork Agent with PDF/DOCX/XLSX/PPTX handling, and Markdown-defined custom agents",
-                "RWKV local LLM inference via llama.cpp with zero API cost and local privacy",
-                "Smart routing that falls back to remote Anthropic/OpenAI/Gemini APIs for complex tasks",
-                "Local Qwen3 ASR/TTS, ACE-Step music generation, and SA3 audio generation",
-                "Ecosystem support for Skills, MCP (including MCP App), custom Agents, and Mini Apps",
-                "Desktop companion pet forms via overlay/underlay",
-                "Remote access via phone browser, Telegram, Feishu, and WeChat"
-            ],
-            "zh": [
-                "Agent 系统：具备长期记忆与人格的个人助理、Code Agent、可处理 PDF/DOCX/XLSX/PPTX 的 Cowork Agent，以及用 Markdown 定义的自定义 Agent",
-                "通过 llama.cpp 的 RWKV 本地 LLM 推理，零 API 成本且数据本地私密",
-                "智能路由：复杂任务回退到远程 Anthropic/OpenAI/Gemini API",
-                "本地 Qwen3 ASR/TTS、ACE-Step 音乐生成与 SA3 音频生成",
-                "生态支持 Skills、MCP（含 MCP App）、自定义 Agent 与按需 Mini App",
-                "通过 overlay/underlay 实现桌面宠物形态",
-                "通过手机浏览器、Telegram、飞书、微信进行远程访问"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Agent loop internals, tool-call sequencing, and orchestration mechanics are not documented in the README",
-                "Remote command channels (phone browser, Telegram, Feishu, WeChat) are described only as supported features without setup detail",
-                "The README notes the desktop client depends on separately deployed backend services configured via a unified API",
-                "Claims are documentation-based; no source-code or runtime verification was performed"
-            ],
-            "zh": [
-                "README 未说明 Agent 循环内部机制、工具调用顺序与编排细节",
-                "远程命令渠道（手机浏览器、Telegram、飞书、微信）仅作为支持功能提及，未给出配置细节",
-                "README 指出桌面客户端依赖需单独部署的后端服务，并通过统一 API 配置",
-                "所有结论基于文档，未进行源码或运行时验证"
-            ]
-        },
-        "支持平台": {
-            "en": "Desktop via Tauri 2.0 on Windows, macOS, and Linux; remote commands via phone browser, Telegram, Feishu, and WeChat",
-            "zh": "通过 Tauri 2.0 支持 Windows、macOS 与 Linux 桌面端；通过手机浏览器、Telegram、飞书与微信进行远程命令"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
-            ],
-            "zh": [
-                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "README documents an Agent system with RWKV local inference, agent categories (personal assistant, coding, knowledge-work, custom), and MCP/Skills ecosystem, matching RWKV Agent applications and frameworks.",
-            "zh": "README 记载了包含 RWKV 本地推理的 Agent 系统、Agent 分类（个人助理、编码、知识工作、自定义）以及 MCP/Skills 生态，符合 RWKV Agent 应用与框架的收录标准。"
-        }
-    },
-    {
-        "创建用户名": "cgisky1980",
-        "作者备注": {
-            "en": "Ai00-X ecosystem maintainer",
-            "zh": "Ai00-X生态维护者"
-        },
-        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
-        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
-        "项目名称": "ai00-x-client",
-        "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-11T01:40:33Z",
-        "主要语言": "Rust",
-        "许可证": "MIT",
-        "Stars": 5,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
-            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
-        },
-        "介绍": {
-            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
-            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
-        },
-        "Agent循环判断": {
-            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
-            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
-        },
-        "主要能力": {
-            "en": [
-                "Personal assistant with long-term memory",
-                "Autonomous coding Agent with read/edit/run/verify workflows",
-                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
-                "Custom Agents defined with Markdown",
-                "RWKV local inference with remote-model fallback",
-                "Skills, MCP, desktop companion, and remote access"
-            ],
-            "zh": [
-                "带长时记忆的个人助理",
-                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
-                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
-                "通过Markdown定义自定义Agent",
-                "RWKV本地推理与远程模型回退",
-                "Skills、MCP、桌面伴侣和远程访问"
-            ]
-        },
-        "支持平台": {
-            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
-            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
-        },
-        "信息来源": {
-            "en": [
-                "GitHub repository metadata",
-                "Project README",
-                "Repository Agent and runtime architecture"
-            ],
-            "zh": [
-                "GitHub仓库元数据",
-                "项目README",
-                "仓库中的Agent与运行时架构"
-            ]
-        },
-        "分类结论": {
-            "en": "Strict Agent",
-            "zh": "严格Agent"
-        },
-        "分类依据": {
-            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
-            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
-        }
-    },
-    {
-        "创建用户名": "GenildoNogueira",
-        "用户头像": "https://avatars.githubusercontent.com/u/64094937?v=4",
-        "GitHub地址": "https://github.com/GenildoNogueira/neural-sym",
-        "项目名称": "neural-sym",
-        "创建时间": "2026-11-25T11:03:03Z",
-        "最后更新时间": "2026-12-10T14:36:08Z",
-        "主要语言": "Rust",
-        "许可证": "MIT",
-        "Stars": 0,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "RWKV-7-based neuro-symbolic agent framework and CLI",
-            "zh": "基于 RWKV-7 的神经符号智能体框架与 CLI"
-        },
-        "介绍": {
-            "en": "NeuralSym is a pure-Rust neuro-symbolic engine focused on x86-64/ARM64 and embedded Linux. It separates natural-language interpretation (native RWKV-7 model) from factual truth (deterministic redb + Tantivy memory) and formal verification (exact decimal math, SMT logic proofs, and isolated WebAssembly execution). It exposes fact, eval, logic, schema, dataset, ask, and chat subcommands.",
-            "zh": "NeuralSym 是纯 Rust 的神经符号引擎，面向 x86-64/ARM64 与嵌入式 Linux。它将自然语言理解（原生 RWKV-7 模型）与事实真值（确定性 redb + Tantivy 记忆）以及形式验证（精确十进制运算、SMT 逻辑证明、隔离 WebAssembly 执行）分离。提供 fact、eval、logic、schema、dataset、ask、chat 子命令。"
-        },
-        "Agent循环判断": {
-            "en": "The README documents an Orchestrator loop Generate→Verify→Repair bounded by max_steps (default 6). The model emits typed ISA actions (QueryFact, SearchFacts, TraverseGraph, EvalMath, CheckLogic, RunWasmCheck, SearchContext, ReadSpans, ProposeAnswer); the orchestrator executes tools, appends tool JSON to history, verifies citations/content, and blocks with REPAIR REQUIRED on failures. A Typestate transition from Unverified to Verified gates the final answer.",
-            "zh": "README 记录了 Orchestrator 的 Generate→Verify→Repair 循环，受 max_steps（默认 6）限制。模型输出类型化 ISA 动作（QueryFact、SearchFacts、TraverseGraph、EvalMath、CheckLogic、RunWasmCheck、SearchContext、ReadSpans、ProposeAnswer）；编排器执行工具、将工具 JSON 追加到历史、校验引用/内容，失败时以 REPAIR REQUIRED 阻止。Unverified 到 Verified 的 Typestate 迁移控制最终答案。"
-        },
-        "主要能力": {
-            "en": [
-                "Constrained ISA decoding (Op, Ptr, Lit, Num, End) with typed entity pointers instead of 65k-token head for actions",
-                "Tool actions for memory query/search/traverse, math eval, Z3 logic check, Wasm sandbox, and long-document span search/read",
-                "Citation verification and content grounding with deterministic @slot template rendering",
-                "Verified self-play dataset generation (dataset generate) and SFT conversion for RWKV-7 G1 Dual-Head ISA",
-                "Native RWKV-7 Goose inference with O(1) state, chunk4 prefill, W8A8/Q4A8 quantization, sparse ReLU² FFN and SparseMoeFfn",
-                "Optional features: wasm-sandbox (Wasmtime), z3-solver/z3-static",
-                "Continuous chat session with temperature/top-p/presence sampling"
-            ],
-            "zh": [
-                "受约束的 ISA 解码（Op、Ptr、Lit、Num、End），用类型化实体指针替代 65k token 的动作头",
-                "工具动作：记忆查询/搜索/遍历、数学求值、Z3 逻辑检查、Wasm 沙箱、长文档片段搜索/读取",
-                "引用校验与内容接地，配合确定性 @slot 模板渲染",
-                "验证自博弈数据集生成（dataset generate）与 RWKV-7 G1 Dual-Head ISA 的 SFT 转换",
-                "原生 RWKV-7 Goose 推理：O(1) 状态、chunk4 预填充、W8A8/Q4A8 量化、稀疏 ReLU² FFN 与 SparseMoeFfn",
-                "可选特性：wasm-sandbox（Wasmtime）、z3-solver/z3-static",
-                "连续聊天会话，支持 temperature/top-p/presence 采样"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "README documents x86-64/ARM64 and embedded Linux targets; other platforms are undocumented",
-                "Z3 logic and Wasm sandbox require optional Cargo features and additional toolchains (LLVM/Clang)",
-                "ISA mode requires a checkpoint with isa_ptr_dim > 0; checkpoints without Dual-Head ISA fall back to other modes",
-                "Some commands require the custom-rwkv feature build"
-            ],
-            "zh": [
-                "README 记录的是 x86-64/ARM64 和嵌入式 Linux 目标；其他平台未说明",
-                "Z3 逻辑和 Wasm 沙箱需要可选 Cargo 特性及额外工具链（LLVM/Clang）",
-                "ISA 模式需要 isa_ptr_dim > 0 的检查点；无 Dual-Head ISA 的检查点需回退到其他模式",
-                "部分命令需要启用 custom-rwkv 特性构建"
-            ]
-        },
-        "支持平台": {
-            "en": "x86-64 and ARM64 CPUs on Linux, including embedded Linux; no other platforms documented",
-            "zh": "Linux 上的 x86-64 与 ARM64 CPU，包括嵌入式 Linux；未记录其他平台"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/GenildoNogueira/neural-sym/blob/8164834fbe64cf3aa317c00e6d5ae54724edaa90/README.md"
-            ],
-            "zh": [
-                "https://github.com/GenildoNogueira/neural-sym/blob/8164834fbe64cf3aa317c00e6d5ae54724edaa90/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "The README explicitly documents an RWKV-7-native agent application with an agent loop, tool-use actions, verification, and training of the action head, matching the scope of RWKV Agent applications and frameworks.",
-            "zh": "README 明确记录了原生 RWKV-7 的智能体应用，包含智能体循环、工具调用动作、验证和动作头训练，符合 RWKV 智能体应用与框架的范围。"
         }
     },
     {
@@ -746,156 +973,6 @@
         "信息来源": {"en": ["GitHub metadata", "README", "ROADMAP", "Runtime, memory, and training sources"], "zh": ["GitHub元数据", "README", "ROADMAP", "运行时、记忆与训练源码"]},
         "分类结论": {"en": "Agent boundary project", "zh": "Agent边界项目"},
         "分类依据": {"en": "Explicitly designed as an RWKV Agent runtime and therefore included under the broader Agent-related criterion despite incomplete execution loops.", "zh": "明确以RWKV Agent运行时为目标；虽然执行闭环尚不完整，但按广义Agent相关标准收录。"}
-    },
-    {
-        "创建用户名": "Nice0o0",
-        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
-        "GitHub地址": "https://github.com/Nice0o0/memopet",
-        "项目名称": "memopet",
-        "创建时间": "2026-09-29T11:34:53Z",
-        "最后更新时间": "2026-11-28T16:15:43Z",
-        "主要语言": "Python",
-        "许可证": "MIT",
-        "Stars": 0,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "RWKV persistent-state virtual companion",
-            "zh": "RWKV持久状态电子宠物"
-        },
-        "介绍": {
-            "en": "A virtual pet whose memory is an RWKV-7 recurrent-state tensor. Experiences shape its state, which can be saved, restored, exported, and forked into independently evolving companions.",
-            "zh": "以RWKV-7循环状态张量作为记忆的电子宠物。交互经历塑造状态，可保存、恢复、导出，或分身为独立成长的伙伴。"
-        },
-        "Agent循环判断": {
-            "en": "Updates persistent recurrent state through interactions and idle-triggered dreams. It is a stateful companion application rather than a general-purpose tool-execution Agent.",
-            "zh": "通过交互和空闲触发的梦机制更新持久循环状态，属于有状态陪伴应用，而非通用工具执行Agent。"
-        },
-        "主要能力": {
-            "en": [
-                "Persistent RWKV memory and streaming conversations",
-                "Dream generation and persona states",
-                "State saves, restoration, export, and forking"
-            ],
-            "zh": [
-                "持久RWKV记忆与流式对话",
-                "梦机制与人格状态",
-                "状态存档、恢复、导出与分身"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Requires stateswap, compatible model weights, and a supported local runtime",
-                "Small-model factual recall is limited"
-            ],
-            "zh": [
-                "需要stateswap、兼容模型权重及本地运行时",
-                "小模型对事实的记忆能力有限"
-            ]
-        },
-        "支持平台": {
-            "en": "Python 3.12 and local NVIDIA GPU inference with a web interface",
-            "zh": "Python 3.12、本地NVIDIA GPU推理与网页界面"
-        },
-        "信息来源": {
-            "en": [
-                "GitHub repository metadata and public counters",
-                "Project README",
-                "Source review: memopet/pet.py"
-            ],
-            "zh": [
-                "GitHub仓库元数据与公开计数",
-                "项目README",
-                "源码核验：memopet/pet.py"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent companion application",
-            "zh": "Agent陪伴应用"
-        },
-        "分类依据": {
-            "en": "Updates persistent recurrent state through interactions and idle-triggered dreams. It is a stateful companion application rather than a general-purpose tool-execution Agent.",
-            "zh": "提供跨重启持久状态、交互、梦机制、分身和存档，依赖 stateswap 及本地 RWKV 权重；适合交互应用分类。"
-        }
-    },
-    {
-        "创建用户名": "Nice0o0",
-        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
-        "GitHub地址": "https://github.com/Nice0o0/stateswap",
-        "项目名称": "stateswap",
-        "创建时间": "2026-08-30T15:28:20Z",
-        "最后更新时间": "2026-11-28T15:54:52Z",
-        "主要语言": "Python",
-        "许可证": "MIT",
-        "Stars": 1,
-        "Watch": 1,
-        "Fork": 0,
-        "项目类型": {
-            "en": "RWKV persona-state training and hot-swap runtime",
-            "zh": "RWKV人格状态训练与热切换运行时"
-        },
-        "介绍": {
-            "en": "An RWKV-7 initial-state tuning and serving project. It freezes the base-model weights, trains compact S0 states for personas or task modes, and hot-swaps them per session through an OpenAI-compatible API and WebUI. It also provides state mixing, low-rank and int8 compression, O(1) recurrent multi-turn sessions, evaluation tools, and reproducible state-behavior research.",
-            "zh": "面向RWKV-7的初始状态微调与服务项目。它冻结基座模型权重，为人格或任务模式训练紧凑的S0状态，并通过OpenAI兼容API与WebUI按Session热切换；同时提供状态混合、低秩与int8压缩、O(1)循环多轮会话、评测工具及可复现的状态行为研究。"
-        },
-        "Agent循环判断": {
-            "en": "The repository does not implement an autonomous plan-act-observe tool loop. Its session state, persona registry, hot-swap API, and task-mode states can serve as identity and recurrent-memory infrastructure inside an agent system, but external orchestration is required for tool selection and execution.",
-            "zh": "仓库没有实现自主的“规划、行动、观察”工具循环。其Session状态、人格注册表、热切换API与任务模式状态可作为Agent系统中的身份和循环记忆基础设施，但工具选择与执行仍需要外部编排。"
-        },
-        "主要能力": {
-            "en": [
-                "S0 state tuning for personas, styles, and task modes with frozen model weights",
-                "Millisecond persona hot-swap and per-session O(1) recurrent conversation state",
-                "OpenAI-compatible API, streaming chat WebUI, persona mixer, and training interface",
-                "Int8 and low-rank state compression plus state arithmetic and editing",
-                "Reproducible evaluation and research artifacts for RWKV initial-state behavior"
-            ],
-            "zh": [
-                "冻结模型权重的人格、风格与任务模式S0状态微调",
-                "毫秒级人格热切换与每Session O(1)循环会话状态",
-                "OpenAI兼容API、流式聊天WebUI、人格混合器与训练界面",
-                "int8与低秩状态压缩，以及状态算术和编辑",
-                "可复现的RWKV初始状态行为评测与研究产物"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Not a complete autonomous agent and does not provide a tool-execution loop",
-                "S0 tuning changes behavior and task priors but cannot add new factual knowledge",
-                "The documented reproduction stack targets Windows or Linux with an NVIDIA GPU and Python 3.12+",
-                "Conversation quality remains bounded by the frozen base model"
-            ],
-            "zh": [
-                "不是完整自主Agent，也不提供工具执行循环",
-                "S0微调可改变行为与任务先验，但不能注入新的事实知识",
-                "文档中的复现环境主要面向Windows或Linux、NVIDIA GPU与Python 3.12+",
-                "会话质量仍受冻结基座模型能力上限约束"
-            ]
-        },
-        "支持平台": {
-            "en": "Documented for Windows and Linux with NVIDIA CUDA GPUs; exposes local Python, HTTP API, and browser WebUI interfaces",
-            "zh": "文档主要支持Windows与Linux上的NVIDIA CUDA GPU，并提供本地Python、HTTP API和浏览器WebUI接口"
-        },
-        "信息来源": {
-            "en": [
-                "GitHub repository metadata",
-                "Project README and architecture documentation",
-                "Published benchmark and research reports in the repository"
-            ],
-            "zh": [
-                "GitHub仓库元数据",
-                "项目README与架构文档",
-                "仓库内发布的基准与研究报告"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent persona and state infrastructure",
-            "zh": "Agent人格与状态基础设施"
-        },
-        "分类依据": {
-            "en": "The project provides reusable persona, task-mode, and recurrent-session state infrastructure that can materially shape an RWKV agent, but it does not independently choose tools or run an autonomous agent loop.",
-            "zh": "项目提供可复用的人格、任务模式与循环Session状态基础设施，能够实质性支撑RWKV Agent，但自身不负责工具选择，也不运行自主Agent循环。"
-        }
     },
     {
         "创建用户名": "w1c2j3",

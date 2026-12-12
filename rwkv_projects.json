@@ -1,5 +1,47 @@
 [
   {
+    "repositoryUrl": "https://github.com/RafaelUI/rwkv-metal",
+    "owner": "RafaelUI",
+    "name": "rwkv-metal",
+    "category": "inference",
+    "summary": {
+      "en": "pip install rwkv-metal",
+      "zh": "rwkv-metal 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-12T12:25:01Z",
+    "stars": 5,
+    "watchers": 0,
+    "forks": 1,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference backend",
+      "zh": "推理后端"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/BBuf/flash-rwkv",
+    "owner": "BBuf",
+    "name": "flash-rwkv",
+    "category": "inference",
+    "summary": {
+      "en": "flash-rwkv provides RWKV inference, deployment, runtime, or serving support.",
+      "zh": "flash-rwkv 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-12T12:19:18Z",
+    "stars": 32,
+    "watchers": 1,
+    "forks": 2,
+    "language": "Python",
+    "license": null,
+    "sourcePage": 7,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
     "owner": "Alic-Li",
     "name": "rwkv_lightning_cuda",
@@ -126,27 +168,6 @@
     }
   },
   {
-    "repositoryUrl": "https://github.com/BBuf/flash-rwkv",
-    "owner": "BBuf",
-    "name": "flash-rwkv",
-    "category": "inference",
-    "summary": {
-      "en": "flash-rwkv provides RWKV inference, deployment, runtime, or serving support.",
-      "zh": "flash-rwkv 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-12-09T02:14:04Z",
-    "stars": 32,
-    "watchers": 1,
-    "forks": 2,
-    "language": "Python",
-    "license": null,
-    "sourcePage": 7,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
-    }
-  },
-  {
     "repositoryUrl": "https://github.com/btlqql/sglang-rwkv7",
     "owner": "btlqql",
     "name": "sglang-rwkv7",
@@ -207,27 +228,6 @@
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/RafaelUI/rwkv-metal",
-    "owner": "RafaelUI",
-    "name": "rwkv-metal",
-    "category": "inference",
-    "summary": {
-      "en": "pip install rwkv-metal",
-      "zh": "rwkv-metal 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-11-15T15:44:15Z",
-    "stars": 5,
-    "watchers": 0,
-    "forks": 1,
-    "language": "Python",
-    "license": "Apache-2.0",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Inference backend",
-      "zh": "推理后端"
     }
   },
   {
@@ -345,7 +345,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14805,
+    "stars": 14806,
     "watchers": 137,
     "forks": 1025,
     "language": "Python",
@@ -387,7 +387,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6506,
+    "stars": 6508,
     "watchers": 47,
     "forks": 594,
     "language": "TypeScript",
@@ -641,7 +641,7 @@
     "lastUpdated": "2026-09-17T03:01:54Z",
     "stars": 4491,
     "watchers": 37,
-    "forks": 616,
+    "forks": 615,
     "language": "Jupyter Notebook",
     "license": "NOASSERTION",
     "sourcePage": 1,
@@ -2172,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3949,
+    "stars": 3951,
     "watchers": 51,
     "forks": 565,
     "language": "Python",
@@ -2319,7 +2319,7 @@
       "zh": "支持 INT4、INT5、INT8 与 FP16 的 RWKV 量化 CPU 推理运行时。"
     },
     "lastUpdated": "2025-03-23T05:04:42Z",
-    "stars": 1592,
+    "stars": 1593,
     "watchers": 23,
     "forks": 131,
     "language": "C++",
