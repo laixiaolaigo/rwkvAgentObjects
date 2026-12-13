@@ -1,70 +1,74 @@
 ﻿[
     {
-        "创建用户名": "ys-qu",
-        "用户头像": "https://avatars.githubusercontent.com/u/107629689?v=4",
-        "GitHub地址": "https://github.com/ys-qu/found-rl",
-        "项目名称": "found-rl",
-        "创建时间": "2026-01-01T23:24:00Z",
-        "最后更新时间": "2026-12-12T16:25:20Z",
+        "创建用户名": "skypepolus",
+        "用户头像": "https://avatars.githubusercontent.com/u/8760657?v=4",
+        "GitHub地址": "https://github.com/skypepolus/moirai",
+        "项目名称": "moirai",
+        "创建时间": "2026-11-17T23:25:49Z",
+        "最后更新时间": "2026-12-13T14:31:11Z",
         "主要语言": "Python",
-        "许可证": "NOASSERTION",
-        "Stars": 10,
+        "许可证": "Apache-2.0",
+        "Stars": 0,
         "Watch": 0,
-        "Fork": 1,
+        "Fork": 0,
         "项目类型": {
-            "en": "Foundation model-enhanced reinforcement learning framework for autonomous driving with RWKV/Visual RWKV as a VLM expert",
-            "zh": "以 RWKV/Visual RWKV 作为 VLM 专家的基础模型增强自动驾驶强化学习框架"
+            "en": "RWKV-compatible Agent gateway, chat client, and tool-use host integration",
+            "zh": "兼容 RWKV 的 Agent 网关、聊天客户端与工具调用宿主集成"
         },
         "介绍": {
-            "en": "Found-RL integrates vision-language models, including Visual RWKV, with reinforcement learning to improve autonomous driving in the CARLA simulator, using an asynchronous batch inference framework for VLM feedback and supporting VLM action guidance and CLIP-based reward shaping.",
-            "zh": "Found-RL 将包括 Visual RWKV 在内的视觉语言模型与强化学习结合，以提升 CARLA 仿真器中的自动驾驶性能，采用异步批量推理框架获取 VLM 反馈，并支持 VLM 动作引导与基于 CLIP 的奖励塑形。"
+            "en": "Moirai is a coordinator and interface layer for Moirae engines. Its Python reference and C99 gateway serve a native Unix-socket protocol, while the OpenAI-compatible proxy lets chat UIs and OpenAI clients reach those engines. RWKV-7 is listed among the supported models, including support for client-owned tools and MCP orchestration.",
+            "zh": "Moirai 是 Moirae 引擎的协调器与接口层。其 Python 参考实现和 C99 网关通过原生 Unix socket 协议提供服务，OpenAI 兼容代理则让聊天 UI 和 OpenAI 客户端访问这些引擎。RWKV-7 在支持模型之列，并支持客户端工具和 MCP 编排。"
         },
         "Agent循环判断": {
-            "en": "The README describes an asynchronous batch inference framework that decouples heavy VLM reasoning from the real-time simulation loop and uses VLM outputs for action guidance (VMR/AWAG) or CLIP reward shaping within CARLA RL training; a conventional conversational agent loop is not documented.",
-            "zh": "README 描述了异步批量推理框架，将繁重的 VLM 推理与实时仿真循环解耦，并在 CARLA 强化学习训练中利用 VLM 输出进行动作引导（VMR/AWAG）或 CLIP 奖励塑形；未记录传统对话式智能体循环。"
+            "en": "The README documents model-requested client-owned tools and MCP tools. In the C chat client, model tool calls and results are printed as they happen, and `--tool-rounds`/`--max-tool-rounds` sets a client-side per-request limit (default 256). Workspace tools include `read_file`, `search`, `edit_file`, `run_command`, and `memory_status`; edits and commands require approval by default. The detailed internal control loop is not otherwise documented in the README.",
+            "zh": "README 记录了模型请求的客户端工具和 MCP 工具。在 C 聊天客户端中，模型的工具调用和结果会实时打印，`--tool-rounds`/`--max-tool-rounds` 设置客户端侧单次请求轮数上限（默认 256）。工作区工具包括 `read_file`、`search`、`edit_file`、`run_command` 和 `memory_status`；编辑和命令默认需要审批。README 未进一步记录详细的内部控制循环。"
         },
         "主要能力": {
             "en": [
-                "Supports multiple RL algorithms (DrQv2, SAC, TD3, PPO, DDPG), with DrQv2 and SAC supporting VLM feedback",
-                "Integrates fine-tuned VLM experts including Visual RWKV, Qwen, InternVL, and CLIP",
-                "Provides VLM action guidance via VMR and AWAG",
-                "Provides CLIP-based safety-aware reward shaping",
-                "Asynchronous batch inference for VLM requests",
-                "Evaluation on CARLA benchmarks such as Leaderboard and NoCrash"
+                "OpenAI-compatible proxy endpoints for chat completions and model listing",
+                "Client-owned workspace tools for read_file, search, edit_file, run_command, and memory_status",
+                "Approval flow for edits and commands, including dashboard/gateway approvals and terminal approvals",
+                "MCP orchestration with stdio MCP servers and JSON Schema argument validation",
+                "Managed conversations with history memory, conversation listing, resume, and conversation-scoped history search",
+                "Client-side tool-round limit for one model request",
+                "RWKV-7 listed as supporting client tools and MCP orchestration"
             ],
             "zh": [
-                "支持多种强化学习算法（DrQv2、SAC、TD3、PPO、DDPG），其中 DrQv2 和 SAC 支持 VLM 反馈",
-                "集成了包括 Visual RWKV、Qwen、InternVL 和 CLIP 在内的微调 VLM 专家",
-                "通过 VMR 和 AWAG 提供 VLM 动作引导",
-                "提供基于 CLIP 的安全感知奖励塑形",
-                "对 VLM 请求进行异步批量推理",
-                "在 Leaderboard、NoCrash 等 CARLA 基准上评测"
+                "OpenAI 兼容的聊天补全与模型列表代理端点",
+                "客户端工作区工具：read_file、search、edit_file、run_command 和 memory_status",
+                "编辑和命令的审批流程，包括控制台/网关审批和终端审批",
+                "MCP 编排，支持 stdio MCP 服务器和 JSON Schema 参数校验",
+                "托管会话与历史记忆、会话列表、恢复和会话内历史搜索",
+                "单次模型请求的客户端工具轮数限制",
+                "RWKV-7 被列为支持客户端工具和 MCP 编排的模型"
             ]
         },
         "已知限制": {
             "en": [
-                "Only DrQv2 and SAC support learning from VLM feedback per the README",
-                "CLIP-based reward shaping is stated as not supported for SAC so far",
-                "VLM-only evaluation requires large models and is described as very long and not recommended",
-                "Experiments tested VLMs with BEV inputs; RGB-version VLMs require enabling the RGB camera"
+                "The C chat client currently supports only read_file, search, memory_status, edit_file, and run_command; event subscription and additional commands remain in the Python client",
+                "The gateway has no HTTP endpoints and no network authentication of its own; the proxy owns network authentication and origin policy",
+                "`--workspace` files must lie inside the workspace directory and the client does not follow symlink path components",
+                "run_command is not confined and runs as a shell command with the user's rights, so it requires approval",
+                "Detailed internal agent execution-loop control is not documented in the README"
             ],
             "zh": [
-                "README 称仅 DrQv2 和 SAC 支持从 VLM 反馈中学习",
-                "截至说明，SAC 不支持基于 CLIP 的奖励塑形",
-                "仅 VLM 评测需要大型模型，被描述为耗时很长且不推荐",
-                "实验中的 VLM 使用 BEV 输入；RGB 版 VLM 需启用 RGB 相机"
+                "C 聊天客户端目前仅支持 read_file、search、memory_status、edit_file 和 run_command；事件订阅及更多命令仍在 Python 客户端中",
+                "网关没有 HTTP 端点，也没有自身的网络认证；网络认证和来源策略由代理负责",
+                "`--workspace` 中的文件必须位于工作区目录内，且客户端不跟随符号链接路径组件",
+                "run_command 不受沙箱限制，会以用户权限执行 shell 命令，因此需要审批",
+                "README 未记录详细的内部 Agent 执行循环控制"
             ]
         },
         "支持平台": {
-            "en": "Python 3.10 with CARLA 0.9.15 simulator and CUDA-capable GPU",
-            "zh": "Python 3.10，配合 CARLA 0.9.15 仿真器与支持 CUDA 的 GPU"
+            "en": "Documented as local Unix-socket gateways; README mentions C99 and Python implementations, Python 3.9+ for baseline gateway, Python 3.11+ for MCP, Metal kernels, and OpenAI-compatible network access via the proxy. Full deployment platform matrix is undocumented.",
+            "zh": "记录为本地 Unix socket 网关；README 提到 C99 和 Python 实现、基础网关需 Python 3.9+、MCP 需 Python 3.11+、Metal 内核，以及通过代理提供 OpenAI 兼容网络访问。完整的部署平台矩阵未记录。"
         },
         "信息来源": {
             "en": [
-                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+                "https://github.com/skypepolus/moirai/blob/138462907c17b3e895526b60b9e921ab90e4178e/README.md"
             ],
             "zh": [
-                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+                "https://github.com/skypepolus/moirai/blob/138462907c17b3e895526b60b9e921ab90e4178e/README.md"
             ]
         },
         "分类结论": {
@@ -72,8 +76,8 @@
             "zh": "Agent相关项目"
         },
         "分类依据": {
-            "en": "The README explicitly names Visual RWKV among integrated VLM experts and documents VLM-guided action/feedback behavior within an autonomous-driving agent, supporting inclusion as an RWKV-related Agent application.",
-            "zh": "README 明确将 Visual RWKV 列为集成的 VLM 专家之一，并记录了自动驾驶智能体中的 VLM 动作引导/反馈行为，支持将其归类为 RWKV 相关的 Agent 应用。"
+            "en": "The README describes Moirai as more than an inference server: it is a gateway plus chat client for agentic coding tools, MCP orchestration, approvals, managed conversations, and history memory, with RWKV-7 explicitly supported for client tools and MCP orchestration.",
+            "zh": "README 说明 Moirai 不只是推理服务器：它是网关加聊天客户端，支持代理式编码工具、MCP 编排、审批、托管会话和历史记忆，并明确支持 RWKV-7 的客户端工具和 MCP 编排。"
         }
     },
     {
@@ -82,7 +86,7 @@
         "GitHub地址": "https://github.com/GenildoNogueira/neural-sym",
         "项目名称": "neural-sym",
         "创建时间": "2026-11-25T11:03:03Z",
-        "最后更新时间": "2026-12-12T18:14:04Z",
+        "最后更新时间": "2026-12-13T16:58:35Z",
         "主要语言": "Rust",
         "许可证": "MIT",
         "Stars": 0,
@@ -161,7 +165,7 @@
         "GitHub地址": "https://github.com/cgisky1980/AI00-X",
         "项目名称": "AI00-X",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-12T17:29:07Z",
+        "最后更新时间": "2026-12-13T09:09:27Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 5,
@@ -244,7 +248,7 @@
         "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
         "项目名称": "ai00-x-client",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-12T17:29:07Z",
+        "最后更新时间": "2026-12-13T09:09:27Z",
         "主要语言": "Rust",
         "许可证": "MIT",
         "Stars": 5,
@@ -374,6 +378,83 @@
         "分类依据": {
             "en": "Updates persistent recurrent state through interactions and idle-triggered dreams. It is a stateful companion application rather than a general-purpose tool-execution Agent.",
             "zh": "提供跨重启持久状态、交互、梦机制、分身和存档，依赖 stateswap 及本地 RWKV 权重；适合交互应用分类。"
+        }
+    },
+    {
+        "创建用户名": "ys-qu",
+        "用户头像": "https://avatars.githubusercontent.com/u/107629689?v=4",
+        "GitHub地址": "https://github.com/ys-qu/found-rl",
+        "项目名称": "found-rl",
+        "创建时间": "2026-01-01T23:24:00Z",
+        "最后更新时间": "2026-12-12T16:25:20Z",
+        "主要语言": "Python",
+        "许可证": "NOASSERTION",
+        "Stars": 10,
+        "Watch": 0,
+        "Fork": 1,
+        "项目类型": {
+            "en": "Foundation model-enhanced reinforcement learning framework for autonomous driving with RWKV/Visual RWKV as a VLM expert",
+            "zh": "以 RWKV/Visual RWKV 作为 VLM 专家的基础模型增强自动驾驶强化学习框架"
+        },
+        "介绍": {
+            "en": "Found-RL integrates vision-language models, including Visual RWKV, with reinforcement learning to improve autonomous driving in the CARLA simulator, using an asynchronous batch inference framework for VLM feedback and supporting VLM action guidance and CLIP-based reward shaping.",
+            "zh": "Found-RL 将包括 Visual RWKV 在内的视觉语言模型与强化学习结合，以提升 CARLA 仿真器中的自动驾驶性能，采用异步批量推理框架获取 VLM 反馈，并支持 VLM 动作引导与基于 CLIP 的奖励塑形。"
+        },
+        "Agent循环判断": {
+            "en": "The README describes an asynchronous batch inference framework that decouples heavy VLM reasoning from the real-time simulation loop and uses VLM outputs for action guidance (VMR/AWAG) or CLIP reward shaping within CARLA RL training; a conventional conversational agent loop is not documented.",
+            "zh": "README 描述了异步批量推理框架，将繁重的 VLM 推理与实时仿真循环解耦，并在 CARLA 强化学习训练中利用 VLM 输出进行动作引导（VMR/AWAG）或 CLIP 奖励塑形；未记录传统对话式智能体循环。"
+        },
+        "主要能力": {
+            "en": [
+                "Supports multiple RL algorithms (DrQv2, SAC, TD3, PPO, DDPG), with DrQv2 and SAC supporting VLM feedback",
+                "Integrates fine-tuned VLM experts including Visual RWKV, Qwen, InternVL, and CLIP",
+                "Provides VLM action guidance via VMR and AWAG",
+                "Provides CLIP-based safety-aware reward shaping",
+                "Asynchronous batch inference for VLM requests",
+                "Evaluation on CARLA benchmarks such as Leaderboard and NoCrash"
+            ],
+            "zh": [
+                "支持多种强化学习算法（DrQv2、SAC、TD3、PPO、DDPG），其中 DrQv2 和 SAC 支持 VLM 反馈",
+                "集成了包括 Visual RWKV、Qwen、InternVL 和 CLIP 在内的微调 VLM 专家",
+                "通过 VMR 和 AWAG 提供 VLM 动作引导",
+                "提供基于 CLIP 的安全感知奖励塑形",
+                "对 VLM 请求进行异步批量推理",
+                "在 Leaderboard、NoCrash 等 CARLA 基准上评测"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Only DrQv2 and SAC support learning from VLM feedback per the README",
+                "CLIP-based reward shaping is stated as not supported for SAC so far",
+                "VLM-only evaluation requires large models and is described as very long and not recommended",
+                "Experiments tested VLMs with BEV inputs; RGB-version VLMs require enabling the RGB camera"
+            ],
+            "zh": [
+                "README 称仅 DrQv2 和 SAC 支持从 VLM 反馈中学习",
+                "截至说明，SAC 不支持基于 CLIP 的奖励塑形",
+                "仅 VLM 评测需要大型模型，被描述为耗时很长且不推荐",
+                "实验中的 VLM 使用 BEV 输入；RGB 版 VLM 需启用 RGB 相机"
+            ]
+        },
+        "支持平台": {
+            "en": "Python 3.10 with CARLA 0.9.15 simulator and CUDA-capable GPU",
+            "zh": "Python 3.10，配合 CARLA 0.9.15 仿真器与支持 CUDA 的 GPU"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+            ],
+            "zh": [
+                "https://github.com/ys-qu/found-rl/blob/99cd6abb3a580633ed6c059d3313898a9b2ca88b/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README explicitly names Visual RWKV among integrated VLM experts and documents VLM-guided action/feedback behavior within an autonomous-driving agent, supporting inclusion as an RWKV-related Agent application.",
+            "zh": "README 明确将 Visual RWKV 列为集成的 VLM 专家之一，并记录了自动驾驶智能体中的 VLM 动作引导/反馈行为，支持将其归类为 RWKV 相关的 Agent 应用。"
         }
     },
     {
