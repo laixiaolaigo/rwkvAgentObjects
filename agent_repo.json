@@ -1,16 +1,8 @@
 [
   {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-13T14:31:11Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "neural-sym",
-    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
-    "lastUpdated": "2026-12-13T16:58:35Z",
+    "projectName": "gooserag-path-reranker",
+    "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
+    "lastUpdated": "2026-12-14T16:09:50Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -18,7 +10,7 @@
   {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-13T09:09:27Z",
+    "lastUpdated": "2026-12-14T19:13:07Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -26,9 +18,33 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-13T09:09:27Z",
+    "lastUpdated": "2026-12-14T19:13:07Z",
     "stars": 5,
     "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "rwkv-pi",
+    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
+    "lastUpdated": "2026-12-14T09:17:34Z",
+    "stars": 0,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
+    "projectName": "neural-sym",
+    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
+    "lastUpdated": "2026-12-13T18:03:09Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-13T14:31:11Z",
+    "stars": 0,
+    "forks": 0,
     "watchers": 0
   },
   {
@@ -61,14 +77,6 @@
     "lastUpdated": "2026-12-12T10:56:23Z",
     "stars": 1,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "rwkv-pi",
-    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
-    "lastUpdated": "2026-12-11T02:05:07Z",
-    "stars": 0,
-    "forks": 1,
     "watchers": 0
   },
   {
