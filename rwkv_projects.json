@@ -8,7 +8,7 @@
       "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
       "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-12-14T17:59:48Z",
+    "lastUpdated": "2026-12-15T11:37:24Z",
     "stars": 17,
     "watchers": 0,
     "forks": 5,
@@ -345,7 +345,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14806,
+    "stars": 14807,
     "watchers": 137,
     "forks": 1025,
     "language": "Python",
@@ -387,9 +387,9 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6510,
+    "stars": 6509,
     "watchers": 47,
-    "forks": 594,
+    "forks": 593,
     "language": "TypeScript",
     "license": "MIT",
     "sourcePage": 1,
@@ -639,7 +639,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4491,
+    "stars": 4494,
     "watchers": 37,
     "forks": 616,
     "language": "Jupyter Notebook",
@@ -1269,7 +1269,7 @@
       "zh": "集成嵌入、RAG、Agent 能力和便捷部署流程的一体化 RWKV 运行服务。"
     },
     "lastUpdated": "2026-06-09T06:16:58Z",
-    "stars": 624,
+    "stars": 625,
     "watchers": 19,
     "forks": 77,
     "language": "Rust",
@@ -2508,7 +2508,7 @@
       "zh": "支持知识库、多模型后端与私有化部署的本地优先大模型应用平台。"
     },
     "lastUpdated": "2025-01-23T12:55:35Z",
-    "stars": 6126,
+    "stars": 6125,
     "watchers": 77,
     "forks": 780,
     "language": "JavaScript",
@@ -3831,7 +3831,7 @@
       "zh": "rwkv-onnx-dml 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
     "lastUpdated": "2023-03-16T13:53:00Z",
-    "stars": 22,
+    "stars": 21,
     "watchers": 3,
     "forks": 3,
     "language": "C++",
