@@ -1,5 +1,29 @@
 [
   {
+    "projectName": "AI00-X",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastUpdated": "2026-12-17T09:27:00Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-17T09:27:00Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-17T02:31:34Z",
+    "stars": 3,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
     "projectName": "AI-for-bilibili",
     "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
     "lastUpdated": "2026-12-16T11:14:55Z",
@@ -11,32 +35,8 @@
     "projectName": "RWKV-Full-Duplex",
     "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
     "lastUpdated": "2026-12-16T08:29:01Z",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "AI00-X",
-    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-16T14:15:33Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-16T14:15:33Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-16T13:31:15Z",
-    "stars": 3,
-    "forks": 2,
     "watchers": 0
   },
   {

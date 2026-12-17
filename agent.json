@@ -1,5 +1,242 @@
 ﻿[
     {
+        "创建用户名": "cgisky1980",
+        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
+        "GitHub地址": "https://github.com/cgisky1980/AI00-X",
+        "项目名称": "AI00-X",
+        "创建时间": "2026-08-12T06:11:04Z",
+        "最后更新时间": "2026-12-17T09:27:00Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 5,
+        "Watch": 0,
+        "Fork": 2,
+        "项目类型": {
+            "en": "RWKV-based desktop Agent application / framework",
+            "zh": "基于 RWKV 的桌面 Agent 应用 / 框架"
+        },
+        "介绍": {
+            "en": "Ai00-X is an AI personal-assistant desktop client built on Tauri 2.0 with Rust and TypeScript. It combines an Agent system, RWKV local inference via llama.cpp, and desktop companion forms, using a hybrid approach where RWKV local inference handles what it can and falls back to remote LLM APIs (Anthropic/OpenAI/Gemini) for complex tasks.",
+            "zh": "Ai00-X 是一个基于 Tauri 2.0、使用 Rust 与 TypeScript 构建的 AI 个人助理桌面客户端。它整合了 Agent 系统、通过 llama.cpp 的 RWKV 本地推理，以及桌面宠物形态，采用混合方案：RWKV 本地推理处理可承担的任务，复杂任务回退到远程 LLM API（Anthropic/OpenAI/Gemini）。"
+        },
+        "Agent循环判断": {
+            "en": "The README describes the Code Agent as having an Agentic mode (autonomous read/edit/run/verify), a Plan mode (plan-then-execute), a Debug mode (instrument to root cause), and a Review mode. The Personal Assistant orchestrates Code/Cowork/custom Agents on demand. Detailed execution-loop mechanics, tool-call sequencing, and orchestration internals are not documented in the README.",
+            "zh": "README 描述 Code Agent 具备 Agentic 模式（自主读取/编辑/运行/验证）、Plan 模式（先规划后执行）、Debug 模式（插桩定位根因）与 Review 模式。个人助理按需编排 Code/Cowork/自定义 Agent。详细的执行循环机制、工具调用顺序与编排内部细节 README 未说明。"
+        },
+        "主要能力": {
+            "en": [
+                "Agent system: personal assistant with long-term memory and personality, Code Agent, Cowork Agent with PDF/DOCX/XLSX/PPTX handling, and Markdown-defined custom agents",
+                "RWKV local LLM inference via llama.cpp with zero API cost and local privacy",
+                "Smart routing that falls back to remote Anthropic/OpenAI/Gemini APIs for complex tasks",
+                "Local Qwen3 ASR/TTS, ACE-Step music generation, and SA3 audio generation",
+                "Ecosystem support for Skills, MCP (including MCP App), custom Agents, and Mini Apps",
+                "Desktop companion pet forms via overlay/underlay",
+                "Remote access via phone browser, Telegram, Feishu, and WeChat"
+            ],
+            "zh": [
+                "Agent 系统：具备长期记忆与人格的个人助理、Code Agent、可处理 PDF/DOCX/XLSX/PPTX 的 Cowork Agent，以及用 Markdown 定义的自定义 Agent",
+                "通过 llama.cpp 的 RWKV 本地 LLM 推理，零 API 成本且数据本地私密",
+                "智能路由：复杂任务回退到远程 Anthropic/OpenAI/Gemini API",
+                "本地 Qwen3 ASR/TTS、ACE-Step 音乐生成与 SA3 音频生成",
+                "生态支持 Skills、MCP（含 MCP App）、自定义 Agent 与按需 Mini App",
+                "通过 overlay/underlay 实现桌面宠物形态",
+                "通过手机浏览器、Telegram、飞书、微信进行远程访问"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Agent loop internals, tool-call sequencing, and orchestration mechanics are not documented in the README",
+                "Remote command channels (phone browser, Telegram, Feishu, WeChat) are described only as supported features without setup detail",
+                "The README notes the desktop client depends on separately deployed backend services configured via a unified API",
+                "Claims are documentation-based; no source-code or runtime verification was performed"
+            ],
+            "zh": [
+                "README 未说明 Agent 循环内部机制、工具调用顺序与编排细节",
+                "远程命令渠道（手机浏览器、Telegram、飞书、微信）仅作为支持功能提及，未给出配置细节",
+                "README 指出桌面客户端依赖需单独部署的后端服务，并通过统一 API 配置",
+                "所有结论基于文档，未进行源码或运行时验证"
+            ]
+        },
+        "支持平台": {
+            "en": "Desktop via Tauri 2.0 on Windows, macOS, and Linux; remote commands via phone browser, Telegram, Feishu, and WeChat",
+            "zh": "通过 Tauri 2.0 支持 Windows、macOS 与 Linux 桌面端；通过手机浏览器、Telegram、飞书与微信进行远程命令"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
+            ],
+            "zh": [
+                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "README documents an Agent system with RWKV local inference, agent categories (personal assistant, coding, knowledge-work, custom), and MCP/Skills ecosystem, matching RWKV Agent applications and frameworks.",
+            "zh": "README 记载了包含 RWKV 本地推理的 Agent 系统、Agent 分类（个人助理、编码、知识工作、自定义）以及 MCP/Skills 生态，符合 RWKV Agent 应用与框架的收录标准。"
+        }
+    },
+    {
+        "创建用户名": "cgisky1980",
+        "作者备注": {
+            "en": "Ai00-X ecosystem maintainer",
+            "zh": "Ai00-X生态维护者"
+        },
+        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
+        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
+        "项目名称": "ai00-x-client",
+        "创建时间": "2026-08-12T06:11:04Z",
+        "最后更新时间": "2026-12-17T09:27:00Z",
+        "主要语言": "Rust",
+        "许可证": "MIT",
+        "Stars": 5,
+        "Watch": 0,
+        "Fork": 2,
+        "项目类型": {
+            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
+            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
+        },
+        "介绍": {
+            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
+            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
+        },
+        "Agent循环判断": {
+            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
+            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
+        },
+        "主要能力": {
+            "en": [
+                "Personal assistant with long-term memory",
+                "Autonomous coding Agent with read/edit/run/verify workflows",
+                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
+                "Custom Agents defined with Markdown",
+                "RWKV local inference with remote-model fallback",
+                "Skills, MCP, desktop companion, and remote access"
+            ],
+            "zh": [
+                "带长时记忆的个人助理",
+                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
+                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
+                "通过Markdown定义自定义Agent",
+                "RWKV本地推理与远程模型回退",
+                "Skills、MCP、桌面伴侣和远程访问"
+            ]
+        },
+        "支持平台": {
+            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
+            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
+        },
+        "信息来源": {
+            "en": [
+                "GitHub repository metadata",
+                "Project README",
+                "Repository Agent and runtime architecture"
+            ],
+            "zh": [
+                "GitHub仓库元数据",
+                "项目README",
+                "仓库中的Agent与运行时架构"
+            ]
+        },
+        "分类结论": {
+            "en": "Strict Agent",
+            "zh": "严格Agent"
+        },
+        "分类依据": {
+            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
+            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
+        }
+    },
+    {
+        "创建用户名": "No-22-Github",
+        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
+        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+        "项目名称": "dsh-rwkv-plugin",
+        "创建时间": "2026-11-03T11:41:16Z",
+        "最后更新时间": "2026-12-17T02:31:34Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 3,
+        "Watch": 0,
+        "Fork": 2,
+        "项目类型": {
+            "en": "RWKV Agent plugin for DeepSeek Harness",
+            "zh": "DeepSeek Harness的RWKV Agent插件"
+        },
+        "介绍": {
+            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
+            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
+        },
+        "Agent循环判断": {
+            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
+            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
+        },
+        "主要能力": {
+            "en": [
+                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
+                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
+                "rwkv_lightning CUDA and iRWKV continuation backends",
+                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
+                "Settings UI for models, initial states, sampling, and guard policies",
+                "Raw prompt and model-output traces in the RWKV conversation tab"
+            ],
+            "zh": [
+                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
+                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
+                "rwkv_lightning CUDA与iRWKV续写后端",
+                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
+                "通过设置页管理模型、初始state、采样和兜底策略",
+                "在会话RWKV标签页查看提示词原文和模型原始输出"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Requires DeepSeek Harness and a configured RWKV inference service",
+                "Only one tool call per step; parallel tool calls are not supported",
+                "No context compression; long conversations can exhaust the context window",
+                "Text-only input; images and file attachments become placeholders"
+            ],
+            "zh": [
+                "依赖DeepSeek Harness及已配置的RWKV推理服务",
+                "每步只调用一个工具，不支持并行工具调用",
+                "没有上下文压缩，长会话可能撑满上下文窗口",
+                "仅支持文字输入，图片和文件附件会转换为占位符"
+            ]
+        },
+        "支持平台": {
+            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
+            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
+        },
+        "关联项目": [
+            "https://github.com/deepseek-ai/deepseek-harness",
+            "https://github.com/No-22-Github/RWKV-Agent"
+        ],
+        "信息来源": {
+            "en": [
+                "GitHub repository page and push activity",
+                "Project README and INSTALL.md",
+                "docs/how-it-works.md",
+                "src/index.ts, package.json, and LICENSE"
+            ],
+            "zh": [
+                "GitHub仓库页面与推送活动",
+                "项目README和INSTALL.md",
+                "docs/how-it-works.md工作原理文档",
+                "src/index.ts、package.json和LICENSE"
+            ]
+        },
+        "分类结论": {
+            "en": "Strict Agent",
+            "zh": "严格Agent"
+        },
+        "分类依据": {
+            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
+            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
+        }
+    },
+    {
         "创建用户名": "downc301-hue",
         "用户头像": "https://avatars.githubusercontent.com/u/283046627?v=4",
         "GitHub地址": "https://github.com/downc301-hue/AI-for-bilibili",
@@ -93,7 +330,7 @@
         "最后更新时间": "2026-12-16T08:29:01Z",
         "主要语言": "Python",
         "许可证": null,
-        "Stars": 0,
+        "Stars": 1,
         "Watch": 0,
         "Fork": 0,
         "项目类型": {
@@ -163,243 +400,6 @@
         "分类依据": {
             "en": "The README explicitly presents an RWKV-powered voice Agent runtime, including documented control-token-based turn-taking, orchestration, interruption rollback, and local ASR/TTS integration.",
             "zh": "README 明确呈现了基于 RWKV 的语音 Agent 运行时，包含有文档说明的控制 Token 轮次仲裁、编排、打断回滚及本地 ASR/TTS 集成。"
-        }
-    },
-    {
-        "创建用户名": "cgisky1980",
-        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
-        "GitHub地址": "https://github.com/cgisky1980/AI00-X",
-        "项目名称": "AI00-X",
-        "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-16T14:15:33Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 5,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "RWKV-based desktop Agent application / framework",
-            "zh": "基于 RWKV 的桌面 Agent 应用 / 框架"
-        },
-        "介绍": {
-            "en": "Ai00-X is an AI personal-assistant desktop client built on Tauri 2.0 with Rust and TypeScript. It combines an Agent system, RWKV local inference via llama.cpp, and desktop companion forms, using a hybrid approach where RWKV local inference handles what it can and falls back to remote LLM APIs (Anthropic/OpenAI/Gemini) for complex tasks.",
-            "zh": "Ai00-X 是一个基于 Tauri 2.0、使用 Rust 与 TypeScript 构建的 AI 个人助理桌面客户端。它整合了 Agent 系统、通过 llama.cpp 的 RWKV 本地推理，以及桌面宠物形态，采用混合方案：RWKV 本地推理处理可承担的任务，复杂任务回退到远程 LLM API（Anthropic/OpenAI/Gemini）。"
-        },
-        "Agent循环判断": {
-            "en": "The README describes the Code Agent as having an Agentic mode (autonomous read/edit/run/verify), a Plan mode (plan-then-execute), a Debug mode (instrument to root cause), and a Review mode. The Personal Assistant orchestrates Code/Cowork/custom Agents on demand. Detailed execution-loop mechanics, tool-call sequencing, and orchestration internals are not documented in the README.",
-            "zh": "README 描述 Code Agent 具备 Agentic 模式（自主读取/编辑/运行/验证）、Plan 模式（先规划后执行）、Debug 模式（插桩定位根因）与 Review 模式。个人助理按需编排 Code/Cowork/自定义 Agent。详细的执行循环机制、工具调用顺序与编排内部细节 README 未说明。"
-        },
-        "主要能力": {
-            "en": [
-                "Agent system: personal assistant with long-term memory and personality, Code Agent, Cowork Agent with PDF/DOCX/XLSX/PPTX handling, and Markdown-defined custom agents",
-                "RWKV local LLM inference via llama.cpp with zero API cost and local privacy",
-                "Smart routing that falls back to remote Anthropic/OpenAI/Gemini APIs for complex tasks",
-                "Local Qwen3 ASR/TTS, ACE-Step music generation, and SA3 audio generation",
-                "Ecosystem support for Skills, MCP (including MCP App), custom Agents, and Mini Apps",
-                "Desktop companion pet forms via overlay/underlay",
-                "Remote access via phone browser, Telegram, Feishu, and WeChat"
-            ],
-            "zh": [
-                "Agent 系统：具备长期记忆与人格的个人助理、Code Agent、可处理 PDF/DOCX/XLSX/PPTX 的 Cowork Agent，以及用 Markdown 定义的自定义 Agent",
-                "通过 llama.cpp 的 RWKV 本地 LLM 推理，零 API 成本且数据本地私密",
-                "智能路由：复杂任务回退到远程 Anthropic/OpenAI/Gemini API",
-                "本地 Qwen3 ASR/TTS、ACE-Step 音乐生成与 SA3 音频生成",
-                "生态支持 Skills、MCP（含 MCP App）、自定义 Agent 与按需 Mini App",
-                "通过 overlay/underlay 实现桌面宠物形态",
-                "通过手机浏览器、Telegram、飞书、微信进行远程访问"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Agent loop internals, tool-call sequencing, and orchestration mechanics are not documented in the README",
-                "Remote command channels (phone browser, Telegram, Feishu, WeChat) are described only as supported features without setup detail",
-                "The README notes the desktop client depends on separately deployed backend services configured via a unified API",
-                "Claims are documentation-based; no source-code or runtime verification was performed"
-            ],
-            "zh": [
-                "README 未说明 Agent 循环内部机制、工具调用顺序与编排细节",
-                "远程命令渠道（手机浏览器、Telegram、飞书、微信）仅作为支持功能提及，未给出配置细节",
-                "README 指出桌面客户端依赖需单独部署的后端服务，并通过统一 API 配置",
-                "所有结论基于文档，未进行源码或运行时验证"
-            ]
-        },
-        "支持平台": {
-            "en": "Desktop via Tauri 2.0 on Windows, macOS, and Linux; remote commands via phone browser, Telegram, Feishu, and WeChat",
-            "zh": "通过 Tauri 2.0 支持 Windows、macOS 与 Linux 桌面端；通过手机浏览器、Telegram、飞书与微信进行远程命令"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
-            ],
-            "zh": [
-                "https://github.com/cgisky1980/AI00-X/blob/233e4a6e374763c88ff6ff62f43334305edd82d8/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "README documents an Agent system with RWKV local inference, agent categories (personal assistant, coding, knowledge-work, custom), and MCP/Skills ecosystem, matching RWKV Agent applications and frameworks.",
-            "zh": "README 记载了包含 RWKV 本地推理的 Agent 系统、Agent 分类（个人助理、编码、知识工作、自定义）以及 MCP/Skills 生态，符合 RWKV Agent 应用与框架的收录标准。"
-        }
-    },
-    {
-        "创建用户名": "cgisky1980",
-        "作者备注": {
-            "en": "Ai00-X ecosystem maintainer",
-            "zh": "Ai00-X生态维护者"
-        },
-        "用户头像": "https://avatars.githubusercontent.com/u/82481660?v=4",
-        "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
-        "项目名称": "ai00-x-client",
-        "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-16T14:15:33Z",
-        "主要语言": "Rust",
-        "许可证": "MIT",
-        "Stars": 5,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "Cross-platform RWKV AI assistant and Agent desktop client",
-            "zh": "跨平台RWKV AI助理与Agent桌面客户端"
-        },
-        "介绍": {
-            "en": "A Tauri 2 desktop client built with Rust and TypeScript. It combines local RWKV inference with remote AI APIs and provides a personal assistant, coding agent, knowledge-work agent, and Markdown-defined custom agents. The application also integrates long-term memory, tool-enabled workflows, Skills, MCP, and remote access through phone browsers and messaging platforms.",
-            "zh": "使用Rust和TypeScript构建的Tauri 2桌面客户端。它将本地RWKV推理与远程AI API结合，提供个人助理、Coding Agent、知识工作Agent和通过Markdown定义的自定义Agent；同时集成长时记忆、工具工作流、Skills、MCP，并支持手机浏览器及消息平台远程访问。"
-        },
-        "Agent循环判断": {
-            "en": "Defines several executable Agent modes. The Code Agent can autonomously read, edit, run, verify, debug, and review; the personal assistant orchestrates Code, Cowork, and custom Agents; and the system supports tool calls, memory, Skills, MCP, and remote commands. Local RWKV inference is used first, with routing to remote models for tasks that need stronger capabilities.",
-            "zh": "定义了多种可执行的Agent模式。Code Agent能够自主读取、编辑、运行、验证、调试和审查；个人助理可按需编排Code、Cowork及自定义Agent；系统还支持工具调用、记忆、Skills、MCP和远程命令。默认优先使用本地RWKV推理，复杂任务再路由到更强的远程模型。"
-        },
-        "主要能力": {
-            "en": [
-                "Personal assistant with long-term memory",
-                "Autonomous coding Agent with read/edit/run/verify workflows",
-                "Knowledge-work Agent for PDF, DOCX, XLSX, and PPTX",
-                "Custom Agents defined with Markdown",
-                "RWKV local inference with remote-model fallback",
-                "Skills, MCP, desktop companion, and remote access"
-            ],
-            "zh": [
-                "带长时记忆的个人助理",
-                "支持读取/编辑/运行/验证工作流的自主Coding Agent",
-                "处理PDF、DOCX、XLSX和PPTX的知识工作Agent",
-                "通过Markdown定义自定义Agent",
-                "RWKV本地推理与远程模型回退",
-                "Skills、MCP、桌面伴侣和远程访问"
-            ]
-        },
-        "支持平台": {
-            "en": "Windows, macOS, and Linux; local RWKV support is optimized for available platform backends",
-            "zh": "Windows、macOS和Linux；本地RWKV支持根据平台后端进行适配"
-        },
-        "信息来源": {
-            "en": [
-                "GitHub repository metadata",
-                "Project README",
-                "Repository Agent and runtime architecture"
-            ],
-            "zh": [
-                "GitHub仓库元数据",
-                "项目README",
-                "仓库中的Agent与运行时架构"
-            ]
-        },
-        "分类结论": {
-            "en": "Strict Agent",
-            "zh": "严格Agent"
-        },
-        "分类依据": {
-            "en": "The repository provides runnable Agent roles with explicit tool-use and autonomous execution workflows, rather than only exposing an RWKV inference engine.",
-            "zh": "仓库提供可运行的多种Agent角色，并实现明确的工具使用和自主执行工作流，不只是提供RWKV推理引擎。"
-        }
-    },
-    {
-        "创建用户名": "No-22-Github",
-        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
-        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-        "项目名称": "dsh-rwkv-plugin",
-        "创建时间": "2026-11-03T11:41:16Z",
-        "最后更新时间": "2026-12-16T13:31:15Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 3,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "RWKV Agent plugin for DeepSeek Harness",
-            "zh": "DeepSeek Harness的RWKV Agent插件"
-        },
-        "介绍": {
-            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
-            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
-        },
-        "Agent循环判断": {
-            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
-            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
-        },
-        "主要能力": {
-            "en": [
-                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
-                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
-                "rwkv_lightning CUDA and iRWKV continuation backends",
-                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
-                "Settings UI for models, initial states, sampling, and guard policies",
-                "Raw prompt and model-output traces in the RWKV conversation tab"
-            ],
-            "zh": [
-                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
-                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
-                "rwkv_lightning CUDA与iRWKV续写后端",
-                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
-                "通过设置页管理模型、初始state、采样和兜底策略",
-                "在会话RWKV标签页查看提示词原文和模型原始输出"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Requires DeepSeek Harness and a configured RWKV inference service",
-                "Only one tool call per step; parallel tool calls are not supported",
-                "No context compression; long conversations can exhaust the context window",
-                "Text-only input; images and file attachments become placeholders"
-            ],
-            "zh": [
-                "依赖DeepSeek Harness及已配置的RWKV推理服务",
-                "每步只调用一个工具，不支持并行工具调用",
-                "没有上下文压缩，长会话可能撑满上下文窗口",
-                "仅支持文字输入，图片和文件附件会转换为占位符"
-            ]
-        },
-        "支持平台": {
-            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
-            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
-        },
-        "关联项目": [
-            "https://github.com/deepseek-ai/deepseek-harness",
-            "https://github.com/No-22-Github/RWKV-Agent"
-        ],
-        "信息来源": {
-            "en": [
-                "GitHub repository page and push activity",
-                "Project README and INSTALL.md",
-                "docs/how-it-works.md",
-                "src/index.ts, package.json, and LICENSE"
-            ],
-            "zh": [
-                "GitHub仓库页面与推送活动",
-                "项目README和INSTALL.md",
-                "docs/how-it-works.md工作原理文档",
-                "src/index.ts、package.json和LICENSE"
-            ]
-        },
-        "分类结论": {
-            "en": "Strict Agent",
-            "zh": "严格Agent"
-        },
-        "分类依据": {
-            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
-            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
         }
     },
     {

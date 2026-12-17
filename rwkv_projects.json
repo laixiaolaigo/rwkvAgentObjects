@@ -1,5 +1,26 @@
 [
   {
+    "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
+    "owner": "rwkv-rs",
+    "name": "any2rwkv",
+    "category": "training",
+    "summary": {
+      "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
+      "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
+    },
+    "lastUpdated": "2026-12-17T06:29:20Z",
+    "stars": 6,
+    "watchers": 0,
+    "forks": 2,
+    "language": "Python",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Training and fine-tuning",
+      "zh": "训练与微调"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/miyako/ai00",
     "owner": "miyako",
     "name": "ai00",
@@ -60,27 +81,6 @@
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
-    "owner": "rwkv-rs",
-    "name": "any2rwkv",
-    "category": "training",
-    "summary": {
-      "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
-      "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
-    },
-    "lastUpdated": "2026-12-14T08:51:55Z",
-    "stars": 6,
-    "watchers": 0,
-    "forks": 2,
-    "language": "Python",
-    "license": null,
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Training and fine-tuning",
-      "zh": "训练与微调"
     }
   },
   {
@@ -345,7 +345,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14807,
+    "stars": 14808,
     "watchers": 137,
     "forks": 1025,
     "language": "Python",
@@ -387,7 +387,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6510,
+    "stars": 6508,
     "watchers": 47,
     "forks": 593,
     "language": "TypeScript",
@@ -1271,7 +1271,7 @@
     "lastUpdated": "2026-06-09T06:16:58Z",
     "stars": 625,
     "watchers": 19,
-    "forks": 77,
+    "forks": 74,
     "language": "Rust",
     "license": "MIT",
     "sourcePage": 1,
@@ -2172,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3950,
+    "stars": 3949,
     "watchers": 51,
     "forks": 563,
     "language": "Python",
