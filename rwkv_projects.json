@@ -1,5 +1,47 @@
 [
   {
+    "repositoryUrl": "https://github.com/RWKV-APP/RWKV_APP",
+    "owner": "RWKV-APP",
+    "name": "RWKV_APP",
+    "category": "package",
+    "summary": {
+      "en": "Cross-platform, local-first RWKV chat application for Android, iOS, Windows, macOS, and Linux.",
+      "zh": "面向 Android、iOS、Windows、macOS 与 Linux 的跨平台、本地优先 RWKV 聊天应用。"
+    },
+    "lastUpdated": "2026-12-18T03:07:13Z",
+    "stars": 139,
+    "watchers": 3,
+    "forks": 15,
+    "language": "Dart",
+    "license": "Apache-2.0",
+    "sourcePage": 1,
+    "projectType": {
+      "en": "End-user application",
+      "zh": "终端应用"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/RWKV-APP/rwkv_mobile_flutter",
+    "owner": "RWKV-APP",
+    "name": "rwkv_mobile_flutter",
+    "category": "inference",
+    "summary": {
+      "en": "Flutter FFI bridge and runtime layer for on-device RWKV inference across mobile and desktop platforms.",
+      "zh": "面向移动端与桌面端设备内 RWKV 推理的 Flutter FFI 桥接和运行时层。"
+    },
+    "lastUpdated": "2026-12-18T03:04:33Z",
+    "stars": 20,
+    "watchers": 3,
+    "forks": 5,
+    "language": "Dart",
+    "license": "Apache-2.0",
+    "sourcePage": 3,
+    "projectType": {
+      "en": "End-user application",
+      "zh": "终端应用"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/rwkv-rs/any2rwkv",
     "owner": "rwkv-rs",
     "name": "any2rwkv",
@@ -8,7 +50,7 @@
       "en": "Research tools for converting attention-based architectures to RWKV through layerwise distillation.",
       "zh": "通过逐层蒸馏将注意力架构转换为 RWKV 的研究与训练工具。"
     },
-    "lastUpdated": "2026-12-17T06:29:20Z",
+    "lastUpdated": "2026-12-17T20:52:42Z",
     "stars": 6,
     "watchers": 0,
     "forks": 2,
@@ -81,27 +123,6 @@
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/RWKV-APP/RWKV_APP",
-    "owner": "RWKV-APP",
-    "name": "RWKV_APP",
-    "category": "package",
-    "summary": {
-      "en": "Cross-platform, local-first RWKV chat application for Android, iOS, Windows, macOS, and Linux.",
-      "zh": "面向 Android、iOS、Windows、macOS 与 Linux 的跨平台、本地优先 RWKV 聊天应用。"
-    },
-    "lastUpdated": "2026-12-13T04:57:43Z",
-    "stars": 139,
-    "watchers": 3,
-    "forks": 15,
-    "language": "Dart",
-    "license": "Apache-2.0",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "End-user application",
-      "zh": "终端应用"
     }
   },
   {
@@ -441,27 +462,6 @@
     }
   },
   {
-    "repositoryUrl": "https://github.com/RWKV-APP/rwkv_mobile_flutter",
-    "owner": "RWKV-APP",
-    "name": "rwkv_mobile_flutter",
-    "category": "inference",
-    "summary": {
-      "en": "Flutter FFI bridge and runtime layer for on-device RWKV inference across mobile and desktop platforms.",
-      "zh": "面向移动端与桌面端设备内 RWKV 推理的 Flutter FFI 桥接和运行时层。"
-    },
-    "lastUpdated": "2026-10-26T10:41:14Z",
-    "stars": 20,
-    "watchers": 3,
-    "forks": 5,
-    "language": "Dart",
-    "license": "Apache-2.0",
-    "sourcePage": 3,
-    "projectType": {
-      "en": "End-user application",
-      "zh": "终端应用"
-    }
-  },
-  {
     "repositoryUrl": "https://github.com/RafaelUI/rwkv-quant",
     "owner": "RafaelUI",
     "name": "rwkv-quant",
@@ -639,7 +639,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4495,
+    "stars": 4494,
     "watchers": 37,
     "forks": 616,
     "language": "Jupyter Notebook",
@@ -1962,7 +1962,7 @@
       "zh": "RWKV-LM-RLHF 提供 RWKV 模型训练、微调或架构实验工具。"
     },
     "lastUpdated": "2025-09-19T19:58:51Z",
-    "stars": 65,
+    "stars": 64,
     "watchers": 2,
     "forks": 6,
     "language": "Python",
@@ -2151,7 +2151,7 @@
       "zh": "提供便捷脚本与说明的简化 RWKV 参数高效微调工具。"
     },
     "lastUpdated": "2025-05-30T10:09:53Z",
-    "stars": 36,
+    "stars": 35,
     "watchers": 2,
     "forks": 1,
     "language": "Shell",
@@ -2172,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3949,
+    "stars": 3950,
     "watchers": 51,
     "forks": 563,
     "language": "Python",
@@ -2508,7 +2508,7 @@
       "zh": "支持知识库、多模型后端与私有化部署的本地优先大模型应用平台。"
     },
     "lastUpdated": "2025-01-23T12:55:35Z",
-    "stars": 6123,
+    "stars": 6122,
     "watchers": 77,
     "forks": 779,
     "language": "JavaScript",
