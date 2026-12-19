@@ -1,8 +1,80 @@
 [
   {
+    "projectName": "agent-eta",
+    "repositoryUrl": "https://github.com/notnotnotnoone/agent-eta",
+    "lastUpdated": "2026-12-19T00:54:39Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "NyArness",
+    "repositoryUrl": "https://github.com/Bilkawitch/NyArness",
+    "lastUpdated": "2026-12-18T23:50:28Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI00-X",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastUpdated": "2026-12-19T09:09:20Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-19T09:09:20Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "rwkv-pi",
+    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
+    "lastUpdated": "2026-12-19T07:24:53Z",
+    "stars": 0,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-19T06:11:29Z",
+    "stars": 3,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "Zefa77",
+    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
+    "lastUpdated": "2026-12-19T06:05:29Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
     "projectName": "rsi-lab",
     "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-18T08:44:52Z",
+    "lastUpdated": "2026-12-19T05:46:16Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-19T04:52:52Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "gooserag-path-reranker",
+    "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
+    "lastUpdated": "2026-12-18T17:03:37Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -10,9 +82,9 @@
   {
     "projectName": "NextTransformer",
     "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
-    "lastUpdated": "2026-12-18T08:15:11Z",
-    "stars": 526,
-    "forks": 48,
+    "lastUpdated": "2026-12-18T09:51:25Z",
+    "stars": 523,
+    "forks": 47,
     "watchers": 15
   },
   {
@@ -20,14 +92,6 @@
     "repositoryUrl": "https://github.com/jianrec/gpt_academic",
     "lastUpdated": "2026-12-18T05:34:38Z",
     "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "Zefa77",
-    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
-    "lastUpdated": "2026-12-18T05:27:27Z",
-    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -40,43 +104,11 @@
     "watchers": 0
   },
   {
-    "projectName": "AI00-X",
-    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-18T08:34:12Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-18T08:34:12Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-18T01:54:43Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "AI-for-bilibili",
     "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
     "lastUpdated": "2026-12-18T01:34:28Z",
     "stars": 0,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-17T02:31:34Z",
-    "stars": 3,
-    "forks": 2,
     "watchers": 0
   },
   {
@@ -93,22 +125,6 @@
     "lastUpdated": "2026-12-15T10:50:27Z",
     "stars": 0,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "gooserag-path-reranker",
-    "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
-    "lastUpdated": "2026-12-14T16:09:50Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "rwkv-pi",
-    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
-    "lastUpdated": "2026-12-14T09:17:34Z",
-    "stars": 0,
-    "forks": 1,
     "watchers": 0
   },
   {
