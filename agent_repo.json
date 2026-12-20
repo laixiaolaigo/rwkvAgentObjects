@@ -1,24 +1,24 @@
 [
   {
-    "projectName": "agent-eta",
-    "repositoryUrl": "https://github.com/notnotnotnoone/agent-eta",
-    "lastUpdated": "2026-12-19T00:54:39Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
+    "projectName": "srrs",
+    "repositoryUrl": "https://github.com/ryjm/srrs",
+    "lastUpdated": "2026-12-20T05:24:52Z",
+    "stars": 51,
+    "forks": 4,
+    "watchers": 1
   },
   {
-    "projectName": "NyArness",
-    "repositoryUrl": "https://github.com/Bilkawitch/NyArness",
-    "lastUpdated": "2026-12-18T23:50:28Z",
-    "stars": 0,
+    "projectName": "rwkvtune",
+    "repositoryUrl": "https://github.com/aierwiki/rwkvtune",
+    "lastUpdated": "2026-12-19T13:15:20Z",
+    "stars": 3,
     "forks": 0,
     "watchers": 0
   },
   {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-19T09:09:20Z",
+    "lastUpdated": "2026-12-20T09:25:57Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -26,9 +26,49 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-19T09:09:20Z",
+    "lastUpdated": "2026-12-20T09:25:57Z",
     "stars": 5,
     "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "RWKV-Full-Duplex",
+    "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
+    "lastUpdated": "2026-12-20T06:53:31Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "NextTransformer",
+    "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
+    "lastUpdated": "2026-12-20T05:09:48Z",
+    "stars": 525,
+    "forks": 48,
+    "watchers": 15
+  },
+  {
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-20T03:59:32Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-19T21:10:33Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "rsi-lab",
+    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
+    "lastUpdated": "2026-12-19T15:10:37Z",
+    "stars": 0,
+    "forks": 0,
     "watchers": 0
   },
   {
@@ -56,18 +96,18 @@
     "watchers": 0
   },
   {
-    "projectName": "rsi-lab",
-    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-19T05:46:16Z",
+    "projectName": "agent-eta",
+    "repositoryUrl": "https://github.com/notnotnotnoone/agent-eta",
+    "lastUpdated": "2026-12-19T00:54:39Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-19T04:52:52Z",
-    "stars": 1,
+    "projectName": "NyArness",
+    "repositoryUrl": "https://github.com/Bilkawitch/NyArness",
+    "lastUpdated": "2026-12-18T23:50:28Z",
+    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -78,14 +118,6 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0
-  },
-  {
-    "projectName": "NextTransformer",
-    "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
-    "lastUpdated": "2026-12-18T09:51:25Z",
-    "stars": 523,
-    "forks": 47,
-    "watchers": 15
   },
   {
     "projectName": "gpt_academic",
@@ -112,25 +144,9 @@
     "watchers": 0
   },
   {
-    "projectName": "RWKV-Full-Duplex",
-    "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
-    "lastUpdated": "2026-12-16T08:29:01Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "neural-sym",
     "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
     "lastUpdated": "2026-12-15T10:50:27Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-13T14:31:11Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -147,7 +163,7 @@
     "projectName": "found-rl",
     "repositoryUrl": "https://github.com/ys-qu/found-rl",
     "lastUpdated": "2026-12-12T16:25:20Z",
-    "stars": 10,
+    "stars": 11,
     "forks": 1,
     "watchers": 0
   },
