@@ -1,5 +1,26 @@
 [
   {
+    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
+    "owner": "Alic-Li",
+    "name": "rwkv_lightning_cuda",
+    "category": "inference",
+    "summary": {
+      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
+      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-23T09:34:53Z",
+    "stars": 18,
+    "watchers": 0,
+    "forks": 6,
+    "language": "C++",
+    "license": null,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference service",
+      "zh": "推理服务"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/aierwiki/rwkvtune",
     "owner": "aierwiki",
     "name": "rwkvtune",
@@ -8,7 +29,7 @@
       "en": "Training and fine-tuning utilities for adapting RWKV models.",
       "zh": "用于适配 RWKV 模型的训练与微调工具。"
     },
-    "lastUpdated": "2026-12-22T09:49:30Z",
+    "lastUpdated": "2026-12-23T06:38:38Z",
     "stars": 3,
     "watchers": 0,
     "forks": 0,
@@ -29,34 +50,13 @@
       "en": "High-performance RWKV serving framework with continuous batching and an OpenAI-compatible API.",
       "zh": "支持连续批处理与 OpenAI 兼容 API 的高性能 RWKV 推理服务框架。"
     },
-    "lastUpdated": "2026-12-22T09:18:33Z",
+    "lastUpdated": "2026-12-23T06:38:23Z",
     "stars": 1,
     "watchers": 1,
     "forks": 0,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 5,
-    "projectType": {
-      "en": "Inference service",
-      "zh": "推理服务"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
-    "owner": "Alic-Li",
-    "name": "rwkv_lightning_cuda",
-    "category": "inference",
-    "summary": {
-      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
-      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-12-22T07:56:11Z",
-    "stars": 18,
-    "watchers": 0,
-    "forks": 6,
-    "language": "C++",
-    "license": null,
-    "sourcePage": 1,
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
@@ -366,7 +366,7 @@
       "zh": "RWKV 语言模型主仓库，包含模型架构、训练代码、CUDA 内核与示例。"
     },
     "lastUpdated": "2026-11-04T10:19:05Z",
-    "stars": 14816,
+    "stars": 14817,
     "watchers": 137,
     "forks": 1026,
     "language": "Python",
@@ -408,7 +408,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6511,
+    "stars": 6510,
     "watchers": 47,
     "forks": 593,
     "language": "TypeScript",
@@ -536,7 +536,7 @@
     "lastUpdated": "2026-10-22T11:24:01Z",
     "stars": 186,
     "watchers": 6,
-    "forks": 47,
+    "forks": 46,
     "language": "Python",
     "license": "Apache-2.0",
     "sourcePage": 4,
@@ -639,7 +639,7 @@
       "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
     },
     "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4496,
+    "stars": 4497,
     "watchers": 37,
     "forks": 616,
     "language": "Jupyter Notebook",

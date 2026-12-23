@@ -1,66 +1,74 @@
 ﻿[
     {
-        "创建用户名": "Interactive-Active-AI",
-        "用户头像": "https://avatars.githubusercontent.com/u/312139052?v=4",
-        "GitHub地址": "https://github.com/Interactive-Active-AI/NextTransformer",
-        "项目名称": "NextTransformer",
-        "创建时间": "2026-10-31T07:46:13Z",
-        "最后更新时间": "2026-12-22T10:17:00Z",
-        "主要语言": "Python",
-        "许可证": "MIT",
-        "Stars": 528,
-        "Watch": 15,
-        "Fork": 47,
+        "创建用户名": "SirCollins-Agency",
+        "用户头像": "https://avatars.githubusercontent.com/u/350858050?v=4",
+        "GitHub地址": "https://github.com/SirCollins-Agency/Cardinal",
+        "项目名称": "Cardinal",
+        "创建时间": "2026-12-22T14:49:35Z",
+        "最后更新时间": "2026-12-23T07:03:03Z",
+        "主要语言": "Kotlin",
+        "许可证": "Apache-2.0",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
         "项目类型": {
-            "en": "Agent-native autonomous architecture research platform and benchmark framework",
-            "zh": "原生 Agent 自主架构研究平台与基准评测框架"
+            "en": "Local-first Android AI Agent application with on-device RWKV/GGUF inference and verified action receipts",
+            "zh": "本地优先的 Android AI Agent 应用，支持设备端 RWKV/GGUF 推理与可验证动作回执"
         },
         "介绍": {
-            "en": "NextTransformer is an open-source framework and compute-matched benchmark for next-generation Transformer/LLM architectures, which also exposes an agent-native auto-research arena (Arena v2). Through a research gym with MCP tools, metered compute and research traces, AI agents can propose and evaluate new architectures under the same audited protocol as human submissions.",
-            "zh": "NextTransformer 是一个面向下一代 Transformer/LLM 架构的开源框架与计算量对齐的基准评测体系，同时提供了原生 Agent 的自动研究竞技场（Arena v2）。通过带有 MCP 工具、计量化计算与研究轨迹的 research gym，AI Agent 可以在与人工提交相同的审计协议下提出并评估新架构。"
+            "en": "Cardinal is an Android app that starts as a private local chat and switches the same thread into Agent mode for real work such as file editing, local search, calendar/task/everyday record management, web access as untrusted data, MCP tools, and optional Shizuku device controls. It runs on-device models through llama.cpp with ChatML and RWKV World prompt formatting, gates every action by permissions, and attaches independent evidence and receipts to completed work.",
+            "zh": "Cardinal 是一款 Android 应用：默认是私密的本地聊天，也可在同一对话线程切换到 Agent 模式执行实际工作，例如工作区文件读写、本地搜索、日历/任务/日常记录管理、将网页作为不可信数据抓取、MCP 工具调用以及可选的 Shizuku 设备控制。它通过 llama.cpp 在设备端运行模型，支持 ChatML 与 RWKV World 提示格式，所有动作均受权限控制，并以独立证据和回执确认完成情况。"
         },
         "Agent循环判断": {
-            "en": "The README documents an agent-native auto-research workflow in which an autonomous agent is handed the arena task and works through a research gym that provides MCP tools, metered compute, and research traces; results are trained under the shared protocol and ranked on the leaderboard. Detailed step-by-step execution-loop mechanics are not specified in this README and are deferred to linked documentation.",
-            "zh": "README 描述了一个原生 Agent 的自动研究流程：将竞技场任务交给自主 Agent，Agent 通过提供 MCP 工具、计量化计算和研究轨迹的 research gym 开展工作；结果在统一协议下训练并在排行榜上排名。具体的逐步执行循环机制未在本 README 中详细说明，需参考链接文档。"
+            "en": "The README describes an Agent mode with presets, the Minimal Sufficient Loop with explicit budgets and stop reasons, per-step tool-schema validation, a bounded repair in a fresh context using a GBNF grammar, and completion only when independent evidence and receipts are produced; unconfirmable handoffs are marked Unconfirmed. Exact loop mechanics beyond these described features are not further documented in the README.",
+            "zh": "README 描述了 Agent 模式及其预设、带明确预算与停止原因的 Minimal Sufficient Loop、每步工具 schema 校验、在全新上下文中使用 GBNF 语法进行的有界修复，以及只有在产生独立证据和回执时才标记完成；无法确认的交接会标记为 Unconfirmed。README 未进一步记录超出这些描述之外的循环细节。"
         },
         "主要能力": {
             "en": [
-                "Autonomous agent-driven architecture research via a research gym with MCP tools",
-                "Metered compute accounting and research traces for agent sessions",
-                "Submission, plugin and evaluation protocol for new model architectures",
-                "Compute-matched benchmarking with audited, file-backed results",
-                "Unified PyTorch and Hugging Face Transformers API for 65 Dense and MoE methods"
+                "Chat/Agent segmented control in one thread with streaming Markdown",
+                "On-device inference via llama.cpp b4585 (CPU) with ChatML and RWKV World prompt formatting",
+                "Curated signed model catalog, Hugging Face GGUF discovery, .gguf import, resumable SHA-256-verified downloads",
+                "73 strict tool schemas from one catalog with validation and bounded GBNF-grammar repair",
+                "File read/write, offline local search, web fetching as untrusted data, calendar/tasks/recipes/workouts/spending/alarms",
+                "Cited Daily Brief, optional MCP tools, optional curated Shizuku device controls",
+                "Permission-gated actions with effect-based authorization and independent receipts (cardinal-verifier ≠ generator)",
+                "Universal search with local SQLite index plus optional bring-your-own-key remote providers"
             ],
             "zh": [
-                "通过带有 MCP 工具的 research gym 实现自主 Agent 驱动的架构研究",
-                "针对 Agent 会话的计量化计算核算与研究轨迹",
-                "新模型架构的提交、插件与评估协议",
-                "计算量对齐的基准评测，结果可审计且以文件记录",
-                "面向 65 个 Dense 与 MoE 方法的统一 PyTorch 与 Hugging Face Transformers API"
+                "同一对话线程内的 Chat/Agent 分段切换，支持流式 Markdown",
+                "通过 llama.cpp b4585（CPU）进行设备端推理，支持 ChatML 与 RWKV World 提示格式",
+                "经签名的精选模型目录、Hugging Face GGUF 发现、.gguf 导入、可续传的 SHA-256 校验下载",
+                "来自同一目录的 73 个严格工具 schema，含校验与有界的 GBNF 语法修复",
+                "文件读写、离线本地搜索、以不可信数据方式抓取网页、日历/任务/食谱/健身/开销/闹钟",
+                "带引用的 Daily Brief、可选 MCP 工具、可选且经审定的 Shizuku 设备控制",
+                "基于效果的权限授权与独立回执（cardinal-verifier ≠ generator）",
+                "通用搜索：本地 SQLite 索引加可选的自带密钥远程搜索提供方"
             ]
         },
         "已知限制": {
             "en": [
-                "Exact agent loop and orchestration details are not documented in this README; readers are pointed to external docs",
-                "The README notes that earlier autonomous sessions exposed four problems in the benchmark",
-                "Benchmarked architectures are restricted to compute-matched budgets, which constrain the designs agents can submit"
+                "RWKV-7 requires a newer runtime than pinned llama.cpp b4585 and is not claimed",
+                "Small RWKV packs may be less reliable at tool-call JSON; Chat works without tools",
+                "No unrestricted model shell; device control requires explicit approval and Shizuku installation",
+                "Remote search providers are opt-in and require user-supplied keys; some catalogued providers are not yet integrated"
             ],
             "zh": [
-                "本 README 未记录确切的 Agent 循环与编排细节，需查阅外部文档",
-                "README 指出早期的自主会话暴露了基准评测中的四个问题",
-                "受测架构被限制在计算量对齐的预算内，这限制了 Agent 可提交的设计"
+                "RWKV-7 需要比锁定的 llama.cpp b4585 更新的运行时，项目不作承诺",
+                "较小的 RWKV 模型包在工具调用 JSON 上可能不太可靠；不使用工具时 Chat 仍可工作",
+                "不提供无限制的模型 shell；设备控制需要显式批准并安装 Shizuku",
+                "远程搜索提供方为可选并需要用户自带密钥；部分已编目的提供方尚未集成"
             ]
         },
         "支持平台": {
-            "en": "Python 3.10–3.13 with PyTorch; NVIDIA GPUs on Linux for training; Hugging Face Transformers integration; MCP tooling in the research gym",
-            "zh": "Python 3.10–3.13 配合 PyTorch；训练使用 Linux 上的 NVIDIA GPU；集成 Hugging Face Transformers；research gym 中使用 MCP 工具"
+            "en": "Android 8.0+ (arm64-v8a and armeabi-v7a), built with Kotlin/Jetpack Compose, a Rust kernel and JNI wrapper over llama.cpp; optional Shizuku integration on Android.",
+            "zh": "Android 8.0+（arm64-v8a 与 armeabi-v7a），使用 Kotlin/Jetpack Compose、Rust 内核以及基于 llama.cpp 的 JNI 封装构建；在 Android 上可选集成 Shizuku。"
         },
         "信息来源": {
             "en": [
-                "https://github.com/Interactive-Active-AI/NextTransformer/blob/9abf96e5c75d7c436fb41b629f3021b25fc97abc/README.md"
+                "https://github.com/SirCollins-Agency/Cardinal/blob/9e7cf4b357557230083c3c8a4a87c09c550c748f/README.md"
             ],
             "zh": [
-                "https://github.com/Interactive-Active-AI/NextTransformer/blob/9abf96e5c75d7c436fb41b629f3021b25fc97abc/README.md"
+                "https://github.com/SirCollins-Agency/Cardinal/blob/9e7cf4b357557230083c3c8a4a87c09c550c748f/README.md"
             ]
         },
         "分类结论": {
@@ -68,8 +76,85 @@
             "zh": "Agent相关项目"
         },
         "分类依据": {
-            "en": "The README documents a concrete, current agent-native research platform (Arena v2 with a research gym, MCP tools, metered compute and traces) rather than a mere keyword mention, chat UI, or general training library, so it falls within the scope of RWKV Agent-related agent research/evaluation projects.",
-            "zh": "README 记录了一个具体且现存的 Agent 原生研究平台（Arena v2，含 research gym、MCP 工具、计量化计算与轨迹），而非仅关键词提及、聊天界面或通用训练库，因此属于 RWKV Agent 相关的 Agent 研究/评测项目范畴。"
+            "en": "The README presents an Android AI Agent app with an Agent mode, tool-use loop, permission-gated actions, on-device RWKV/GGUF inference, and verified receipts — squarely an RWKV Agent application rather than a chat UI or inference server alone.",
+            "zh": "README 展示的是一款 Android AI Agent 应用，具备 Agent 模式、工具使用循环、权限控制动作、设备端 RWKV/GGUF 推理以及可验证回执，明确属于 RWKV Agent 应用，而非单纯的聊天界面或推理服务器。"
+        }
+    },
+    {
+        "创建用户名": "MuhammadTayyabNasir",
+        "用户头像": "https://avatars.githubusercontent.com/u/194220915?v=4",
+        "GitHub地址": "https://github.com/MuhammadTayyabNasir/vssm-pager",
+        "项目名称": "vssm-pager",
+        "创建时间": "2026-12-06T02:32:29Z",
+        "最后更新时间": "2026-12-23T04:50:17Z",
+        "主要语言": "Python",
+        "许可证": "MIT",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "RWKV long-context memory/retrieval method and evaluation framework",
+            "zh": "RWKV 长上下文记忆/检索方法与评估框架"
+        },
+        "介绍": {
+            "en": "A training-free approach for frozen recurrent language models such as RWKV-7 G1j 7.2B that stores short text spans, selects a few when a question arrives, and re-reads them from an empty state to enable long-context multi-hop recall. The README reports BABILong 128K results and comparisons with NoteBank and OPRM.",
+            "zh": "一种面向冻结循环语言模型（如 RWKV-7 G1j 7.2B）的免训练方法：保存短文本片段，在问题到来时选择少量片段，并从空状态重新阅读，以实现长上下文多跳回忆。README 报告了 BABILong 128K 结果以及与 NoteBank、OPRM 的对比。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents a question-triggered retrieval and re-reading procedure: keep sentence spans, select them when a question arrives (via name links or BM25+PRF), and re-read selected sentences from an empty recurrent state in book order. It does not document an autonomous multi-step agent loop or tool-use loop.",
+            "zh": "README 记录了一个由问题触发的检索与重读流程：保存句子片段，在问题到来时选择片段（通过名称链接或 BM25+PRF），并从空循环状态按书籍顺序重读所选句子。它没有记录自主多步 Agent 循环或工具使用循环。"
+        },
+        "主要能力": {
+            "en": [
+                "Training-free long-context multi-hop recall for frozen RWKV-7 models",
+                "Sentence-level selection and re-reading from an empty recurrent state",
+                "Name-link rule over sentences for two-hop and three-hop tasks",
+                "BM25 with pseudo-relevance feedback over sentences or notes",
+                "Comparison against base whole-book reading, NoteBank-style notes, and OPRM chunked prefill",
+                "Evaluation on BABILong at 128K tokens with exact McNemar tests"
+            ],
+            "zh": [
+                "面向冻结 RWKV-7 模型的免训练长上下文多跳回忆",
+                "句子级选择并从空循环状态重读",
+                "用于两跳和三跳任务的句子间名称链接规则",
+                "在句子或笔记上使用带伪相关反馈的 BM25",
+                "与整本书基线、NoteBank 风格笔记和 OPRM 分块预填充对比",
+                "在 128K token 的 BABILong 上评估，并使用精确 McNemar 检验"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "The name-link rule requires capitalised names; with lower-cased names performance drops sharply",
+                "Name-link claims are limited to BABILong-style text; on MuSiQue at 128K, keyword search beats it",
+                "The paper is a draft with some round results still open",
+                "Documented runs used a single NVIDIA T4 16 GB on Kaggle"
+            ],
+            "zh": [
+                "名称链接规则需要大写名称；使用小写名称时性能急剧下降",
+                "名称链接结论限于 BABILong 风格文本；在 128K MuSiQue 上关键词搜索优于它",
+                "论文仍是草稿，部分轮次结果尚未完成",
+                "记录的运行使用 Kaggle 上单块 NVIDIA T4 16 GB"
+            ]
+        },
+        "支持平台": {
+            "en": "PyTorch, transformers, datasets, and flash-linear-attention==0.6.0; executed on Kaggle GPU (NVIDIA T4 16 GB)",
+            "zh": "PyTorch、transformers、datasets 和 flash-linear-attention==0.6.0；在 Kaggle GPU（NVIDIA T4 16 GB）上运行"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/MuhammadTayyabNasir/vssm-pager/blob/1e3e38ef147a06f3f84e688953f78f5d2f76de1e/README.md"
+            ],
+            "zh": [
+                "https://github.com/MuhammadTayyabNasir/vssm-pager/blob/1e3e38ef147a06f3f84e688953f78f5d2f76de1e/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README describes an RWKV-7-based long-context memory capability focused on Agent-relevant multi-hop question answering, with concrete methods, evaluation tasks, and reported results, rather than a mere keyword mention or ordinary chat UI.",
+            "zh": "README 描述了一个基于 RWKV-7 的长上下文记忆能力，聚焦于与 Agent 相关的多跳问答，并给出了具体方法、评估任务和报告结果，而非仅有关键词提及或普通聊天界面。"
         }
     },
     {
@@ -78,7 +163,7 @@
         "GitHub地址": "https://github.com/cgisky1980/AI00-X",
         "项目名称": "AI00-X",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-22T10:06:24Z",
+        "最后更新时间": "2026-12-23T10:01:21Z",
         "主要语言": "TypeScript",
         "许可证": "MIT",
         "Stars": 5,
@@ -161,7 +246,7 @@
         "GitHub地址": "https://github.com/cgisky1980/ai00-x-client",
         "项目名称": "ai00-x-client",
         "创建时间": "2026-08-12T06:11:04Z",
-        "最后更新时间": "2026-12-22T10:06:24Z",
+        "最后更新时间": "2026-12-23T10:01:21Z",
         "主要语言": "Rust",
         "许可证": "MIT",
         "Stars": 5,
@@ -223,12 +308,186 @@
         }
     },
     {
+        "创建用户名": "Nice0o0",
+        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
+        "GitHub地址": "https://github.com/Nice0o0/dsh-RWKV-Mount",
+        "项目名称": "dsh-RWKV-Mount",
+        "创建时间": "2026-11-28T17:16:45Z",
+        "最后更新时间": "2026-12-23T08:17:02Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "DeepSeek Harness host plugin for per-request RWKV-7 state/adapter mounting with base-model capability routing",
+            "zh": "DeepSeek Harness 宿主插件，用于 RWKV-7 请求级 state/adapter 挂载与基模能力路由"
+        },
+        "介绍": {
+            "en": "dsh-rwkv-mount integrates RWKV-7 state/adapter dynamic mounting into DeepSeek Harness. Each user message is first routed by the bare base model against a capability catalog, the selected state_id/adapter_id is mounted for that request, and the original prompt is then executed by the mounted model. It ships pretrained adapters/state files for a 2.9B model and a JSON capability-card configuration.",
+            "zh": "dsh-rwkv-mount 把 RWKV-7 的 state/adapter 动态挂载接入 DeepSeek Harness。每条用户消息先由裸基模依据能力卡片清单进行路由，按请求挂载选中的 state_id/adapter_id，再由挂载后的模型执行原始 prompt。项目随附针对 2.9B 模型的预训练 adapter/state 文件与 JSON 能力卡片配置。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents a three-stage flow per user message: routing by the bare base model via a mount_capability call, request-level mounting of state_id/adapter_id, and execution of the original prompt by the mounted model leading to a tool loop or final answer. The README also notes re-routing triggers (first, explicit, topic-shift, mount-unavailable, filler, retry) and that parallel tool calls are unsupported. Detailed loop internals beyond this description are not documented.",
+            "zh": "README 记录了每条用户消息的三段流程：裸基模通过 mount_capability 调用完成路由，请求级挂载 state_id/adapter_id，挂载后的模型执行原始 prompt 并进入工具循环或给出终答。README 还说明了重路由触发条件（first、explicit、topic-shift、mount-unavailable、filler、retry），并注明不支持并行工具调用。除此之外更细的循环内部实现未文档化。"
+        },
+        "主要能力": {
+            "en": [
+                "Capability-based routing where the bare base model selects which capability to mount",
+                "Per-request state/adapter hot-mounting on the same loaded base model without restart",
+                "Three mounting modes: automatic routing, fixed mounting in settings, and per-message @mount/@state/@adapter overrides",
+                "JSON capability cards as configuration with pre-mount validation against server-side ids",
+                "Built-in trajectory viewer in an RWKV tab showing routing choice, actual mount, and raw bytes sent to the model",
+                "Ships pretrained adapters/state (neko persona, SVG, Markdown tables) for RWKV-7 2.9B"
+            ],
+            "zh": [
+                "按能力路由：由裸基模自行判断该挂载哪个能力",
+                "请求级 state/adapter 热挂载，同一已加载基模无需重启即可切换",
+                "三种挂载方式：自动路由、设置中固定挂载、按消息用 @mount/@state/@adapter 临时覆盖",
+                "以 JSON 能力卡片作为配置，挂载前对服务端 id 做校验",
+                "会话顶部 RWKV 标签页内置轨迹查看器，显示路由选择、实际挂载与模型收到的原始字节",
+                "随附 RWKV-7 2.9B 的预训练 adapter/state（猫娘人格、SVG、Markdown 表格）"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Only one state and one adapter can be mounted at a time; the server API is single-valued",
+                "State/adapter registrations are cleared when the backend restarts and must be re-uploaded",
+                "State weight provenance cannot be validated by the server; wrong state degrades output silently",
+                "Adapters are tied to the 2.9B base model; other base models are rejected via base_fingerprint",
+                "2.9B semantic understanding is limited",
+                "Parallel tool calls are not supported",
+                "Images/attachments become [image]/[file] placeholders",
+                "Training requires a base model of the same precision as the original weights; quantized base models support inference only",
+                "Benchmark numbers reported have wide error margins (~±7%) and prompt sensitivity"
+            ],
+            "zh": [
+                "一次只能挂载一个 state 和一个 adapter，服务端接口为单值",
+                "服务重启后 state/adapter 清空，需要重新上传",
+                "服务端无法校验 state 的权重来源，挂错只会导致输出变差而不报错",
+                "adapter 仅适配 2.9B 基模，其他基模会因 base_fingerprint 被拒绝",
+                "2.9B 的语义理解有限",
+                "不支持并行工具调用",
+                "图片/附件会变成 [image]/[file] 占位符",
+                "训练需要与原权重同精度的基模，量化基模仅支持推理",
+                "基准数字误差约 ±7% 且对 prompt 敏感"
+            ]
+        },
+        "支持平台": {
+            "en": "DeepSeek Harness desktop application plugin, requiring an rwkv_lightning_cuda backend server (CUDA release) serving RWKV-7",
+            "zh": "DeepSeek Harness 桌面端插件，需要运行 rwkv_lightning_cuda 后端服务（CUDA 版本）来提供 RWKV-7"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
+            ],
+            "zh": [
+                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "README clearly identifies the project as a host plugin for DeepSeek Harness that mounts RWKV state/adapters per request, routes by base-model capability selection, and executes the original prompt in a tool loop, matching RWKV Agent host-integrated plugin scope.",
+            "zh": "README 明确说明项目是 DeepSeek Harness 的宿主插件，按请求挂载 RWKV state/adapter，由基模选择能力完成路由，并在工具循环中执行原始 prompt，符合 RWKV Agent 宿主集成插件的范围。"
+        }
+    },
+    {
+        "创建用户名": "No-22-Github",
+        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
+        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+        "项目名称": "dsh-rwkv-plugin",
+        "创建时间": "2026-11-03T11:41:16Z",
+        "最后更新时间": "2026-12-23T07:45:12Z",
+        "主要语言": "TypeScript",
+        "许可证": "MIT",
+        "Stars": 3,
+        "Watch": 0,
+        "Fork": 3,
+        "项目类型": {
+            "en": "RWKV Agent plugin for DeepSeek Harness",
+            "zh": "DeepSeek Harness的RWKV Agent插件"
+        },
+        "介绍": {
+            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
+            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
+        },
+        "Agent循环判断": {
+            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
+            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
+        },
+        "主要能力": {
+            "en": [
+                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
+                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
+                "rwkv_lightning CUDA and iRWKV continuation backends",
+                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
+                "Settings UI for models, initial states, sampling, and guard policies",
+                "Raw prompt and model-output traces in the RWKV conversation tab"
+            ],
+            "zh": [
+                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
+                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
+                "rwkv_lightning CUDA与iRWKV续写后端",
+                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
+                "通过设置页管理模型、初始state、采样和兜底策略",
+                "在会话RWKV标签页查看提示词原文和模型原始输出"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Requires DeepSeek Harness and a configured RWKV inference service",
+                "Only one tool call per step; parallel tool calls are not supported",
+                "No context compression; long conversations can exhaust the context window",
+                "Text-only input; images and file attachments become placeholders"
+            ],
+            "zh": [
+                "依赖DeepSeek Harness及已配置的RWKV推理服务",
+                "每步只调用一个工具，不支持并行工具调用",
+                "没有上下文压缩，长会话可能撑满上下文窗口",
+                "仅支持文字输入，图片和文件附件会转换为占位符"
+            ]
+        },
+        "支持平台": {
+            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
+            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
+        },
+        "关联项目": [
+            "https://github.com/deepseek-ai/deepseek-harness",
+            "https://github.com/No-22-Github/RWKV-Agent"
+        ],
+        "信息来源": {
+            "en": [
+                "GitHub repository page and push activity",
+                "Project README and INSTALL.md",
+                "docs/how-it-works.md",
+                "src/index.ts, package.json, and LICENSE"
+            ],
+            "zh": [
+                "GitHub仓库页面与推送活动",
+                "项目README和INSTALL.md",
+                "docs/how-it-works.md工作原理文档",
+                "src/index.ts、package.json和LICENSE"
+            ]
+        },
+        "分类结论": {
+            "en": "Strict Agent",
+            "zh": "严格Agent"
+        },
+        "分类依据": {
+            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
+            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
+        }
+    },
+    {
         "创建用户名": "aierwiki",
         "用户头像": "https://avatars.githubusercontent.com/u/50197541?v=4",
         "GitHub地址": "https://github.com/aierwiki/rwkvtune",
         "项目名称": "rwkvtune",
         "创建时间": "2026-02-05T15:18:04Z",
-        "最后更新时间": "2026-12-22T09:49:30Z",
+        "最后更新时间": "2026-12-23T06:38:38Z",
         "主要语言": "Python",
         "许可证": "Apache-2.0",
         "Stars": 3,
@@ -313,10 +572,10 @@
         "GitHub地址": "https://github.com/Nice0o0/RWKV-Full-Duplex",
         "项目名称": "RWKV-Full-Duplex",
         "创建时间": "2026-12-16T04:33:26Z",
-        "最后更新时间": "2026-12-22T09:20:23Z",
+        "最后更新时间": "2026-12-23T05:45:55Z",
         "主要语言": "Python",
         "许可证": null,
-        "Stars": 1,
+        "Stars": 2,
         "Watch": 0,
         "Fork": 0,
         "项目类型": {
@@ -389,12 +648,168 @@
         }
     },
     {
+        "创建用户名": "Interactive-Active-AI",
+        "用户头像": "https://avatars.githubusercontent.com/u/312139052?v=4",
+        "GitHub地址": "https://github.com/Interactive-Active-AI/NextTransformer",
+        "项目名称": "NextTransformer",
+        "创建时间": "2026-10-31T07:46:13Z",
+        "最后更新时间": "2026-12-23T05:39:40Z",
+        "主要语言": "Python",
+        "许可证": "MIT",
+        "Stars": 528,
+        "Watch": 15,
+        "Fork": 47,
+        "项目类型": {
+            "en": "Agent-native autonomous architecture research platform and benchmark framework",
+            "zh": "原生 Agent 自主架构研究平台与基准评测框架"
+        },
+        "介绍": {
+            "en": "NextTransformer is an open-source framework and compute-matched benchmark for next-generation Transformer/LLM architectures, which also exposes an agent-native auto-research arena (Arena v2). Through a research gym with MCP tools, metered compute and research traces, AI agents can propose and evaluate new architectures under the same audited protocol as human submissions.",
+            "zh": "NextTransformer 是一个面向下一代 Transformer/LLM 架构的开源框架与计算量对齐的基准评测体系，同时提供了原生 Agent 的自动研究竞技场（Arena v2）。通过带有 MCP 工具、计量化计算与研究轨迹的 research gym，AI Agent 可以在与人工提交相同的审计协议下提出并评估新架构。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents an agent-native auto-research workflow in which an autonomous agent is handed the arena task and works through a research gym that provides MCP tools, metered compute, and research traces; results are trained under the shared protocol and ranked on the leaderboard. Detailed step-by-step execution-loop mechanics are not specified in this README and are deferred to linked documentation.",
+            "zh": "README 描述了一个原生 Agent 的自动研究流程：将竞技场任务交给自主 Agent，Agent 通过提供 MCP 工具、计量化计算和研究轨迹的 research gym 开展工作；结果在统一协议下训练并在排行榜上排名。具体的逐步执行循环机制未在本 README 中详细说明，需参考链接文档。"
+        },
+        "主要能力": {
+            "en": [
+                "Autonomous agent-driven architecture research via a research gym with MCP tools",
+                "Metered compute accounting and research traces for agent sessions",
+                "Submission, plugin and evaluation protocol for new model architectures",
+                "Compute-matched benchmarking with audited, file-backed results",
+                "Unified PyTorch and Hugging Face Transformers API for 65 Dense and MoE methods"
+            ],
+            "zh": [
+                "通过带有 MCP 工具的 research gym 实现自主 Agent 驱动的架构研究",
+                "针对 Agent 会话的计量化计算核算与研究轨迹",
+                "新模型架构的提交、插件与评估协议",
+                "计算量对齐的基准评测，结果可审计且以文件记录",
+                "面向 65 个 Dense 与 MoE 方法的统一 PyTorch 与 Hugging Face Transformers API"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "Exact agent loop and orchestration details are not documented in this README; readers are pointed to external docs",
+                "The README notes that earlier autonomous sessions exposed four problems in the benchmark",
+                "Benchmarked architectures are restricted to compute-matched budgets, which constrain the designs agents can submit"
+            ],
+            "zh": [
+                "本 README 未记录确切的 Agent 循环与编排细节，需查阅外部文档",
+                "README 指出早期的自主会话暴露了基准评测中的四个问题",
+                "受测架构被限制在计算量对齐的预算内，这限制了 Agent 可提交的设计"
+            ]
+        },
+        "支持平台": {
+            "en": "Python 3.10–3.13 with PyTorch; NVIDIA GPUs on Linux for training; Hugging Face Transformers integration; MCP tooling in the research gym",
+            "zh": "Python 3.10–3.13 配合 PyTorch；训练使用 Linux 上的 NVIDIA GPU；集成 Hugging Face Transformers；research gym 中使用 MCP 工具"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/Interactive-Active-AI/NextTransformer/blob/9abf96e5c75d7c436fb41b629f3021b25fc97abc/README.md"
+            ],
+            "zh": [
+                "https://github.com/Interactive-Active-AI/NextTransformer/blob/9abf96e5c75d7c436fb41b629f3021b25fc97abc/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "The README documents a concrete, current agent-native research platform (Arena v2 with a research gym, MCP tools, metered compute and traces) rather than a mere keyword mention, chat UI, or general training library, so it falls within the scope of RWKV Agent-related agent research/evaluation projects.",
+            "zh": "README 记录了一个具体且现存的 Agent 原生研究平台（Arena v2，含 research gym、MCP 工具、计量化计算与轨迹），而非仅关键词提及、聊天界面或通用训练库，因此属于 RWKV Agent 相关的 Agent 研究/评测项目范畴。"
+        }
+    },
+    {
+        "创建用户名": "ryjm",
+        "用户头像": "https://avatars.githubusercontent.com/u/2065299?v=4",
+        "GitHub地址": "https://github.com/ryjm/srrs",
+        "项目名称": "srrs",
+        "创建时间": "2020-01-30T19:08:20Z",
+        "最后更新时间": "2026-12-23T04:52:56Z",
+        "主要语言": "hoon",
+        "许可证": null,
+        "Stars": 50,
+        "Watch": 1,
+        "Fork": 4,
+        "项目类型": {
+            "en": "Host-integrated spaced-repetition application exposing an MCP Agent tool surface",
+            "zh": "暴露 MCP Agent 工具面的宿主集成间隔重复应用"
+        },
+        "介绍": {
+            "en": "Seer is a spaced-repetition system running on Urbit. It stores local card stacks, follows stacks on other ships with live updates, copies shared stacks, and schedules reviews with SM-2 by default or optional RWKV scheduling executed in the browser. It publishes MCP tool and prompt definitions so external agent clients can orient, inspect evidence, stage typed card changes for human approval, and reconcile receipts.",
+            "zh": "Seer 是运行在 Urbit 上的间隔重复系统，保存本地卡组、跟随其他舰船的卡组并实时更新、复制共享卡组，默认用 SM-2 调度复习，也可选用在浏览器中执行的 RWKV 调度。它发布 MCP 工具与提示定义，使外部 Agent 客户端能够定位状态、检查证据、为人工审批提交类型化卡片变更并核对回执。"
+        },
+        "Agent循环判断": {
+            "en": "The README documents an agent operating guide rather than an autonomous runtime loop: an external MCP client orients via seer/agent-context, focuses on exact stacks/cards, checks provenance and evidence snapshots, stages the smallest justified change (begin-capture, prepare-capture, stage-card, or one atomic propose-change plan), then reconciles the source receipt and stops at evidence, authority, provider, or budget boundaries. Changes are staged for operator approval in the browser; approval, provider egress, and sign-in remain browser-only controls, and idempotency epochs and operation IDs fence retries. The README states provider request bodies never carry a tools field, so the ship does not hand tools to the provider. Actual client-side loop implementation is undocumented.",
+            "zh": "README 描述的是 Agent 操作指南，而非自主运行时循环：外部 MCP 客户端通过 seer/agent-context 定位，聚焦到确切卡组/卡片，检查来源与证据快照，提交最小必要变更（begin-capture、prepare-capture、stage-card，或一个原子 propose-change 计划），随后核对源回执，并在证据、权限、提供方或预算边界处停止。变更会被暂存以供浏览器中人工审批；审批、提供方出网与登录仍为浏览器专属控制，幂等纪元与操作 ID 约束重试。README 称提供方请求体从不包含 tools 字段，即舰船不向提供方下发工具。客户端侧循环的具体实现未在文档中说明。"
+        },
+        "主要能力": {
+            "en": [
+                "Publishes 27 MCP tools and prompts (seer/learn-anything) with schema_version 3 for external agent clients such as Claude Code and Codex",
+                "Bounded, paged read tools with cursor, byte limits, and snapshot-expiry handling",
+                "Evidence handling: durable context sources, frozen packets, evidence snapshots, and citation range validation",
+                "Typed change staging (captures, staged cards, atomic change plans) with preview before human approval",
+                "Idempotent mutations with receipts, operation-result lookup, and outcome-unknown handling",
+                "Card assistant panel with provider accounts and Ask/Edit actions",
+                "SM-2 review scheduling, plus optional browser-executed RWKV scheduling via a Web Worker"
+            ],
+            "zh": [
+                "为 Claude Code、Codex 等外部 Agent 客户端发布 27 个 MCP 工具与提示（seer/learn-anything），schema_version 3",
+                "有界分页读取工具，含游标、字节上限与快照过期处理",
+                "证据处理：持久化上下文来源、冻结数据包、证据快照与引用范围校验",
+                "类型化变更暂存（采集、暂存卡片、原子变更计划），人工审批前先预览",
+                "幂等变更与回执、operation-result 查询及 outcome-unknown 处理",
+                "卡片助手面板，含提供方账户与 Ask/Edit 操作",
+                "SM-2 复习调度，以及可选的浏览器 Web Worker 执行 RWKV 调度"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "MCP remains owner-trusted, not least-privilege; scoped delegation is unavailable and require_scoped_authority: true is rejected",
+                "Planner MCP tools cannot approve proposals, apply library plans, fabricate grades, grant provider egress, or read accounts; those stay browser-only",
+                "Provider requests never include a tools field, so providers cannot call back into the ship",
+                "Schema-2 local bridge and worker tools were removed; the historical %seer-cli is not installed because its renderer does not support Zuse 408",
+                "Limits: 64 operations per plan, 256 affected entities per plan, 1,024 cards plus stack per stack-level command, 4,096 receipts per epoch",
+                "Remote directory/desk acquisition is unsupported, and DNS results for web sources are not checked"
+            ],
+            "zh": [
+                "MCP 仍为 owner-trusted 而非最小权限；不支持范围化委派，require_scoped_authority: true 会被拒绝",
+                "规划类 MCP 工具不能批准提案、应用库计划、伪造评分、授予提供方出网或读取账户，这些仅限浏览器操作",
+                "提供方请求从不包含 tools 字段，因此提供方无法回调舰船",
+                "schema-2 本地桥及其 worker 工具已被移除；历史 %seer-cli 因终端渲染器不支持 Zuse 408 而不安装",
+                "限制：每个计划 64 个操作、256 个受影响实体，栈级命令最多 1,024 张卡片加栈，每个纪元 4,096 条回执",
+                "不支持远程目录/desk 获取，且不检查网页来源的 DNS 解析结果"
+            ]
+        },
+        "支持平台": {
+            "en": "Urbit (Zuse 408) with the %seer Gall web agent, a browser interface at /apps/seer with HTMX and a Landscape tile; external MCP clients such as Claude Code and Codex connect over HTTP with an authenticated Cookie header.",
+            "zh": "Urbit（Zuse 408），含 %seer Gall web agent、位于 /apps/seer 的 HTMX 浏览器界面与 Landscape 磁贴；Claude Code、Codex 等外部 MCP 客户端通过带认证 Cookie 头的 HTTP 连接。"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/ryjm/srrs/blob/bc9033e3ad0486acddf415716f26a744c0720018/README.md"
+            ],
+            "zh": [
+                "https://github.com/ryjm/srrs/blob/bc9033e3ad0486acddf415716f26a744c0720018/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "Included because the README clearly documents an MCP-exposed tool surface with a described agent workflow (orientation, evidence inspection, staged typed changes, receipt reconciliation) and host-integrated RWKV scheduling. Descriptions are taken only from the README; source code and runtime behavior were not inspected, and client-side execution-loop implementation is undocumented.",
+            "zh": "纳入的依据是 README 明确记录了 MCP 暴露的工具面及描述的 Agent 工作流（定位、证据检查、暂存类型化变更、回执核对）以及宿主集成的 RWKV 调度。描述仅依据 README，未检查源码或运行行为，客户端侧执行循环的具体实现未在文档中说明。"
+        }
+    },
+    {
         "创建用户名": "OnixResearch",
         "用户头像": "https://avatars.githubusercontent.com/u/276673343?v=4",
         "GitHub地址": "https://github.com/OnixResearch/rsi-lab",
         "项目名称": "rsi-lab",
         "创建时间": "2026-10-05T02:10:55Z",
-        "最后更新时间": "2026-12-22T05:18:27Z",
+        "最后更新时间": "2026-12-23T03:46:39Z",
         "主要语言": "Rust",
         "许可证": "Apache-2.0",
         "Stars": 0,
@@ -477,10 +892,10 @@
         "GitHub地址": "https://github.com/cgisky1980/CUA-RSI",
         "项目名称": "CUA-RSI",
         "创建时间": "2026-12-21T01:16:05Z",
-        "最后更新时间": "2026-12-22T03:13:55Z",
+        "最后更新时间": "2026-12-22T23:06:35Z",
         "主要语言": "JavaScript",
         "许可证": "MIT",
-        "Stars": 2,
+        "Stars": 3,
         "Watch": 0,
         "Fork": 0,
         "项目类型": {
@@ -561,6 +976,91 @@
         }
     },
     {
+        "创建用户名": "downc301-hue",
+        "用户头像": "https://avatars.githubusercontent.com/u/283046627?v=4",
+        "GitHub地址": "https://github.com/downc301-hue/AI-for-bilibili",
+        "项目名称": "AI-for-bilibili",
+        "创建时间": "2026-10-18T22:42:04Z",
+        "最后更新时间": "2026-12-22T12:15:15Z",
+        "主要语言": "JavaScript",
+        "许可证": "MIT",
+        "Stars": 0,
+        "Watch": 0,
+        "Fork": 0,
+        "项目类型": {
+            "en": "Autonomous social-media Agent application (Bilibili account operator) with a local Web UI",
+            "zh": "自主社交媒体 Agent 应用（B 站账号运营程序），附带本地 Web UI"
+        },
+        "介绍": {
+            "en": "An AI agent that runs a Bilibili secondary account: it watches the following feed, transcribes/summarizes videos, posts AI-generated comments and replies, writes two daily diaries, and performs like/coin/favorite/repost actions. It offers 15 selectable AI brand personas (including RWKV) whose avatars are shown in the Web UI and whose persona style is applied to prompts.",
+            "zh": "一个运营 B 站小号的 AI Agent：守望关注列表动态（每 300 秒拉取）、理解视频内容、自动生成评论与回复、每天写两本日记，并执行点赞/投币/收藏/转发等操作。内置 15 个可选 AI 品牌形象（含 RWKV），用于 Web UI 头像展示并影响提示词中的性格风格。"
+        },
+        "Agent循环判断": {
+            "en": "Demonstrated as a polling daemon loop rather than free-form ReAct: the daemon scans followed-upload feeds every 300 seconds, triggers comment generation (with keyword templates, AI-generated replies, or fallback templates), then runs verification of published comments; scheduled tasks handle daily coin-giving, triples/likes/favorites/reposts on the owner's new videos and articles, and daily diary generation. Tool invocation is exposed via 20+ standalone command-line scripts (comment, danmaku, like, coin, share, follow-sync, etc.), including a browser automation path that drives Edge to post comments when the API is shadow-blocked. The daemon loop and its scheduling are documented; internal agent reasoning steps are not detailed.",
+            "zh": "表现为轮询式守护进程循环，而非自由形式的 ReAct 循环：守护进程每 300 秒扫描关注流，按概率选择关键词模板 / AI 生成回复 / 兜底模板来评论，随后对已发布评论做公开可见性核验；定时任务负责每日投币、对主账号新视频与新专栏执行三连、以及每日日记生成。工具调用通过 20+ 独立命令行脚本暴露（评论、弹幕、点赞、投币、转发、批量关注等），并包含在 API 被影子拦截时驱动真实 Edge 浏览器发评的路径。守护进程轮询与调度在 README 中有文档；Agent 内部推理步骤未详细说明。"
+        },
+        "主要能力": {
+            "en": [
+                "Polls the Bilibili following feed every 300 seconds and acts on new uploads",
+                "Generates content-aware replies with an LLM (Doubao API) alongside keyword and fallback template pools",
+                "Detects \"fake success\" comments by re-checking the public reply list and labels them visible/hidden/unverified",
+                "Daily diary generation: a running log of activity plus a reflective summary",
+                "Daily coin-giving task independent of idle state, with multi-level fallback for finding the owner's video",
+                "Auto like/favorite/repost/comment on the owner's new videos and articles (including column four-step support)",
+                "Web UI with 10 tabs for credentials, persona selection, data charts, tasks, materials library and run trace",
+                "Browser transport layer driving a real Edge browser to post comments when API posting is shadow-blocked",
+                "15 selectable AI brand personas (including RWKV) affecting prompt style"
+            ],
+            "zh": [
+                "每 300 秒轮询 B 站关注流并对新投稿自动行动",
+                "调用大模型（豆包 API）生成贴合内容的回复，配合关键词模板与兜底模板池",
+                "二次核验公开评论列表以识别“假成功”，并标注可见/被吞/未验证",
+                "每日自动生成两本日记：日常流水账与深度总结",
+                "与 idle 状态独立的每日投币任务，含多层 fallback 查找主账号视频",
+                "对主账号新视频与新专栏自动执行点赞/收藏/转发/评论（含专栏四件套）",
+                "Web UI 共 10 个 Tab：凭据、分身形象、数据图表、任务、素材库、运行轨迹等",
+                "浏览器传输层：API 发评被影子拦截时驱动真实 Edge 完成发评",
+                "15 个可选 AI 品牌形象（含 RWKV），影响提示词风格"
+            ]
+        },
+        "已知限制": {
+            "en": [
+                "README documents Doubao (火山方舟) as the AI provider; the 15 brand personas are styling/persona choices rather than verified distinct model backends",
+                "Relies on unofficial Bilibili API endpoints and cookie credentials that expire in roughly 3–7 days",
+                "Frequent anti-abuse (risk-control) shadow interception; comments may be silently hidden",
+                "AI-generated content is used for comments, danmaku, messages and diary entries",
+                "No documented evaluation benchmarks or agent-reasoning traces"
+            ],
+            "zh": [
+                "README 记载的 AI 提供方为豆包（火山方舟）；15 个品牌形象实为风格/人设选择，未说明是不同模型后端",
+                "依赖非官方的 B 站 API 端点与 Cookie 凭据，凭据约 3–7 天过期",
+                "B 站风控影子拦截频繁，评论可能被静默隐藏",
+                "用于评论、弹幕、私信与日记的 AI 生成内容",
+                "未文档化任何评测基准或 Agent 推理轨迹"
+            ]
+        },
+        "支持平台": {
+            "en": "Node.js (>=18, recommended v20 LTS) with plain ES Modules; runs on Windows (config path C:\\Users\\<user>\\.doubao-bot\\) and other platforms where Node.js is available; local Web UI served at http://localhost:3000; optional PM2 process manager; browser-automation path targets Microsoft Edge",
+            "zh": "Node.js（>=18，推荐 v20 LTS），纯 ES Module；支持 Windows（配置路径 C:\\Users\\<用户名>\\.doubao-bot\\）及其他可运行 Node.js 的平台；本地 Web UI 运行于 http://localhost:3000；可选 PM2 进程守护；浏览器自动化路径目标为 Microsoft Edge"
+        },
+        "信息来源": {
+            "en": [
+                "https://github.com/downc301-hue/AI-for-bilibili/blob/97133dfc3e69ec275ab2813fa250045aa68ab8ed/README.md"
+            ],
+            "zh": [
+                "https://github.com/downc301-hue/AI-for-bilibili/blob/97133dfc3e69ec275ab2813fa250045aa68ab8ed/README.md"
+            ]
+        },
+        "分类结论": {
+            "en": "Agent-related project",
+            "zh": "Agent相关项目"
+        },
+        "分类依据": {
+            "en": "Included because the README documents a running autonomous Agent (polling daemon that perceives the following feed, generates and posts replies/diaries, executes account actions, and verifies outcomes), and RWKV is explicitly offered as one of its 15 selectable AI personas for prompt-driven style; this is a documented Agent application, not a keyword mention or plain chat UI.",
+            "zh": "纳入理由：README 记录了一个实际自主运行的 Agent（轮询守护进程感知关注流、生成并发布评论/日记、执行账号操作并核验结果），且 RWKV 被明确列为 15 个可选 AI 形象之一并影响提示词风格；这是有文档支撑的 Agent 应用，而非仅关键词提及或普通聊天界面。"
+        }
+    },
+    {
         "创建用户名": "GenildoNogueira",
         "用户头像": "https://avatars.githubusercontent.com/u/64094937?v=4",
         "GitHub地址": "https://github.com/GenildoNogueira/neural-sym",
@@ -637,89 +1137,6 @@
         "分类依据": {
             "en": "The README explicitly documents an RWKV-7-native agent application with an agent loop, tool-use actions, verification, and training of the action head, matching the scope of RWKV Agent applications and frameworks.",
             "zh": "README 明确记录了原生 RWKV-7 的智能体应用，包含智能体循环、工具调用动作、验证和动作头训练，符合 RWKV 智能体应用与框架的范围。"
-        }
-    },
-    {
-        "创建用户名": "ryjm",
-        "用户头像": "https://avatars.githubusercontent.com/u/2065299?v=4",
-        "GitHub地址": "https://github.com/ryjm/srrs",
-        "项目名称": "srrs",
-        "创建时间": "2020-01-30T19:08:20Z",
-        "最后更新时间": "2026-12-21T19:29:26Z",
-        "主要语言": "hoon",
-        "许可证": null,
-        "Stars": 50,
-        "Watch": 1,
-        "Fork": 4,
-        "项目类型": {
-            "en": "Host-integrated spaced-repetition application exposing an MCP Agent tool surface",
-            "zh": "暴露 MCP Agent 工具面的宿主集成间隔重复应用"
-        },
-        "介绍": {
-            "en": "Seer is a spaced-repetition system running on Urbit. It stores local card stacks, follows stacks on other ships with live updates, copies shared stacks, and schedules reviews with SM-2 by default or optional RWKV scheduling executed in the browser. It publishes MCP tool and prompt definitions so external agent clients can orient, inspect evidence, stage typed card changes for human approval, and reconcile receipts.",
-            "zh": "Seer 是运行在 Urbit 上的间隔重复系统，保存本地卡组、跟随其他舰船的卡组并实时更新、复制共享卡组，默认用 SM-2 调度复习，也可选用在浏览器中执行的 RWKV 调度。它发布 MCP 工具与提示定义，使外部 Agent 客户端能够定位状态、检查证据、为人工审批提交类型化卡片变更并核对回执。"
-        },
-        "Agent循环判断": {
-            "en": "The README documents an agent operating guide rather than an autonomous runtime loop: an external MCP client orients via seer/agent-context, focuses on exact stacks/cards, checks provenance and evidence snapshots, stages the smallest justified change (begin-capture, prepare-capture, stage-card, or one atomic propose-change plan), then reconciles the source receipt and stops at evidence, authority, provider, or budget boundaries. Changes are staged for operator approval in the browser; approval, provider egress, and sign-in remain browser-only controls, and idempotency epochs and operation IDs fence retries. The README states provider request bodies never carry a tools field, so the ship does not hand tools to the provider. Actual client-side loop implementation is undocumented.",
-            "zh": "README 描述的是 Agent 操作指南，而非自主运行时循环：外部 MCP 客户端通过 seer/agent-context 定位，聚焦到确切卡组/卡片，检查来源与证据快照，提交最小必要变更（begin-capture、prepare-capture、stage-card，或一个原子 propose-change 计划），随后核对源回执，并在证据、权限、提供方或预算边界处停止。变更会被暂存以供浏览器中人工审批；审批、提供方出网与登录仍为浏览器专属控制，幂等纪元与操作 ID 约束重试。README 称提供方请求体从不包含 tools 字段，即舰船不向提供方下发工具。客户端侧循环的具体实现未在文档中说明。"
-        },
-        "主要能力": {
-            "en": [
-                "Publishes 27 MCP tools and prompts (seer/learn-anything) with schema_version 3 for external agent clients such as Claude Code and Codex",
-                "Bounded, paged read tools with cursor, byte limits, and snapshot-expiry handling",
-                "Evidence handling: durable context sources, frozen packets, evidence snapshots, and citation range validation",
-                "Typed change staging (captures, staged cards, atomic change plans) with preview before human approval",
-                "Idempotent mutations with receipts, operation-result lookup, and outcome-unknown handling",
-                "Card assistant panel with provider accounts and Ask/Edit actions",
-                "SM-2 review scheduling, plus optional browser-executed RWKV scheduling via a Web Worker"
-            ],
-            "zh": [
-                "为 Claude Code、Codex 等外部 Agent 客户端发布 27 个 MCP 工具与提示（seer/learn-anything），schema_version 3",
-                "有界分页读取工具，含游标、字节上限与快照过期处理",
-                "证据处理：持久化上下文来源、冻结数据包、证据快照与引用范围校验",
-                "类型化变更暂存（采集、暂存卡片、原子变更计划），人工审批前先预览",
-                "幂等变更与回执、operation-result 查询及 outcome-unknown 处理",
-                "卡片助手面板，含提供方账户与 Ask/Edit 操作",
-                "SM-2 复习调度，以及可选的浏览器 Web Worker 执行 RWKV 调度"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "MCP remains owner-trusted, not least-privilege; scoped delegation is unavailable and require_scoped_authority: true is rejected",
-                "Planner MCP tools cannot approve proposals, apply library plans, fabricate grades, grant provider egress, or read accounts; those stay browser-only",
-                "Provider requests never include a tools field, so providers cannot call back into the ship",
-                "Schema-2 local bridge and worker tools were removed; the historical %seer-cli is not installed because its renderer does not support Zuse 408",
-                "Limits: 64 operations per plan, 256 affected entities per plan, 1,024 cards plus stack per stack-level command, 4,096 receipts per epoch",
-                "Remote directory/desk acquisition is unsupported, and DNS results for web sources are not checked"
-            ],
-            "zh": [
-                "MCP 仍为 owner-trusted 而非最小权限；不支持范围化委派，require_scoped_authority: true 会被拒绝",
-                "规划类 MCP 工具不能批准提案、应用库计划、伪造评分、授予提供方出网或读取账户，这些仅限浏览器操作",
-                "提供方请求从不包含 tools 字段，因此提供方无法回调舰船",
-                "schema-2 本地桥及其 worker 工具已被移除；历史 %seer-cli 因终端渲染器不支持 Zuse 408 而不安装",
-                "限制：每个计划 64 个操作、256 个受影响实体，栈级命令最多 1,024 张卡片加栈，每个纪元 4,096 条回执",
-                "不支持远程目录/desk 获取，且不检查网页来源的 DNS 解析结果"
-            ]
-        },
-        "支持平台": {
-            "en": "Urbit (Zuse 408) with the %seer Gall web agent, a browser interface at /apps/seer with HTMX and a Landscape tile; external MCP clients such as Claude Code and Codex connect over HTTP with an authenticated Cookie header.",
-            "zh": "Urbit（Zuse 408），含 %seer Gall web agent、位于 /apps/seer 的 HTMX 浏览器界面与 Landscape 磁贴；Claude Code、Codex 等外部 MCP 客户端通过带认证 Cookie 头的 HTTP 连接。"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/ryjm/srrs/blob/bc9033e3ad0486acddf415716f26a744c0720018/README.md"
-            ],
-            "zh": [
-                "https://github.com/ryjm/srrs/blob/bc9033e3ad0486acddf415716f26a744c0720018/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "Included because the README clearly documents an MCP-exposed tool surface with a described agent workflow (orientation, evidence inspection, staged typed changes, receipt reconciliation) and host-integrated RWKV scheduling. Descriptions are taken only from the README; source code and runtime behavior were not inspected, and client-side execution-loop implementation is undocumented.",
-            "zh": "纳入的依据是 README 明确记录了 MCP 暴露的工具面及描述的 Agent 工作流（定位、证据检查、暂存类型化变更、回执核对）以及宿主集成的 RWKV 调度。描述仅依据 README，未检查源码或运行行为，客户端侧执行循环的具体实现未在文档中说明。"
         }
     },
     {
@@ -1121,178 +1538,6 @@
         "分类依据": {
             "en": "Included because the README clearly documents Agent-oriented multi-agent telemetry auditing, AgentProxyAdapter evaluation, a live multi-agent LLM broker with a ToolCallRouter, Byzantine/coalition anomaly detection, and reversible containment, with RWKV named among supported model topologies. Classification relies on README-described capabilities rather than source inspection or runtime verification.",
             "zh": "纳入的依据是 README 明确记录了面向 Agent 的多智能体遥测审计、AgentProxyAdapter 评估、带 ToolCallRouter 的实时多智能体 LLM broker、拜占庭/联盟异常检测与可逆隔离，并将 RWKV 列为支持的模型拓扑之一。分类依据为 README 所述能力，而非源代码检查或运行验证。"
-        }
-    },
-    {
-        "创建用户名": "downc301-hue",
-        "用户头像": "https://avatars.githubusercontent.com/u/283046627?v=4",
-        "GitHub地址": "https://github.com/downc301-hue/AI-for-bilibili",
-        "项目名称": "AI-for-bilibili",
-        "创建时间": "2026-10-18T22:42:04Z",
-        "最后更新时间": "2026-12-20T11:57:41Z",
-        "主要语言": "JavaScript",
-        "许可证": "MIT",
-        "Stars": 0,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "Autonomous social-media Agent application (Bilibili account operator) with a local Web UI",
-            "zh": "自主社交媒体 Agent 应用（B 站账号运营程序），附带本地 Web UI"
-        },
-        "介绍": {
-            "en": "An AI agent that runs a Bilibili secondary account: it watches the following feed, transcribes/summarizes videos, posts AI-generated comments and replies, writes two daily diaries, and performs like/coin/favorite/repost actions. It offers 15 selectable AI brand personas (including RWKV) whose avatars are shown in the Web UI and whose persona style is applied to prompts.",
-            "zh": "一个运营 B 站小号的 AI Agent：守望关注列表动态（每 300 秒拉取）、理解视频内容、自动生成评论与回复、每天写两本日记，并执行点赞/投币/收藏/转发等操作。内置 15 个可选 AI 品牌形象（含 RWKV），用于 Web UI 头像展示并影响提示词中的性格风格。"
-        },
-        "Agent循环判断": {
-            "en": "Demonstrated as a polling daemon loop rather than free-form ReAct: the daemon scans followed-upload feeds every 300 seconds, triggers comment generation (with keyword templates, AI-generated replies, or fallback templates), then runs verification of published comments; scheduled tasks handle daily coin-giving, triples/likes/favorites/reposts on the owner's new videos and articles, and daily diary generation. Tool invocation is exposed via 20+ standalone command-line scripts (comment, danmaku, like, coin, share, follow-sync, etc.), including a browser automation path that drives Edge to post comments when the API is shadow-blocked. The daemon loop and its scheduling are documented; internal agent reasoning steps are not detailed.",
-            "zh": "表现为轮询式守护进程循环，而非自由形式的 ReAct 循环：守护进程每 300 秒扫描关注流，按概率选择关键词模板 / AI 生成回复 / 兜底模板来评论，随后对已发布评论做公开可见性核验；定时任务负责每日投币、对主账号新视频与新专栏执行三连、以及每日日记生成。工具调用通过 20+ 独立命令行脚本暴露（评论、弹幕、点赞、投币、转发、批量关注等），并包含在 API 被影子拦截时驱动真实 Edge 浏览器发评的路径。守护进程轮询与调度在 README 中有文档；Agent 内部推理步骤未详细说明。"
-        },
-        "主要能力": {
-            "en": [
-                "Polls the Bilibili following feed every 300 seconds and acts on new uploads",
-                "Generates content-aware replies with an LLM (Doubao API) alongside keyword and fallback template pools",
-                "Detects \"fake success\" comments by re-checking the public reply list and labels them visible/hidden/unverified",
-                "Daily diary generation: a running log of activity plus a reflective summary",
-                "Daily coin-giving task independent of idle state, with multi-level fallback for finding the owner's video",
-                "Auto like/favorite/repost/comment on the owner's new videos and articles (including column four-step support)",
-                "Web UI with 10 tabs for credentials, persona selection, data charts, tasks, materials library and run trace",
-                "Browser transport layer driving a real Edge browser to post comments when API posting is shadow-blocked",
-                "15 selectable AI brand personas (including RWKV) affecting prompt style"
-            ],
-            "zh": [
-                "每 300 秒轮询 B 站关注流并对新投稿自动行动",
-                "调用大模型（豆包 API）生成贴合内容的回复，配合关键词模板与兜底模板池",
-                "二次核验公开评论列表以识别“假成功”，并标注可见/被吞/未验证",
-                "每日自动生成两本日记：日常流水账与深度总结",
-                "与 idle 状态独立的每日投币任务，含多层 fallback 查找主账号视频",
-                "对主账号新视频与新专栏自动执行点赞/收藏/转发/评论（含专栏四件套）",
-                "Web UI 共 10 个 Tab：凭据、分身形象、数据图表、任务、素材库、运行轨迹等",
-                "浏览器传输层：API 发评被影子拦截时驱动真实 Edge 完成发评",
-                "15 个可选 AI 品牌形象（含 RWKV），影响提示词风格"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "README documents Doubao (火山方舟) as the AI provider; the 15 brand personas are styling/persona choices rather than verified distinct model backends",
-                "Relies on unofficial Bilibili API endpoints and cookie credentials that expire in roughly 3–7 days",
-                "Frequent anti-abuse (risk-control) shadow interception; comments may be silently hidden",
-                "AI-generated content is used for comments, danmaku, messages and diary entries",
-                "No documented evaluation benchmarks or agent-reasoning traces"
-            ],
-            "zh": [
-                "README 记载的 AI 提供方为豆包（火山方舟）；15 个品牌形象实为风格/人设选择，未说明是不同模型后端",
-                "依赖非官方的 B 站 API 端点与 Cookie 凭据，凭据约 3–7 天过期",
-                "B 站风控影子拦截频繁，评论可能被静默隐藏",
-                "用于评论、弹幕、私信与日记的 AI 生成内容",
-                "未文档化任何评测基准或 Agent 推理轨迹"
-            ]
-        },
-        "支持平台": {
-            "en": "Node.js (>=18, recommended v20 LTS) with plain ES Modules; runs on Windows (config path C:\\Users\\<user>\\.doubao-bot\\) and other platforms where Node.js is available; local Web UI served at http://localhost:3000; optional PM2 process manager; browser-automation path targets Microsoft Edge",
-            "zh": "Node.js（>=18，推荐 v20 LTS），纯 ES Module；支持 Windows（配置路径 C:\\Users\\<用户名>\\.doubao-bot\\）及其他可运行 Node.js 的平台；本地 Web UI 运行于 http://localhost:3000；可选 PM2 进程守护；浏览器自动化路径目标为 Microsoft Edge"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/downc301-hue/AI-for-bilibili/blob/97133dfc3e69ec275ab2813fa250045aa68ab8ed/README.md"
-            ],
-            "zh": [
-                "https://github.com/downc301-hue/AI-for-bilibili/blob/97133dfc3e69ec275ab2813fa250045aa68ab8ed/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "Included because the README documents a running autonomous Agent (polling daemon that perceives the following feed, generates and posts replies/diaries, executes account actions, and verifies outcomes), and RWKV is explicitly offered as one of its 15 selectable AI personas for prompt-driven style; this is a documented Agent application, not a keyword mention or plain chat UI.",
-            "zh": "纳入理由：README 记录了一个实际自主运行的 Agent（轮询守护进程感知关注流、生成并发布评论/日记、执行账号操作并核验结果），且 RWKV 被明确列为 15 个可选 AI 形象之一并影响提示词风格；这是有文档支撑的 Agent 应用，而非仅关键词提及或普通聊天界面。"
-        }
-    },
-    {
-        "创建用户名": "No-22-Github",
-        "用户头像": "https://avatars.githubusercontent.com/u/132265925?v=4",
-        "GitHub地址": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-        "项目名称": "dsh-rwkv-plugin",
-        "创建时间": "2026-11-03T11:41:16Z",
-        "最后更新时间": "2026-12-19T06:11:29Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 3,
-        "Watch": 0,
-        "Fork": 2,
-        "项目类型": {
-            "en": "RWKV Agent plugin for DeepSeek Harness",
-            "zh": "DeepSeek Harness的RWKV Agent插件"
-        },
-        "介绍": {
-            "en": "A DeepSeek Harness plugin that registers RWKV-7 G1 continuation models as an LLM provider. RWKV can act as the main Agent or as a subagent invoked by a DeepSeek main Agent. The plugin converts conversation history and tool definitions into text prompts, parses model-generated tool calls, and returns them to DeepSeek Harness for execution. It supports rwkv_lightning CUDA and iRWKV backends, model and initial-state management, and generation traces.",
-            "zh": "将RWKV-7 G1续写模型注册为LLM提供方的DeepSeek Harness插件。RWKV既可作为主Agent，也可作为DeepSeek主Agent调用的子Agent。插件将会话历史和工具定义转换为文本提示词，解析模型生成的工具调用并交给DeepSeek Harness执行；支持rwkv_lightning CUDA与iRWKV后端、模型及初始state管理和生成轨迹查看。"
-        },
-        "Agent循环判断": {
-            "en": "Implements an Agent loop together with DeepSeek Harness: RWKV selects one tool call or a final answer; the plugin parses and validates the output; DeepSeek Harness executes the tool and sends its result in the next request. The plugin rebuilds the prompt from that history so RWKV can continue the task, with protocol retries, duplicate-call and failure guards, and bounded forced closeout. Sessions, sandboxing, approvals, and tool execution are managed by DeepSeek Harness.",
-            "zh": "与DeepSeek Harness共同实现Agent闭环：RWKV选择一个工具调用或最终回答，插件解析并检查输出，DeepSeek Harness执行工具后将结果带入下一次请求；插件根据历史重新构建提示词，使RWKV继续任务，并提供协议重试、重复调用与失败拦截以及步数受限的强制收尾。会话、沙箱、审批和工具执行由DeepSeek Harness管理。"
-        },
-        "主要能力": {
-            "en": [
-                "RWKV as a main Agent or a subagent through the rwkv_agent tool",
-                "bash, read, write, edit, glob, grep, web_search, and web_fetch tools",
-                "rwkv_lightning CUDA and iRWKV continuation backends",
-                "Tool-call parsing and repair, protocol retries, failure guards, and forced closeout",
-                "Settings UI for models, initial states, sampling, and guard policies",
-                "Raw prompt and model-output traces in the RWKV conversation tab"
-            ],
-            "zh": [
-                "RWKV主Agent或通过rwkv_agent工具调用的子Agent",
-                "bash、read、write、edit、glob、grep、web_search和web_fetch工具",
-                "rwkv_lightning CUDA与iRWKV续写后端",
-                "工具调用解析与修复、协议重试、失败拦截和强制收尾",
-                "通过设置页管理模型、初始state、采样和兜底策略",
-                "在会话RWKV标签页查看提示词原文和模型原始输出"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Requires DeepSeek Harness and a configured RWKV inference service",
-                "Only one tool call per step; parallel tool calls are not supported",
-                "No context compression; long conversations can exhaust the context window",
-                "Text-only input; images and file attachments become placeholders"
-            ],
-            "zh": [
-                "依赖DeepSeek Harness及已配置的RWKV推理服务",
-                "每步只调用一个工具，不支持并行工具调用",
-                "没有上下文压缩，长会话可能撑满上下文窗口",
-                "仅支持文字输入，图片和文件附件会转换为占位符"
-            ]
-        },
-        "支持平台": {
-            "en": "DeepSeek Harness desktop 0.2.1+ or its web profile; plugin development requires Node.js 24.9.0+",
-            "zh": "DeepSeek Harness桌面版0.2.1+或其Web配置；插件开发需要Node.js 24.9.0+"
-        },
-        "关联项目": [
-            "https://github.com/deepseek-ai/deepseek-harness",
-            "https://github.com/No-22-Github/RWKV-Agent"
-        ],
-        "信息来源": {
-            "en": [
-                "GitHub repository page and push activity",
-                "Project README and INSTALL.md",
-                "docs/how-it-works.md",
-                "src/index.ts, package.json, and LICENSE"
-            ],
-            "zh": [
-                "GitHub仓库页面与推送活动",
-                "项目README和INSTALL.md",
-                "docs/how-it-works.md工作原理文档",
-                "src/index.ts、package.json和LICENSE"
-            ]
-        },
-        "分类结论": {
-            "en": "Strict Agent",
-            "zh": "严格Agent"
-        },
-        "分类依据": {
-            "en": "RWKV selects actions from tool definitions and consumes tool observations in a repeated execution loop hosted by DeepSeek Harness. The plugin supplies the Agent protocol, output parsing, retries, and loop guards, enabling executable main-Agent and subagent workflows.",
-            "zh": "RWKV根据工具定义选择动作，并在DeepSeek Harness承载的持续执行循环中读取工具观察结果；插件提供Agent协议、输出解析、重试和循环保护，形成可执行的主Agent与子Agent工作流。"
         }
     },
     {
@@ -1838,93 +2083,6 @@
         "分类依据": {
             "en": "The project provides reusable persona, task-mode, and recurrent-session state infrastructure that can materially shape an RWKV agent, but it does not independently choose tools or run an autonomous agent loop.",
             "zh": "项目提供可复用的人格、任务模式与循环Session状态基础设施，能够实质性支撑RWKV Agent，但自身不负责工具选择，也不运行自主Agent循环。"
-        }
-    },
-    {
-        "创建用户名": "Nice0o0",
-        "用户头像": "https://avatars.githubusercontent.com/u/70088382?v=4",
-        "GitHub地址": "https://github.com/Nice0o0/dsh-RWKV-Mount",
-        "项目名称": "dsh-RWKV-Mount",
-        "创建时间": "2026-11-28T17:16:45Z",
-        "最后更新时间": "2026-12-12T10:56:23Z",
-        "主要语言": "TypeScript",
-        "许可证": "MIT",
-        "Stars": 1,
-        "Watch": 0,
-        "Fork": 0,
-        "项目类型": {
-            "en": "DeepSeek Harness host plugin for per-request RWKV-7 state/adapter mounting with base-model capability routing",
-            "zh": "DeepSeek Harness 宿主插件，用于 RWKV-7 请求级 state/adapter 挂载与基模能力路由"
-        },
-        "介绍": {
-            "en": "dsh-rwkv-mount integrates RWKV-7 state/adapter dynamic mounting into DeepSeek Harness. Each user message is first routed by the bare base model against a capability catalog, the selected state_id/adapter_id is mounted for that request, and the original prompt is then executed by the mounted model. It ships pretrained adapters/state files for a 2.9B model and a JSON capability-card configuration.",
-            "zh": "dsh-rwkv-mount 把 RWKV-7 的 state/adapter 动态挂载接入 DeepSeek Harness。每条用户消息先由裸基模依据能力卡片清单进行路由，按请求挂载选中的 state_id/adapter_id，再由挂载后的模型执行原始 prompt。项目随附针对 2.9B 模型的预训练 adapter/state 文件与 JSON 能力卡片配置。"
-        },
-        "Agent循环判断": {
-            "en": "The README documents a three-stage flow per user message: routing by the bare base model via a mount_capability call, request-level mounting of state_id/adapter_id, and execution of the original prompt by the mounted model leading to a tool loop or final answer. The README also notes re-routing triggers (first, explicit, topic-shift, mount-unavailable, filler, retry) and that parallel tool calls are unsupported. Detailed loop internals beyond this description are not documented.",
-            "zh": "README 记录了每条用户消息的三段流程：裸基模通过 mount_capability 调用完成路由，请求级挂载 state_id/adapter_id，挂载后的模型执行原始 prompt 并进入工具循环或给出终答。README 还说明了重路由触发条件（first、explicit、topic-shift、mount-unavailable、filler、retry），并注明不支持并行工具调用。除此之外更细的循环内部实现未文档化。"
-        },
-        "主要能力": {
-            "en": [
-                "Capability-based routing where the bare base model selects which capability to mount",
-                "Per-request state/adapter hot-mounting on the same loaded base model without restart",
-                "Three mounting modes: automatic routing, fixed mounting in settings, and per-message @mount/@state/@adapter overrides",
-                "JSON capability cards as configuration with pre-mount validation against server-side ids",
-                "Built-in trajectory viewer in an RWKV tab showing routing choice, actual mount, and raw bytes sent to the model",
-                "Ships pretrained adapters/state (neko persona, SVG, Markdown tables) for RWKV-7 2.9B"
-            ],
-            "zh": [
-                "按能力路由：由裸基模自行判断该挂载哪个能力",
-                "请求级 state/adapter 热挂载，同一已加载基模无需重启即可切换",
-                "三种挂载方式：自动路由、设置中固定挂载、按消息用 @mount/@state/@adapter 临时覆盖",
-                "以 JSON 能力卡片作为配置，挂载前对服务端 id 做校验",
-                "会话顶部 RWKV 标签页内置轨迹查看器，显示路由选择、实际挂载与模型收到的原始字节",
-                "随附 RWKV-7 2.9B 的预训练 adapter/state（猫娘人格、SVG、Markdown 表格）"
-            ]
-        },
-        "已知限制": {
-            "en": [
-                "Only one state and one adapter can be mounted at a time; the server API is single-valued",
-                "State/adapter registrations are cleared when the backend restarts and must be re-uploaded",
-                "State weight provenance cannot be validated by the server; wrong state degrades output silently",
-                "Adapters are tied to the 2.9B base model; other base models are rejected via base_fingerprint",
-                "2.9B semantic understanding is limited",
-                "Parallel tool calls are not supported",
-                "Images/attachments become [image]/[file] placeholders",
-                "Training requires a base model of the same precision as the original weights; quantized base models support inference only",
-                "Benchmark numbers reported have wide error margins (~±7%) and prompt sensitivity"
-            ],
-            "zh": [
-                "一次只能挂载一个 state 和一个 adapter，服务端接口为单值",
-                "服务重启后 state/adapter 清空，需要重新上传",
-                "服务端无法校验 state 的权重来源，挂错只会导致输出变差而不报错",
-                "adapter 仅适配 2.9B 基模，其他基模会因 base_fingerprint 被拒绝",
-                "2.9B 的语义理解有限",
-                "不支持并行工具调用",
-                "图片/附件会变成 [image]/[file] 占位符",
-                "训练需要与原权重同精度的基模，量化基模仅支持推理",
-                "基准数字误差约 ±7% 且对 prompt 敏感"
-            ]
-        },
-        "支持平台": {
-            "en": "DeepSeek Harness desktop application plugin, requiring an rwkv_lightning_cuda backend server (CUDA release) serving RWKV-7",
-            "zh": "DeepSeek Harness 桌面端插件，需要运行 rwkv_lightning_cuda 后端服务（CUDA 版本）来提供 RWKV-7"
-        },
-        "信息来源": {
-            "en": [
-                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
-            ],
-            "zh": [
-                "https://github.com/Nice0o0/dsh-RWKV-Mount/blob/32ef79e7f538cfae15ed3971768485c0d15f81f4/README.md"
-            ]
-        },
-        "分类结论": {
-            "en": "Agent-related project",
-            "zh": "Agent相关项目"
-        },
-        "分类依据": {
-            "en": "README clearly identifies the project as a host plugin for DeepSeek Harness that mounts RWKV state/adapters per request, routes by base-model capability selection, and executes the original prompt in a tool loop, matching RWKV Agent host-integrated plugin scope.",
-            "zh": "README 明确说明项目是 DeepSeek Harness 的宿主插件，按请求挂载 RWKV state/adapter，由基模选择能力完成路由，并在工具循环中执行原始 prompt，符合 RWKV Agent 宿主集成插件的范围。"
         }
     },
     {
