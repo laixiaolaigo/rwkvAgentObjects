@@ -1,16 +1,88 @@
 [
   {
-    "projectName": "Cardinal",
-    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
-    "lastUpdated": "2026-12-23T07:03:03Z",
+    "projectName": "RWKV-DeepResearch",
+    "repositoryUrl": "https://github.com/RWKV-Vibe/RWKV-DeepResearch",
+    "lastUpdated": "2026-12-24T08:45:16Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
-    "projectName": "vssm-pager",
-    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
-    "lastUpdated": "2026-12-23T04:50:17Z",
+    "projectName": "rwkvtune",
+    "repositoryUrl": "https://github.com/aierwiki/rwkvtune",
+    "lastUpdated": "2026-12-24T10:13:38Z",
+    "stars": 3,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "interpctl",
+    "repositoryUrl": "https://github.com/kdubovikov/interpctl",
+    "lastUpdated": "2026-12-24T10:13:23Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-24T08:22:56Z",
+    "stars": 4,
+    "forks": 3,
+    "watchers": 0
+  },
+  {
+    "projectName": "rsi-lab",
+    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
+    "lastUpdated": "2026-12-24T04:28:47Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "memory-lab",
+    "repositoryUrl": "https://github.com/OnixResearch/memory-lab",
+    "lastUpdated": "2026-12-24T04:18:25Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "srrs",
+    "repositoryUrl": "https://github.com/ryjm/srrs",
+    "lastUpdated": "2026-12-24T03:28:23Z",
+    "stars": 50,
+    "forks": 4,
+    "watchers": 1
+  },
+  {
+    "projectName": "Zefa77",
+    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
+    "lastUpdated": "2026-12-23T23:15:49Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-23T21:09:33Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-23T21:03:19Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "neural-sym",
+    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
+    "lastUpdated": "2026-12-23T16:09:56Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -18,7 +90,7 @@
   {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-23T10:01:21Z",
+    "lastUpdated": "2026-12-23T10:26:41Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -26,7 +98,7 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-23T10:01:21Z",
+    "lastUpdated": "2026-12-23T10:26:41Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -40,18 +112,10 @@
     "watchers": 0
   },
   {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-23T07:45:12Z",
-    "stars": 3,
-    "forks": 3,
-    "watchers": 0
-  },
-  {
-    "projectName": "rwkvtune",
-    "repositoryUrl": "https://github.com/aierwiki/rwkvtune",
-    "lastUpdated": "2026-12-23T06:38:38Z",
-    "stars": 3,
+    "projectName": "Cardinal",
+    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
+    "lastUpdated": "2026-12-23T07:03:03Z",
+    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -72,17 +136,9 @@
     "watchers": 15
   },
   {
-    "projectName": "srrs",
-    "repositoryUrl": "https://github.com/ryjm/srrs",
-    "lastUpdated": "2026-12-23T04:52:56Z",
-    "stars": 50,
-    "forks": 4,
-    "watchers": 1
-  },
-  {
-    "projectName": "rsi-lab",
-    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-23T03:46:39Z",
+    "projectName": "vssm-pager",
+    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
+    "lastUpdated": "2026-12-23T04:50:17Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -104,25 +160,9 @@
     "watchers": 0
   },
   {
-    "projectName": "neural-sym",
-    "repositoryUrl": "https://github.com/GenildoNogueira/neural-sym",
-    "lastUpdated": "2026-12-22T02:40:00Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "gooserag-path-reranker",
     "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
     "lastUpdated": "2026-12-21T15:31:51Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-21T10:55:52Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -134,22 +174,6 @@
     "stars": 0,
     "forks": 1,
     "watchers": 0
-  },
-  {
-    "projectName": "Zefa77",
-    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
-    "lastUpdated": "2026-12-21T05:05:59Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-20T17:31:02Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 1
   },
   {
     "projectName": "agent-eta",
@@ -176,14 +200,6 @@
     "watchers": 0
   },
   {
-    "projectName": "memory-lab",
-    "repositoryUrl": "https://github.com/OnixResearch/memory-lab",
-    "lastUpdated": "2026-12-18T04:47:35Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "memopet",
     "repositoryUrl": "https://github.com/Nice0o0/memopet",
     "lastUpdated": "2026-12-12T16:39:17Z",
@@ -206,14 +222,6 @@
     "stars": 1,
     "forks": 0,
     "watchers": 1
-  },
-  {
-    "projectName": "interpctl",
-    "repositoryUrl": "https://github.com/kdubovikov/interpctl",
-    "lastUpdated": "2026-12-07T12:03:15Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
   },
   {
     "projectName": "RWKV-AgenticLearning",
@@ -355,7 +363,7 @@
     "projectName": "rwkv-jev-like",
     "repositoryUrl": "https://github.com/1cyberlangke1/rwkv-jev-like",
     "lastUpdated": "2026-09-20T10:35:09Z",
-    "stars": 4,
+    "stars": 3,
     "forks": 0,
     "watchers": 0
   },

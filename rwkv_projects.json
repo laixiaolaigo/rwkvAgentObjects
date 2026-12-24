@@ -1,20 +1,20 @@
 [
   {
-    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
-    "owner": "Alic-Li",
-    "name": "rwkv_lightning_cuda",
+    "repositoryUrl": "https://github.com/aierwiki/rwkvserve",
+    "owner": "aierwiki",
+    "name": "rwkvserve",
     "category": "inference",
     "summary": {
-      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
-      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+      "en": "High-performance RWKV serving framework with continuous batching and an OpenAI-compatible API.",
+      "zh": "支持连续批处理与 OpenAI 兼容 API 的高性能 RWKV 推理服务框架。"
     },
-    "lastUpdated": "2026-12-23T09:34:53Z",
-    "stars": 18,
+    "lastUpdated": "2026-12-24T10:14:03Z",
+    "stars": 1,
     "watchers": 0,
-    "forks": 6,
-    "language": "C++",
-    "license": null,
-    "sourcePage": 1,
+    "forks": 0,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "sourcePage": 5,
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
@@ -29,7 +29,7 @@
       "en": "Training and fine-tuning utilities for adapting RWKV models.",
       "zh": "用于适配 RWKV 模型的训练与微调工具。"
     },
-    "lastUpdated": "2026-12-23T06:38:38Z",
+    "lastUpdated": "2026-12-24T10:13:38Z",
     "stars": 3,
     "watchers": 0,
     "forks": 0,
@@ -42,21 +42,42 @@
     }
   },
   {
-    "repositoryUrl": "https://github.com/aierwiki/rwkvserve",
-    "owner": "aierwiki",
-    "name": "rwkvserve",
+    "repositoryUrl": "https://github.com/BlinkDL/Albatross",
+    "owner": "BlinkDL",
+    "name": "Albatross",
     "category": "inference",
     "summary": {
-      "en": "High-performance RWKV serving framework with continuous batching and an OpenAI-compatible API.",
-      "zh": "支持连续批处理与 OpenAI 兼容 API 的高性能 RWKV 推理服务框架。"
+      "en": "RWKV-7 7.2B fp16 15000+ tps decoding @ single 5090",
+      "zh": "Albatross 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-12-23T06:38:23Z",
-    "stars": 1,
+    "lastUpdated": "2026-12-24T07:12:35Z",
+    "stars": 141,
     "watchers": 1,
-    "forks": 0,
-    "language": "Python",
+    "forks": 29,
+    "language": "Cuda",
     "license": "Apache-2.0",
-    "sourcePage": 5,
+    "sourcePage": 1,
+    "projectType": {
+      "en": "Inference runtime",
+      "zh": "推理运行时"
+    }
+  },
+  {
+    "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
+    "owner": "Alic-Li",
+    "name": "rwkv_lightning_cuda",
+    "category": "inference",
+    "summary": {
+      "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
+      "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
+    },
+    "lastUpdated": "2026-12-23T16:09:26Z",
+    "stars": 18,
+    "watchers": 0,
+    "forks": 6,
+    "language": "C++",
+    "license": null,
+    "sourcePage": 1,
     "projectType": {
       "en": "Inference service",
       "zh": "推理服务"
@@ -408,7 +429,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6510,
+    "stars": 6511,
     "watchers": 47,
     "forks": 593,
     "language": "TypeScript",
@@ -711,27 +732,6 @@
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/BlinkDL/Albatross",
-    "owner": "BlinkDL",
-    "name": "Albatross",
-    "category": "inference",
-    "summary": {
-      "en": "RWKV-7 7.2B fp16 15000+ tps decoding @ single 5090",
-      "zh": "Albatross 提供 RWKV 模型推理、部署、运行时或服务支持。"
-    },
-    "lastUpdated": "2026-09-10T07:53:33Z",
-    "stars": 141,
-    "watchers": 1,
-    "forks": 29,
-    "language": "Cuda",
-    "license": "Apache-2.0",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "Inference runtime",
-      "zh": "推理运行时"
     }
   },
   {
@@ -1059,7 +1059,7 @@
       "zh": "用于本地运行 RWKV 语言模型的参考聊天与推理实现。"
     },
     "lastUpdated": "2026-07-19T19:09:29Z",
-    "stars": 9470,
+    "stars": 9469,
     "watchers": 91,
     "forks": 682,
     "language": "Python",
@@ -1689,9 +1689,9 @@
       "zh": "可在 iOS 与 macOS 离线运行 RWKV 等本地语言模型的应用。"
     },
     "lastUpdated": "2026-01-30T20:52:36Z",
-    "stars": 2087,
-    "watchers": 26,
-    "forks": 189,
+    "stars": 2088,
+    "watchers": 25,
+    "forks": 188,
     "language": "C",
     "license": "MIT",
     "sourcePage": 1,
@@ -2172,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3954,
+    "stars": 3953,
     "watchers": 51,
     "forks": 563,
     "language": "Python",
