@@ -1,8 +1,8 @@
 [
   {
-    "projectName": "Cardinal1",
-    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal1",
-    "lastUpdated": "2026-12-24T14:20:22Z",
+    "projectName": "vssm-pager",
+    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
+    "lastUpdated": "2026-12-26T10:04:46Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -10,9 +10,81 @@
   {
     "projectName": "rsi-lab",
     "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-25T10:00:16Z",
+    "lastUpdated": "2026-12-26T09:53:09Z",
     "stars": 0,
     "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "RWKV-Full-Duplex",
+    "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
+    "lastUpdated": "2026-12-26T08:39:40Z",
+    "stars": 2,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "RWKV-SearchReader",
+    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
+    "lastUpdated": "2026-12-26T06:13:24Z",
+    "stars": 2,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
+    "projectName": "Cardinal",
+    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
+    "lastUpdated": "2026-12-26T01:59:51Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-26T00:50:17Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-25T16:33:48Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI00-X",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastUpdated": "2026-12-25T16:27:19Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-25T16:27:19Z",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 0
+  },
+  {
+    "projectName": "rwkv-pi",
+    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
+    "lastUpdated": "2026-12-25T13:20:54Z",
+    "stars": 0,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-25T10:42:14Z",
+    "stars": 4,
+    "forks": 3,
     "watchers": 0
   },
   {
@@ -24,34 +96,10 @@
     "watchers": 0
   },
   {
-    "projectName": "AI00-X",
-    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-25T09:19:41Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-25T09:19:41Z",
-    "stars": 5,
-    "forks": 2,
-    "watchers": 0
-  },
-  {
     "projectName": "CUA-RSI",
     "repositoryUrl": "https://github.com/cgisky1980/CUA-RSI",
     "lastUpdated": "2026-12-25T09:19:36Z",
     "stars": 3,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "vssm-pager",
-    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
-    "lastUpdated": "2026-12-25T07:38:31Z",
-    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -88,50 +136,18 @@
     "watchers": 1
   },
   {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-25T03:16:05Z",
-    "stars": 4,
-    "forks": 3,
-    "watchers": 0
-  },
-  {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-25T01:00:34Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "Cardinal",
-    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
-    "lastUpdated": "2026-12-24T21:14:31Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-24T20:52:20Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "NextTransformer",
     "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
     "lastUpdated": "2026-12-24T17:06:45Z",
-    "stars": 528,
+    "stars": 529,
     "forks": 47,
     "watchers": 15
   },
   {
-    "projectName": "RWKV-Full-Duplex",
-    "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
-    "lastUpdated": "2026-12-24T14:48:05Z",
-    "stars": 2,
+    "projectName": "Cardinal1",
+    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal1",
+    "lastUpdated": "2026-12-24T14:20:22Z",
+    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -173,14 +189,6 @@
     "lastUpdated": "2026-12-22T12:15:15Z",
     "stars": 0,
     "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "rwkv-pi",
-    "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
-    "lastUpdated": "2026-12-21T10:36:32Z",
-    "stars": 0,
-    "forks": 1,
     "watchers": 0
   },
   {
@@ -252,14 +260,6 @@
     "repositoryUrl": "https://github.com/Vaniell0/noesis",
     "lastUpdated": "2026-11-28T16:34:36Z",
     "stars": 4,
-    "forks": 1,
-    "watchers": 0
-  },
-  {
-    "projectName": "RWKV-SearchReader",
-    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
-    "lastUpdated": "2026-11-19T04:03:34Z",
-    "stars": 2,
     "forks": 1,
     "watchers": 0
   },
