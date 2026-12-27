@@ -1,16 +1,56 @@
 [
   {
-    "projectName": "vssm-pager",
-    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
-    "lastUpdated": "2026-12-26T10:04:46Z",
+    "projectName": "ztmcp",
+    "repositoryUrl": "https://github.com/zero-node-ru/ztmcp",
+    "lastUpdated": "2026-12-27T07:05:11Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
+    "projectName": "stackC",
+    "repositoryUrl": "https://github.com/qpwimblik/stackC",
+    "lastUpdated": "2026-12-27T06:15:38Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "copland-psyche",
+    "repositoryUrl": "https://github.com/levementesalgado/copland-psyche",
+    "lastUpdated": "2026-12-27T04:08:24Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "srrs",
+    "repositoryUrl": "https://github.com/ryjm/srrs",
+    "lastUpdated": "2026-12-27T09:10:34Z",
+    "stars": 50,
+    "forks": 4,
+    "watchers": 1
+  },
+  {
     "projectName": "rsi-lab",
     "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-26T09:53:09Z",
+    "lastUpdated": "2026-12-27T08:44:24Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "Cardinal",
+    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
+    "lastUpdated": "2026-12-27T05:27:34Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-27T00:58:08Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -18,25 +58,33 @@
   {
     "projectName": "RWKV-Full-Duplex",
     "repositoryUrl": "https://github.com/Nice0o0/RWKV-Full-Duplex",
-    "lastUpdated": "2026-12-26T08:39:40Z",
+    "lastUpdated": "2026-12-26T13:52:04Z",
     "stars": 2,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "vssm-pager",
+    "repositoryUrl": "https://github.com/MuhammadTayyabNasir/vssm-pager",
+    "lastUpdated": "2026-12-26T13:30:18Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI-for-bilibili",
+    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
+    "lastUpdated": "2026-12-26T13:25:28Z",
+    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
     "projectName": "RWKV-SearchReader",
     "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
-    "lastUpdated": "2026-12-26T06:13:24Z",
+    "lastUpdated": "2026-12-26T10:53:02Z",
     "stars": 2,
     "forks": 1,
-    "watchers": 0
-  },
-  {
-    "projectName": "Cardinal",
-    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
-    "lastUpdated": "2026-12-26T01:59:51Z",
-    "stars": 0,
-    "forks": 0,
     "watchers": 0
   },
   {
@@ -44,14 +92,6 @@
     "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
     "lastUpdated": "2026-12-26T00:50:17Z",
     "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-25T16:33:48Z",
-    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -102,14 +142,6 @@
     "stars": 3,
     "forks": 0,
     "watchers": 0
-  },
-  {
-    "projectName": "srrs",
-    "repositoryUrl": "https://github.com/ryjm/srrs",
-    "lastUpdated": "2026-12-25T06:16:03Z",
-    "stars": 50,
-    "forks": 4,
-    "watchers": 1
   },
   {
     "projectName": "gooserag-path-reranker",
@@ -179,14 +211,6 @@
     "projectName": "dsh-RWKV-Mount",
     "repositoryUrl": "https://github.com/Nice0o0/dsh-RWKV-Mount",
     "lastUpdated": "2026-12-23T08:17:02Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "AI-for-bilibili",
-    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
-    "lastUpdated": "2026-12-22T12:15:15Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
