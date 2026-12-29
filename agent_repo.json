@@ -1,8 +1,16 @@
 [
   {
+    "projectName": "sowcpp-main",
+    "repositoryUrl": "https://github.com/tritueviet001/sowcpp-main",
+    "lastUpdated": "2026-12-29T06:13:43Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
     "projectName": "AI00-X",
     "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-28T11:22:10Z",
+    "lastUpdated": "2026-12-29T11:00:39Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -10,23 +18,79 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-28T11:22:10Z",
+    "lastUpdated": "2026-12-29T11:00:39Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
   },
   {
-    "projectName": "rsi-lab",
-    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-28T11:17:31Z",
+    "projectName": "ztmcp",
+    "repositoryUrl": "https://github.com/zero-node-ru/ztmcp",
+    "lastUpdated": "2026-12-29T10:37:45Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
-    "projectName": "ztmcp",
-    "repositoryUrl": "https://github.com/zero-node-ru/ztmcp",
-    "lastUpdated": "2026-12-28T10:59:01Z",
+    "projectName": "rsi-lab",
+    "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
+    "lastUpdated": "2026-12-29T10:33:35Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "srrs",
+    "repositoryUrl": "https://github.com/ryjm/srrs",
+    "lastUpdated": "2026-12-29T10:06:56Z",
+    "stars": 50,
+    "forks": 4,
+    "watchers": 1
+  },
+  {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-29T06:00:39Z",
+    "stars": 4,
+    "forks": 3,
+    "watchers": 0
+  },
+  {
+    "projectName": "NextTransformer",
+    "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
+    "lastUpdated": "2026-12-29T01:39:06Z",
+    "stars": 530,
+    "forks": 49,
+    "watchers": 15
+  },
+  {
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-28T22:00:59Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "stackC",
+    "repositoryUrl": "https://github.com/qpwimblik/stackC",
+    "lastUpdated": "2026-12-28T18:24:55Z",
+    "stars": 2,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "CUA-RSI",
+    "repositoryUrl": "https://github.com/cgisky1980/CUA-RSI",
+    "lastUpdated": "2026-12-28T15:09:12Z",
+    "stars": 3,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI-for-bilibili",
+    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
+    "lastUpdated": "2026-12-28T13:57:17Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -40,35 +104,11 @@
     "watchers": 0
   },
   {
-    "projectName": "NextTransformer",
-    "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
-    "lastUpdated": "2026-12-28T04:16:41Z",
-    "stars": 530,
-    "forks": 48,
-    "watchers": 15
-  },
-  {
     "projectName": "RWKV-SearchReader",
     "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
     "lastUpdated": "2026-12-28T04:00:30Z",
     "stars": 3,
     "forks": 2,
-    "watchers": 0
-  },
-  {
-    "projectName": "srrs",
-    "repositoryUrl": "https://github.com/ryjm/srrs",
-    "lastUpdated": "2026-12-28T02:46:46Z",
-    "stars": 50,
-    "forks": 4,
-    "watchers": 1
-  },
-  {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-28T02:32:21Z",
-    "stars": 4,
-    "forks": 3,
     "watchers": 0
   },
   {
@@ -83,22 +123,6 @@
     "projectName": "Cardinal",
     "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
     "lastUpdated": "2026-12-27T19:43:36Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-27T15:25:42Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "stackC",
-    "repositoryUrl": "https://github.com/qpwimblik/stackC",
-    "lastUpdated": "2026-12-27T06:15:38Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -128,14 +152,6 @@
     "watchers": 0
   },
   {
-    "projectName": "AI-for-bilibili",
-    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
-    "lastUpdated": "2026-12-26T13:25:28Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "rwkv-pi",
     "repositoryUrl": "https://github.com/w1c2j3/rwkv-pi",
     "lastUpdated": "2026-12-25T13:20:54Z",
@@ -148,14 +164,6 @@
     "repositoryUrl": "https://github.com/kdubovikov/interpctl",
     "lastUpdated": "2026-12-25T09:33:36Z",
     "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "CUA-RSI",
-    "repositoryUrl": "https://github.com/cgisky1980/CUA-RSI",
-    "lastUpdated": "2026-12-25T09:19:36Z",
-    "stars": 3,
     "forks": 0,
     "watchers": 0
   },
