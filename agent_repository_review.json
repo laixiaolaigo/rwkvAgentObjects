@@ -14659,5 +14659,497 @@
     "reviewMethod": "readme",
     "reviewStatus": "deferred",
     "reason": "Repository README is empty or unavailable"
+  },
+  {
+    "repositoryUrl": "https://github.com/NY1024/AgentSafety-Papers",
+    "lastPushed": "2026-12-30T04:46:23Z",
+    "reviewedAt": "2026-12-30T10:51:43.421Z",
+    "commitSha": "fce4e6d68006bd4ffa126c65ed0bb690eb791dca",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes an automated arXiv paper-tracking and keyword-classification list (AgentGuard) that aggregates LLM Agent security papers and serves them via a GitHub Pages site. It is a curated literature index, not an RWKV Agent application, framework, host-integrated plugin, or an Agent tool-use training/evaluation project. No RWKV mention and no described Agent loop or executable capability appear in the README.",
+    "reasonLocalized": {
+      "en": "The README describes an automated arXiv paper-tracking and keyword-classification list (AgentGuard) that aggregates LLM Agent security papers and serves them via a GitHub Pages site. It is a curated literature index, not an RWKV Agent application, framework, host-integrated plugin, or an Agent tool-use training/evaluation project. No RWKV mention and no described Agent loop or executable capability appear in the README.",
+      "zh": "该 README 描述的是一个自动追踪并依据关键词分类 arXiv 论文的列表（AgentGuard），汇总 LLM Agent 安全论文并通过 GitHub Pages 展示。它是文献索引，而非 RWKV Agent 应用、框架、宿主集成插件，或 Agent 工具使用训练/评测项目。README 未提及 RWKV，也未描述任何 Agent 循环或可执行能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "自动追踪 arXiv 上大模型 Agent 安全方向的最新论文，每日更新，关键词智能分类。"
+      },
+      {
+        "path": "README.md",
+        "quote": "Automatically tracking the latest LLM Agent security papers on arXiv, updated daily with keyword-based classification."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/atriumnook/kanae-ime",
+    "lastPushed": "2026-12-30T10:37:42Z",
+    "reviewedAt": "2026-12-30T10:51:45.764Z",
+    "commitSha": "9b2f784f21b58bf1e817e2762434e0c544b18abc",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a fully local Android Japanese IME (keyboard app) with Mozc/nagamochi-based conversion and candidate reranking. Its AI component is an on-device language model used only to score and re-rank Mozc conversion candidates; the README documents no Agent behavior, no tool-use loop, and no agent framework. It is an ordinary input method, not an RWKV Agent application, plugin, or agent tool-use training/evaluation project.",
+    "reasonLocalized": {
+      "en": "The README describes a fully local Android Japanese IME (keyboard app) with Mozc/nagamochi-based conversion and candidate reranking. Its AI component is an on-device language model used only to score and re-rank Mozc conversion candidates; the README documents no Agent behavior, no tool-use loop, and no agent framework. It is an ordinary input method, not an RWKV Agent application, plugin, or agent tool-use training/evaluation project.",
+      "zh": "README 描述的是一个完全本地的 Android 日语输入法（键盘应用），使用 Mozc/nagamochi 进行转换并对候选重新打分。其 AI 部分只是用设备端语言模型对 Mozc 转换候选评分和重排；README 未描述任何 Agent 行为、工具调用循环或 Agent 框架。它属于普通输入法，而非 RWKV Agent 应用、插件或 Agent 工具使用训练/评测项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "完全ローカルの Android 日本語 IME。"
+      },
+      {
+        "path": "README.md",
+        "quote": "端末内AIの Zenz は、Mozc の候補を**選び直す**ために使う。変換の結果は今までどおり Mozc がすぐに出し、裏で Zenz が、前の文(40字まで)に続く語としてどの候補が自然かを点数で比べる。Zenz に文を作らせないので、候補にない語が出ることはない。"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/TT0518/terspike",
+    "lastPushed": "2026-12-30T09:51:56Z",
+    "reviewedAt": "2026-12-30T10:51:51.433Z",
+    "commitSha": "367d4f04e6addf4c6875029b7fb2fb7423156273",
+    "reviewMethod": "readme",
+    "reviewStatus": "included",
+    "reason": "The README documents TerSpike's snn-harness as a genuine Agent tool-use component: a tag-based tool protocol (call/obs special tokens) with tools (rust_check, calc, mem_get, mem_put), an anti-poisoning tiered memory, salience-driven pinning, and injection of observations into the live RWKV state. It also describes tool-use training workflows (RFT/GRPO/KD) and verification gates around tool calls. This is more than a keyword mention or chat UI; it is a described host-integrated Agent/tool-use system.",
+    "reasonLocalized": {
+      "en": "The README documents TerSpike's snn-harness as a genuine Agent tool-use component: a tag-based tool protocol (call/obs special tokens) with tools (rust_check, calc, mem_get, mem_put), an anti-poisoning tiered memory, salience-driven pinning, and injection of observations into the live RWKV state. It also describes tool-use training workflows (RFT/GRPO/KD) and verification gates around tool calls. This is more than a keyword mention or chat UI; it is a described host-integrated Agent/tool-use system.",
+      "zh": "README 将 TerSpike 的 snn-harness 明确描述为面向 Agent 工具使用的组件：基于标签的工具协议（call/obs 特殊 token）及工具（rust_check、calc、mem_get、mem_put）、防投毒的分层记忆、显著性驱动的固定机制，以及将观察结果注入实时 RWKV 状态。它还描述了围绕工具调用的验证门槛与工具使用训练流程（RFT/GRPO/KD）。这超出了关键词提及或普通聊天界面，是一个被明确描述的、与宿主集成的 Agent 工具使用系统。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "- **Tag-Based Tool Protocol (No JSON Overhead)**: Uses 4 special tokens (`<|call|>`, `</|call|>`, `<|obs|>`, `</|obs|>`) for `rust_check`, `calc`, `mem_get`, and `mem_put`, injecting observations directly into the live `RwkvState`."
+      },
+      {
+        "path": "README.md",
+        "quote": "Rather than bloating the model with attention layers, TerSpike stays strictly $O(1)$ and offloads exact retrieval, arithmetic, and syntax verification to a zero-dependency Rust harness:"
+      },
+      {
+        "path": "README.md",
+        "quote": "- **Semantic Salience Auto-Pinning**: Clean-room, zero-heap-allocation information-theoretic detector computed directly from Prefill logits (excess surprisal, bimodal/oligomodal decision forks, violated-expectation ratio)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/choco9966/Awesome-LLM-Technical-Reports",
+    "lastPushed": "2026-12-30T09:34:24Z",
+    "reviewedAt": "2026-12-30T10:51:53.643Z",
+    "commitSha": "69324421aecbddd6b8fc1b04566e22a9f9454fda",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a curated bibliography of LLM technical reports, not an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. RWKV appears only as three listed paper entries (RWKV-4, RWKV-5/6, RWKV-7) under an architecture-exploration section, with no Agent behavior described.",
+    "reasonLocalized": {
+      "en": "The README describes a curated bibliography of LLM technical reports, not an RWKV Agent application, framework, plugin, or Agent tool-use training/evaluation project. RWKV appears only as three listed paper entries (RWKV-4, RWKV-5/6, RWKV-7) under an architecture-exploration section, with no Agent behavior described.",
+      "zh": "该 README 描述的是一个 LLM 技术报告精选列表，而非 RWKV Agent 应用、框架、插件或 Agent 工具使用训练/评测项目。RWKV 仅作为架构探索部分的三条论文条目出现（RWKV-4、RWKV-5/6、RWKV-7），未描述任何 Agent 行为。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated list of **technical reports for large language models** — the documents where model builders describe architecture, data, pre-training, and post-training."
+      },
+      {
+        "path": "README.md",
+        "quote": "| 2025-03-18 | RWKV-7 | [RWKV-7 \"Goose\" with Expressive Dynamic State Evolution](https://arxiv.org/abs/2503.14456) |"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/f0rgent/claude-skills-catalog",
+    "lastPushed": "2026-12-30T08:50:43Z",
+    "reviewedAt": "2026-12-30T10:51:55.724Z",
+    "commitSha": "25973203c527402fa2e90b580db505c50621ef43",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a curated catalog of Claude/ChatGPT/Codex skills plus links to third-party tools; it does not describe an RWKV Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation. It is a directory/awesome-list, which is outside the inclusion scope.",
+    "reasonLocalized": {
+      "en": "The README describes a curated catalog of Claude/ChatGPT/Codex skills plus links to third-party tools; it does not describe an RWKV Agent application, framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation. It is a directory/awesome-list, which is outside the inclusion scope.",
+      "zh": "该 README 描述的是一个 Claude/ChatGPT/Codex 技能精选目录以及指向第三方工具的链接；它并未描述 RWKV Agent 应用、框架、宿主集成插件，或聚焦于 Agent 工具使用训练或评估的项目。它属于目录/资源清单，超出收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "The best open-source skills for Claude Code, and a separate part for ChatGPT and Codex, sorted by what you do."
+      },
+      {
+        "path": "README.md",
+        "quote": "Every skill links to its original author, so you always get the latest version."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/trestoncuzzort/testnzort",
+    "lastPushed": "2026-12-30T08:31:20Z",
+    "reviewedAt": "2026-12-30T10:51:57.737Z",
+    "commitSha": "c16a038d2efe4434599ed1d19b40e09a094161bf",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes testnzort as a known-answer test suite and set of hand-built instrument models for validating LLM inference engines (samplers, chat templates, tool-call parsing, caching, endpoints). It is inference-engine testing infrastructure, not an RWKV Agent application, framework, host-integrated plugin, or tool-use training/evaluation project; RWKV appears only as an explicitly unsupported recurrent architecture.",
+    "reasonLocalized": {
+      "en": "The README describes testnzort as a known-answer test suite and set of hand-built instrument models for validating LLM inference engines (samplers, chat templates, tool-call parsing, caching, endpoints). It is inference-engine testing infrastructure, not an RWKV Agent application, framework, host-integrated plugin, or tool-use training/evaluation project; RWKV appears only as an explicitly unsupported recurrent architecture.",
+      "zh": "README 将 testnzort 描述为一套已知答案测试（known-answer tests）与手工构造的仪器模型，用于验证 LLM 推理引擎（采样器、聊天模板、工具调用解析、缓存、端点等）。它属于推理引擎测试基础设施，而非 RWKV Agent 应用、框架、宿主集成插件，也不是 Agent 工具使用训练或评估项目；RWKV 仅作为明确不受支持的循环架构被提及。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Known-answer tests for the software that runs language models."
+      },
+      {
+        "path": "README.md",
+        "quote": "State-space and recurrent models (Mamba, RWKV), other kinds of routing and of windows, and vision are out of reach."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Korikacus/ai-company",
+    "lastPushed": "2026-12-30T08:10:50Z",
+    "reviewedAt": "2026-12-30T10:51:59.891Z",
+    "commitSha": "f424ea87d059a005a6ede5c20a437c34def4f5c1",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a single-file browser management-simulation game (AI-company tycoon) in which RWKV appears only as one of seventeen fictional 'AI girl' employees. The 'AI托管' feature is an in-game automation of the tycoon gameplay, not an RWKV-based Agent application, framework, plugin, or Agent tool-use training/evaluation project. The README establishes the project is a fan-made game, which is out of scope.",
+    "reasonLocalized": {
+      "en": "The README describes a single-file browser management-simulation game (AI-company tycoon) in which RWKV appears only as one of seventeen fictional 'AI girl' employees. The 'AI托管' feature is an in-game automation of the tycoon gameplay, not an RWKV-based Agent application, framework, plugin, or Agent tool-use training/evaluation project. The README establishes the project is a fan-made game, which is out of scope.",
+      "zh": "README 描述的是一个单文件浏览器经营模拟游戏（AI 公司大亨），其中 RWKV 仅作为十七位虚构“AI 娘”员工之一出现。“AI 托管”是游戏内自动经营功能，并非基于 RWKV 的 Agent 应用、框架、插件或 Agent 工具使用训练/评测项目。README 明确说明本项目为粉丝向同人游戏，超出收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "一款经营模拟游戏：创办一家 AI 公司，招募各位 AI 娘员工，"
+      },
+      {
+        "path": "README.md",
+        "quote": "**🤖 AI 托管（全自动经营）**：在总部页选一位 AI 当托管经理，"
+      },
+      {
+        "path": "README.md",
+        "quote": "本游戏为粉丝向同人作品，与各 AI 公司及模型厂商无关；"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/christianduguay37-eng/Alix-logomate-",
+    "lastPushed": "2026-12-30T05:11:30Z",
+    "reviewedAt": "2026-12-30T10:52:26.386Z",
+    "commitSha": "5b1c6acacea676cf260574505aeb876af7b04c30",
+    "reviewMethod": "readme",
+    "reviewStatus": "included",
+    "reason": "The README describes an applied cognitive architecture (Alix-Logomate) in which RWKV-7 G1 2.9B serves as the speech/distillation organ of an agentic 2D concept engine, driven by an iterative learn-and-verify loop: the README documents a three-turn cycle (open question emits a search request, auto-distillation writes canonically to a .mmap substrate, then offline 2-hop reasoning), an explicit tri-state verdict (PROUVE/REFUTE/OUVERT) to refuse hallucination, conversation commands (/web, /valider, /bruler, /enseigner), and a seven-turn live examination reporting bit-exact <OP_JSON> action emission and self-distillation. This clearly qualifies as an RWKV-based Agent application with a described behavior loop and tool/action output, not merely a keyword mention.",
+    "reasonLocalized": {
+      "en": "The README describes an applied cognitive architecture (Alix-Logomate) in which RWKV-7 G1 2.9B serves as the speech/distillation organ of an agentic 2D concept engine, driven by an iterative learn-and-verify loop: the README documents a three-turn cycle (open question emits a search request, auto-distillation writes canonically to a .mmap substrate, then offline 2-hop reasoning), an explicit tri-state verdict (PROUVE/REFUTE/OUVERT) to refuse hallucination, conversation commands (/web, /valider, /bruler, /enseigner), and a seven-turn live examination reporting bit-exact <OP_JSON> action emission and self-distillation. This clearly qualifies as an RWKV-based Agent application with a described behavior loop and tool/action output, not merely a keyword mention.",
+      "zh": "README 描述了一个应用型认知架构（Alix-Logomate），其中 RWKV-7 G1 2.9B 作为智能体 2D 概念引擎的言语/蒸馏器官，并配有明确的学习-验证闭环：README 记录了回合循环（开放问题发出检索请求→自动蒸馏规范化写入 .mmap 基底→离线两跳推理）、用于拒绝幻觉的三态判决（PROUVE/REFUTE/OUVERT）、交互命令（/web、/valider、/bruler、/enseigner），以及七回合实测中逐位精确输出 <OP_JSON> 动作与自蒸馏。这属于基于 RWKV 的智能体应用，具备明确的循环行为与动作输出，并非仅关键词提及。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "- **Boucle d'apprentissage infinie** : `Tour 1 (OUVERT + <CHERCHE>) → Tour 2 (Auto-Distillation 2D + Gravure .mmap 1 coup) → Tour 3 (Raisonnement hors-ligne, croisement horizontal A ↔ B, propagation 2-sauts)`."
+      },
+      {
+        "path": "README.md",
+        "quote": "Commandes interactives disponibles : `/trace`, `/mmap`, `/web on|off`, `/valider`, `/bruler`, `/enseigner`."
+      },
+      {
+        "path": "README.md",
+        "quote": "- **Action PC** : `<OP_JSON>{\"op\":\"read_file\",\"path\":\"C:/Users/Chris (v3)/budget #12.csv\"}</OP_JSON>` (bit-exact)"
+      },
+      {
+        "path": "README.md",
+        "quote": "- Verdict trivalent strict : `PROUVE` | `REFUTE` | `OUVERT` (refus d'halluciner)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/lawrence3699/rwkv7-decision-training",
+    "lastPushed": "2026-12-30T04:28:26Z",
+    "reviewedAt": "2026-12-30T10:52:28.665Z",
+    "commitSha": "74187033ef267f99383729c40c618be78402a8f9",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes training, evaluation and serving code for RWKV7-Decision decision models (single/multiple choice and scoring over a Jev-style /v1/systemone request shape). It is a model-training and inference pipeline, not an Agent application, Agent framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation; the Agent behavior described is limited to reading requests and producing decision answers.",
+    "reasonLocalized": {
+      "en": "The README describes training, evaluation and serving code for RWKV7-Decision decision models (single/multiple choice and scoring over a Jev-style /v1/systemone request shape). It is a model-training and inference pipeline, not an Agent application, Agent framework, host-integrated plugin, or a project focused on Agent tool-use training or evaluation; the Agent behavior described is limited to reading requests and producing decision answers.",
+      "zh": "该 README 描述的是 RWKV7-Decision 决策模型（单选、多选与打分，采用 Jev 风格 /v1/systemone 请求格式）的训练、评估与推理服务代码。它属于模型训练与推理流水线，而非 Agent 应用、Agent 框架、宿主集成插件，也不是专注于 Agent 工具使用训练或评估的项目；文中所述行为仅限于读取请求并输出决策答案。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Training, evaluation and release code of the **RWKV7-Decision** models: decision models (single choice, multiple\nchoice, scoring) built on the frozen or fine-tuned RWKV-7 \"G1l\" backbones, serving the Jev-style `/v1/systemone`\nrequest shape."
+      },
+      {
+        "path": "README.md",
+        "quote": "This repository is **code only**: no training data, no evaluation questions, no weights."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/SafewareTaiwan/OSS",
+    "lastPushed": "2026-12-30T02:00:25Z",
+    "reviewedAt": "2026-12-30T10:52:31.083Z",
+    "commitSha": "7c17b74d1fb0a8e52573b8b7ab3aca43898b1d31",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README explicitly states this project is not an agent framework, has no planner, scheduler, or tool loop, and is a standalone perpetual-text-generation demo unrelated to RWKV Agent applications. It focuses only on generative drive mechanics and rules itself out of Agent scope.",
+    "reasonLocalized": {
+      "en": "The README explicitly states this project is not an agent framework, has no planner, scheduler, or tool loop, and is a standalone perpetual-text-generation demo unrelated to RWKV Agent applications. It focuses only on generative drive mechanics and rules itself out of Agent scope.",
+      "zh": "README 明确说明该项目不是 Agent 框架，没有规划器、调度器或工具调用循环，只是一个独立的持续文本生成演示，与 RWKV Agent 应用无关。该项目仅聚焦生成驱动机制，并主动将自己排除在 Agent 范围之外。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Not an agent framework: no planner, no scheduler, no tool loop. The drive lives in the weights."
+      },
+      {
+        "path": "README.md",
+        "quote": "This engine is a “pure drive” module. As shown in the companion paper (§8), a drive module without a “clause-level ranking” interface will collapse into gibberish when coupled to a knowledge backbone. This repo focuses solely on the drive mechanics."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Cameron-Lyons/heme",
+    "lastPushed": "2026-12-30T01:49:19Z",
+    "reviewedAt": "2026-12-30T10:52:33.506Z",
+    "commitSha": "dcd82229b65b3b4f91b266cf5c7f2bb1a3aa73cd",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes Heme as a general tensor and neural-network library for Blood with autograd, training, optimizers, tokenizers, model loaders, GPU backends, and I/O codecs. Although it includes an RwkvBlock neural-network module among many model components, it documents no RWKV Agent application, agent framework, host-integrated plugin, or agent tool-use training/evaluation system. This is a general model-training library, which the inclusion criteria explicitly exclude.",
+    "reasonLocalized": {
+      "en": "The README describes Heme as a general tensor and neural-network library for Blood with autograd, training, optimizers, tokenizers, model loaders, GPU backends, and I/O codecs. Although it includes an RwkvBlock neural-network module among many model components, it documents no RWKV Agent application, agent framework, host-integrated plugin, or agent tool-use training/evaluation system. This is a general model-training library, which the inclusion criteria explicitly exclude.",
+      "zh": "README 将 Heme 描述为一个面向 Blood 的通用张量与神经网络库，提供自动微分、训练、优化器、分词器、模型加载器、GPU 后端和 I/O 编解码器。虽然它包含名为 RwkvBlock 的神经网络模块（众多模型组件之一），但并未描述任何 RWKV Agent 应用、Agent 框架、宿主集成插件或 Agent 工具使用训练/评估系统。这属于纳入标准明确排除的通用模型训练库。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "Heme is an MIT-licensed tensor and neural network library for\n[Blood](https://github.com/anomalyco/blood). Use eager tensors (and define-by-run\n`Tape` / `GpuTape` autograd) for interactive calculations, or record a `Graph`\nonce and reuse it for inference, reverse- and forward-mode differentiation,\ntraining, and model export."
+      },
+      {
+        "path": "README.md",
+        "quote": "`ResNet`, `VisionTransformer`, `MambaBlock`/`LinearAttention`/`RwkvBlock`, `DiTBlock`/`UNet2d`/DDPM/DDIM/Flow-Matching, `ClipModel`/`RoPE2d`"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/Aurnix/fireball",
+    "lastPushed": "2026-12-29T23:45:50Z",
+    "reviewedAt": "2026-12-30T10:52:35.959Z",
+    "commitSha": "cb6d813c00000d567d0f967fa4d2382ca48edb82",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes Fireball as an HF ARQ digital protocol/modem whose L4 semantic codec embeds a quantized HF-RWKV-INT8 model for lossless compression. It documents no Agent application, framework, host-integrated plugin, autonomous execution loop, or Agent tool-use training/evaluation; RWKV is used purely as a compression model within a radio protocol, so the project is outside the curated Agent scope.",
+    "reasonLocalized": {
+      "en": "The README describes Fireball as an HF ARQ digital protocol/modem whose L4 semantic codec embeds a quantized HF-RWKV-INT8 model for lossless compression. It documents no Agent application, framework, host-integrated plugin, autonomous execution loop, or Agent tool-use training/evaluation; RWKV is used purely as a compression model within a radio protocol, so the project is outside the curated Agent scope.",
+      "zh": "README 将 Fireball 描述为 HF ARQ 数字协议/调制解调器，其 L4 语义编解码器嵌入量化 HF-RWKV-INT8 模型用于无损压缩。文中未记录任何 Agent 应用、框架、宿主集成插件、自主执行循环或 Agent 工具使用训练/评估；RWKV 仅作为无线协议中的压缩模型使用，因此该项目不属于本次 Agent 收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "**Fireball** is an open-source, AI-powered HF connected-mode ARQ digital protocol designed to operate inside a standard **2.4 kHz SSB passband**"
+      },
+      {
+        "path": "README.md",
+        "quote": "**L4 — Deterministic Pure-Integer Semantic Codec (`src/hf_ai_modem/l4_codec/`):**"
+      },
+      {
+        "path": "README.md",
+        "quote": "`5.00M`-parameter (`4.87 MiB` pure INT8) **HF-RWKV-INT8** (`d=256, d_ff=512, L=6`) trained on a 681 MB balanced public corpus"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/AmmarBasha2011/apl-openvino_tokenizers",
+    "lastPushed": "2026-12-29T22:49:18Z",
+    "reviewedAt": "2026-12-30T10:52:38.480Z",
+    "commitSha": "4ebec5043746cd43776fc070f9f7be3278ea62c6",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes an APL-language wrapper library that exposes Arabic-named bindings for the Python openvino_tokenizers tokenizer package. It is a tokenizer API binding, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; RWKV appears only as a wrapped tokenizer function name (build_rwkv_tokenizer), which is a keyword mention rather than Agent functionality.",
+    "reasonLocalized": {
+      "en": "The README describes an APL-language wrapper library that exposes Arabic-named bindings for the Python openvino_tokenizers tokenizer package. It is a tokenizer API binding, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project; RWKV appears only as a wrapped tokenizer function name (build_rwkv_tokenizer), which is a keyword mention rather than Agent functionality.",
+      "zh": "该 README 描述的是一个 APL 语言包装库，为 Python 的 openvino_tokenizers 分词器包提供阿拉伯语命名的绑定。它属于分词器 API 绑定，不是 RWKV Agent 应用、框架、宿主集成插件，也不是 Agent 工具调用训练或评测项目；RWKV 仅作为被包装的分词器函数名（build_rwkv_tokenizer）出现，属于关键词提及而非 Agent 功能。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "مكتبة openvino_tokenizers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openvino_tokenizers`."
+      },
+      {
+        "path": "README.md",
+        "quote": "المكتبة بتلف حزمة Python اسمها `openvino_tokenizers`، فلازم تكون متسطبة:"
+      },
+      {
+        "path": "README.md",
+        "quote": "| `وبينفينو_توكينيزيرس_بويلد_توكينيزير_بويلد_روكف_توكينيزير` | `openvino_tokenizers.build_tokenizer.build_rwkv_tokenizer` | دالة |"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/AmmarBasha2011/apl-fschat",
+    "lastPushed": "2026-12-29T22:30:28Z",
+    "reviewedAt": "2026-12-30T10:52:40.894Z",
+    "commitSha": "67eeb21200a3c590123c8a1068e7216400e13deb",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes an APL-language wrapper that exposes Arabic-named aliases for functions and constants of the Python fastchat package. It is a localization/binding library, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. RWKV appears only as one enumerated SeparatorStyle constant among many unrelated entries.",
+    "reasonLocalized": {
+      "en": "The README describes an APL-language wrapper that exposes Arabic-named aliases for functions and constants of the Python fastchat package. It is a localization/binding library, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. RWKV appears only as one enumerated SeparatorStyle constant among many unrelated entries.",
+      "zh": "该 README 描述的是一个 APL 语言包装库，为 Python fastchat 包的函数和常量提供阿拉伯语命名别名。它是本地化/绑定库，而不是 RWKV Agent 应用、框架、宿主集成插件或 Agent 工具使用训练/评测项目。RWKV 仅作为众多无关条目中的一个 SeparatorStyle 常量出现。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "مكتبة fastchat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastchat`."
+      },
+      {
+        "path": "README.md",
+        "quote": "| `فاستشات_كونفيرساتيون_سيباراتور_ستيل_RWKV` | `fastchat.conversation.SeparatorStyle.RWKV` | ثابت |"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/AmmarBasha2011/apl-flash_linear_attention",
+    "lastPushed": "2026-12-29T22:29:35Z",
+    "reviewedAt": "2026-12-30T10:52:43.658Z",
+    "commitSha": "be3e0f2935fcb236365d6ccb9300b128cb4988a1",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes an APL (Arabic) language-binding library that wraps the Python `fla` (flash-linear-attention) package, mapping 2511 Arabic keywords to FLA functions/classes such as attention layers, activations, normalization, kernels, and loss functions. It is a model/layer-internals and kernel binding project, not an RWKV Agent application, framework, host plugin, or Agent tool-use training/evaluation project; RWKV appears only as wrapped layer classes (e.g., RWKV6/RWKV7 attention bindings), and no agentic behavior is described.",
+    "reasonLocalized": {
+      "en": "The README describes an APL (Arabic) language-binding library that wraps the Python `fla` (flash-linear-attention) package, mapping 2511 Arabic keywords to FLA functions/classes such as attention layers, activations, normalization, kernels, and loss functions. It is a model/layer-internals and kernel binding project, not an RWKV Agent application, framework, host plugin, or Agent tool-use training/evaluation project; RWKV appears only as wrapped layer classes (e.g., RWKV6/RWKV7 attention bindings), and no agentic behavior is described.",
+      "zh": "README 描述的是一个 APL（阿拉伯语）语言绑定库，用于包装 Python 的 `fla`（flash-linear-attention）包，将 2511 个阿拉伯语关键字映射到 FLA 的函数/类（注意力层、激活函数、归一化、内核与损失函数等）。这是模型/层内部实现与内核绑定项目，并非 RWKV Agent 应用、框架、宿主集成插件或 Agent 工具使用训练/评测项目；RWKV 仅作为被包装的层类出现（如 RWKV6/RWKV7 注意力绑定），且未描述任何智能体行为。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "كلمات عربية للغة APL تلف حزمة Python الحقيقية `fla`."
+      },
+      {
+        "path": "README.md",
+        "quote": "المكتبة بتلف حزمة Python اسمها `fla`، فلازم تكون متسطبة:"
+      },
+      {
+        "path": "README.md",
+        "quote": "`فلا_ليرس_روكف_6_RWKV_6_اتينتيون` | `fla.layers.rwkv6.RWKV6Attention` | دالة"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/AmmarBasha2011/apl-fla_core",
+    "lastPushed": "2026-12-29T22:29:25Z",
+    "reviewedAt": "2026-12-30T10:52:46.225Z",
+    "commitSha": "424810bda15bf6c8f9554b5b1f8c98d69c7d9fd7",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a library that wraps the Python `fla` package with 1870 Arabic-named bindings for functions and constants (activations, norms, convolutions, losses, Triton/CUDA/Gluon backends). It is an API-translation/wrapper utility, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. No agent behavior, execution loop, or RWKV-specific agent capability is documented.",
+    "reasonLocalized": {
+      "en": "The README describes a library that wraps the Python `fla` package with 1870 Arabic-named bindings for functions and constants (activations, norms, convolutions, losses, Triton/CUDA/Gluon backends). It is an API-translation/wrapper utility, not an RWKV Agent application, framework, host-integrated plugin, or Agent tool-use training/evaluation project. No agent behavior, execution loop, or RWKV-specific agent capability is documented.",
+      "zh": "该 README 描述的是一个用 1870 个阿拉伯语命名绑定包装 Python `fla` 包的库（激活函数、归一化、卷积、损失函数、Triton/CUDA/Gluon 后端等）。它是 API 翻译/包装工具，并非 RWKV Agent 应用、框架、宿主集成插件，也不属于 Agent 工具使用训练或评测项目。文档未描述任何 Agent 行为、执行循环或 RWKV 专属的 Agent 能力。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "مكتبة fla للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fla`."
+      },
+      {
+        "path": "README.md",
+        "quote": "**1870 عنصراً عربياً** (الدوال: 1492، الثوابت: 378)."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/tenstorrent/tt-awesome",
+    "lastPushed": "2026-12-30T06:48:20Z",
+    "reviewedAt": "2026-12-30T10:52:53.642Z",
+    "commitSha": "f389634ea3d731c05512feb6378951e4a1a93459",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The supplied README is a directory of Tenstorrent-ecosystem projects and tools, not an RWKV Agent application, framework, plugin, or Agent tool-use/evaluation project. A single listed entry (ttWKV7) is an RWKV-7 kernel demo and test bench for Wormhole, and other entries mention AI agents or skills, but the README itself does not describe an RWKV-based Agent with documented purpose and capabilities. The directory spans hardware kernels, compilers, inference servers, and models, and is outside the curatorial scope for RWKV Agent projects.",
+    "reasonLocalized": {
+      "en": "The supplied README is a directory of Tenstorrent-ecosystem projects and tools, not an RWKV Agent application, framework, plugin, or Agent tool-use/evaluation project. A single listed entry (ttWKV7) is an RWKV-7 kernel demo and test bench for Wormhole, and other entries mention AI agents or skills, but the README itself does not describe an RWKV-based Agent with documented purpose and capabilities. The directory spans hardware kernels, compilers, inference servers, and models, and is outside the curatorial scope for RWKV Agent projects.",
+      "zh": "提供的 README 是 Tenstorrent 生态项目与工具的目录，而不是 RWKV Agent 应用、框架、插件或 Agent 工具使用/评估项目。目录中仅有一个条目（ttWKV7）是面向 Wormhole 的 RWKV-7 内核演示与测试台，其他条目虽提到 AI agent 或技能，但 README 本身并未描述一个具备明确用途与能力的基于 RWKV 的 Agent。该目录涵盖硬件内核、编译器、推理服务器与模型，超出 RWKV Agent 项目的收录范围。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated directory of projects, tools, models, and research for Tenstorrent hardware — contributed by the community and our team."
+      },
+      {
+        "path": "README.md",
+        "quote": "A standalone tt-metal demo and test bench for the RWKV-7 (WKV7) state recurrence on Wormhole, built with a GGML backend in mind."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/kamui-kaito/fcitx5-mozkey-pure-builder",
+    "lastPushed": "2026-12-29T18:19:22Z",
+    "reviewedAt": "2026-12-30T10:52:56.362Z",
+    "commitSha": "69db6509ee6f732bb9cfe740ce75016f5db79aa4",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "The README describes a build and packaging script that compiles Mozkey with an Fcitx5 input-method addon and bundles Zenz/Nagamochi RWKV models plus Mitsume reranking workers. Those components are supporting local inference runtimes for input conversion and live correction, not an RWKV Agent application, framework, host-integrated agent plugin, or agent tool-use training/evaluation project. The document contains no described agent behavior or agent execution loop.",
+    "reasonLocalized": {
+      "en": "The README describes a build and packaging script that compiles Mozkey with an Fcitx5 input-method addon and bundles Zenz/Nagamochi RWKV models plus Mitsume reranking workers. Those components are supporting local inference runtimes for input conversion and live correction, not an RWKV Agent application, framework, host-integrated agent plugin, or agent tool-use training/evaluation project. The document contains no described agent behavior or agent execution loop.",
+      "zh": "README 描述的是一个构建与打包脚本，用于编译 Mozkey 及 Fcitx5 输入法插件，并捆绑 Zenz/Nagamochi 的 RWKV 模型和 Mitsume 重排 worker。这些组件是输入转换与实时修正所需的本地推理运行时，并非 RWKV Agent 应用、框架、宿主集成的 Agent 插件，也不是 Agent 工具使用训练或评估项目。文档未描述任何 Agent 行为或 Agent 执行循环。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "本家 `koyasi777/mozkey` をベースに、`soichi11208/fcitx5-mozkey` の Fcitx5 連携コードと独自の Fcitx5 タイマーコールバック実装を組み合わせ、**フル辞書生成・ネイティブ最適化・Zenz ローカル AI ランタイム同梱・`pacman` パッケージ化**までを全自動で行うビルドスクリプトです。"
+      },
+      {
+        "path": "README.md",
+        "quote": "従来の `zenz-v3.2-small-Q5_K_M.gguf` に代わる上流最新の `nagamochi-v1-stage2-Q5_K_M.gguf`（RWKV-7、約 79.3 MB）を `MOZC_TEST_NAGAMOCHI` 有効化と専用パッチにより Linux で動作させます"
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/nirry-dev/gguftok",
+    "lastPushed": "2026-12-29T17:52:47Z",
+    "reviewedAt": "2026-12-30T10:52:59.811Z",
+    "commitSha": "882f6c9dd4dbb082dc15a12a77e234d16b765c11",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "gguftok is a standalone tokenizer and context-packing utility that reads tokenizer metadata from a GGUF file to count tokens, encode text, and pack segments to a budget. The README explicitly states it is not an inference engine and stops after reading the header without loading weights; it describes no Agent behavior, tool use, loop, plugin, or Agent training/evaluation purpose. RWKV appears only as a tokenizer type reported as unsupported, which is a keyword mention rather than Agent relevance.",
+    "reasonLocalized": {
+      "en": "gguftok is a standalone tokenizer and context-packing utility that reads tokenizer metadata from a GGUF file to count tokens, encode text, and pack segments to a budget. The README explicitly states it is not an inference engine and stops after reading the header without loading weights; it describes no Agent behavior, tool use, loop, plugin, or Agent training/evaluation purpose. RWKV appears only as a tokenizer type reported as unsupported, which is a keyword mention rather than Agent relevance.",
+      "zh": "gguftok 是一个独立的 tokenizer 与上下文打包工具，它从 GGUF 文件读取 tokenizer 元数据以统计 token、编码文本并按预算打包片段。README 明确说明它不是推理引擎，只读取 header 即停止、不加载权重；文中没有描述任何 Agent 行为、工具使用、执行循环、插件，或 Agent 训练/评测用途。RWKV 仅作为被报告为不支持的 tokenizer 类型出现，属于关键词提及而非 Agent 相关性。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "**Count tokens and pack context straight from a GGUF model file.**"
+      },
+      {
+        "path": "README.md",
+        "quote": "- **Not an inference engine.** It reads the header and stops; it never loads\n  weights."
+      },
+      {
+        "path": "README.md",
+        "quote": "Other tokenizer types (WordPiece/BERT, T5, RWKV) are\nreported clearly as unsupported rather than guessed at."
+      }
+    ]
+  },
+  {
+    "repositoryUrl": "https://github.com/uhub/awesome-llm",
+    "lastPushed": "2026-12-29T15:58:31Z",
+    "reviewedAt": "2026-12-30T10:53:02.514Z",
+    "commitSha": "5da3112d7a2a55fdc8ddd9bbfa07987a6984eff6",
+    "reviewMethod": "readme",
+    "reviewStatus": "excluded",
+    "reason": "This repository is a curated directory of external LLM frameworks, libraries, tutorials, and papers, not itself an Agent application, framework, plugin, or tool-use training/evaluation project. The README only lists links and one-line descriptions of other projects; it documents no Agent behavior, execution loop, or Agent-focused capabilities of its own. Even the entries that mention RWKV (e.g., a from-scratch training tutorial) occur only as third-party links inside a general awesome-list, which is a keyword mention, not an Agent project being curated for RWKV Agent relevance.",
+    "reasonLocalized": {
+      "en": "This repository is a curated directory of external LLM frameworks, libraries, tutorials, and papers, not itself an Agent application, framework, plugin, or tool-use training/evaluation project. The README only lists links and one-line descriptions of other projects; it documents no Agent behavior, execution loop, or Agent-focused capabilities of its own. Even the entries that mention RWKV (e.g., a from-scratch training tutorial) occur only as third-party links inside a general awesome-list, which is a keyword mention, not an Agent project being curated for RWKV Agent relevance.",
+      "zh": "该仓库本身是一个收录外部 LLM 框架、库、教程和论文的目录清单，并非 Agent 应用、框架、插件，也不是面向 Agent 工具使用的训练或评测项目。README 仅罗列其他项目的链接与一句话简介，未描述任何自身的 Agent 行为、执行循环或聚焦 Agent 的能力。即便个别条目（如从零构建模型的教程）提到 RWKV，也只是通用 awesome 列表中的第三方链接，属于关键词提及，而非所收录的 RWKV Agent 相关项目。"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "quote": "A curated list of awesome LLM frameworks, libraries and software."
+      },
+      {
+        "path": "README.md",
+        "quote": "* [datawhalechina/llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) - 仅需Python基础，从0构建大语言模型；从0逐步构建GLM4\\Llama3\\RWKV6， 深入理解大模型原理"
+      }
+    ]
   }
 ]

@@ -1,5 +1,26 @@
 [
   {
+    "repositoryUrl": "https://github.com/datawhalechina/llms-from-scratch-cn",
+    "owner": "datawhalechina",
+    "name": "llms-from-scratch-cn",
+    "category": "training",
+    "summary": {
+      "en": "Chinese hands-on course for building GLM4, Llama 3, and RWKV-6 language models from scratch.",
+      "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
+    },
+    "lastUpdated": "2026-12-30T03:38:32Z",
+    "stars": 4497,
+    "watchers": 37,
+    "forks": 618,
+    "language": "Jupyter Notebook",
+    "license": "NOASSERTION",
+    "sourcePage": 1,
+    "projectType": {
+      "en": "RWKV research implementation",
+      "zh": "RWKV 研究实现"
+    }
+  },
+  {
     "repositoryUrl": "https://github.com/Alic-Li/rwkv_lightning_cuda",
     "owner": "Alic-Li",
     "name": "rwkv_lightning_cuda",
@@ -8,8 +29,8 @@
       "en": "The fastest pure C++ GPU runtime for RWKV — zero PyTorch, one-command deployment, CUDA/ROCm inference, quantization, state tuning & serving.🕊",
       "zh": "rwkv_lightning_cuda 提供 RWKV 模型推理、部署、运行时或服务支持。"
     },
-    "lastUpdated": "2026-12-29T08:50:49Z",
-    "stars": 19,
+    "lastUpdated": "2026-12-29T13:56:45Z",
+    "stars": 20,
     "watchers": 0,
     "forks": 6,
     "language": "C++",
@@ -177,7 +198,7 @@
       "zh": "面向 Android、iOS、Windows、macOS 与 Linux 的跨平台、本地优先 RWKV 聊天应用。"
     },
     "lastUpdated": "2026-12-18T03:07:13Z",
-    "stars": 143,
+    "stars": 144,
     "watchers": 3,
     "forks": 15,
     "language": "Dart",
@@ -345,7 +366,7 @@
       "zh": "集成 GPT-SoVITS 朗读的本地 RWKV 写作 Web 界面。"
     },
     "lastUpdated": "2026-11-12T12:56:29Z",
-    "stars": 63,
+    "stars": 64,
     "watchers": 2,
     "forks": 8,
     "language": "Python",
@@ -429,7 +450,7 @@
       "zh": "带桌面界面和 OpenAI 兼容 API 的 RWKV 自动化管理与启动工具。"
     },
     "lastUpdated": "2026-11-02T15:42:56Z",
-    "stars": 6515,
+    "stars": 6513,
     "watchers": 47,
     "forks": 595,
     "language": "TypeScript",
@@ -648,27 +669,6 @@
     "projectType": {
       "en": "Training and fine-tuning",
       "zh": "训练与微调"
-    }
-  },
-  {
-    "repositoryUrl": "https://github.com/datawhalechina/llms-from-scratch-cn",
-    "owner": "datawhalechina",
-    "name": "llms-from-scratch-cn",
-    "category": "training",
-    "summary": {
-      "en": "Chinese hands-on course for building GLM4, Llama 3, and RWKV-6 language models from scratch.",
-      "zh": "从零构建 GLM4、Llama 3 与 RWKV-6 的中文实践课程。"
-    },
-    "lastUpdated": "2026-09-17T03:01:54Z",
-    "stars": 4498,
-    "watchers": 37,
-    "forks": 617,
-    "language": "Jupyter Notebook",
-    "license": "NOASSERTION",
-    "sourcePage": 1,
-    "projectType": {
-      "en": "RWKV research implementation",
-      "zh": "RWKV 研究实现"
     }
   },
   {
@@ -1059,7 +1059,7 @@
       "zh": "用于本地运行 RWKV 语言模型的参考聊天与推理实现。"
     },
     "lastUpdated": "2026-07-19T19:09:29Z",
-    "stars": 9472,
+    "stars": 9471,
     "watchers": 91,
     "forks": 681,
     "language": "Python",
@@ -1164,7 +1164,7 @@
       "zh": "支持批量推理、动态扩缩容、CUDA 优化和 OpenAI 兼容 API 的 RWKV-7 服务框架。"
     },
     "lastUpdated": "2026-06-20T17:31:23Z",
-    "stars": 16,
+    "stars": 28,
     "watchers": 0,
     "forks": 0,
     "language": "Python",
@@ -2172,7 +2172,7 @@
       "zh": "使用 RWKV 中文预训练生成模型的小说写作应用。"
     },
     "lastUpdated": "2025-05-15T10:31:45Z",
-    "stars": 3961,
+    "stars": 3963,
     "watchers": 51,
     "forks": 564,
     "language": "Python",
@@ -2508,7 +2508,7 @@
       "zh": "支持知识库、多模型后端与私有化部署的本地优先大模型应用平台。"
     },
     "lastUpdated": "2025-01-23T12:55:35Z",
-    "stars": 6121,
+    "stars": 6120,
     "watchers": 77,
     "forks": 779,
     "language": "JavaScript",
