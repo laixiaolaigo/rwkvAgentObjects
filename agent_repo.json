@@ -1,24 +1,8 @@
 [
   {
-    "projectName": "terspike",
-    "repositoryUrl": "https://github.com/TT0518/terspike",
-    "lastUpdated": "2026-12-30T09:51:56Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "Alix-logomate-",
-    "repositoryUrl": "https://github.com/christianduguay37-eng/Alix-logomate-",
-    "lastUpdated": "2026-12-30T05:11:30Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "AI00-X",
-    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
-    "lastUpdated": "2026-12-30T10:41:33Z",
+    "projectName": "AI00-X-Dev",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X-Dev",
+    "lastUpdated": "2026-12-31T09:57:51Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -26,15 +10,31 @@
   {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-30T10:41:33Z",
+    "lastUpdated": "2026-12-31T09:57:51Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
   },
   {
+    "projectName": "dsh-rwkv-plugin",
+    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
+    "lastUpdated": "2026-12-31T09:28:06Z",
+    "stars": 4,
+    "forks": 3,
+    "watchers": 0
+  },
+  {
+    "projectName": "terspike",
+    "repositoryUrl": "https://github.com/TT0518/terspike",
+    "lastUpdated": "2026-12-31T08:53:54Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
     "projectName": "rsi-lab",
     "repositoryUrl": "https://github.com/OnixResearch/rsi-lab",
-    "lastUpdated": "2026-12-30T08:17:42Z",
+    "lastUpdated": "2026-12-31T07:39:33Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -42,31 +42,79 @@
   {
     "projectName": "stackC",
     "repositoryUrl": "https://github.com/qpwimblik/stackC",
-    "lastUpdated": "2026-12-30T07:52:25Z",
+    "lastUpdated": "2026-12-31T07:00:21Z",
     "stars": 2,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "Zefa77",
+    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
+    "lastUpdated": "2026-12-31T04:53:29Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI00-X",
+    "repositoryUrl": "https://github.com/cgisky1980/AI00-X",
+    "lastUpdated": "2026-12-31T03:56:43Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "AI-for-bilibili",
+    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
+    "lastUpdated": "2026-12-31T03:11:11Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "Alix-logomate-",
+    "repositoryUrl": "https://github.com/christianduguay37-eng/Alix-logomate-",
+    "lastUpdated": "2026-12-31T02:22:09Z",
+    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
     "projectName": "NextTransformer",
     "repositoryUrl": "https://github.com/Interactive-Active-AI/NextTransformer",
-    "lastUpdated": "2026-12-30T05:27:13Z",
-    "stars": 530,
+    "lastUpdated": "2026-12-31T01:25:03Z",
+    "stars": 531,
     "forks": 49,
     "watchers": 15
   },
   {
-    "projectName": "Cardinal",
-    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
-    "lastUpdated": "2026-12-29T21:33:07Z",
+    "projectName": "moirai",
+    "repositoryUrl": "https://github.com/skypepolus/moirai",
+    "lastUpdated": "2026-12-30T23:06:46Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
   {
-    "projectName": "moirai",
-    "repositoryUrl": "https://github.com/skypepolus/moirai",
-    "lastUpdated": "2026-12-29T19:39:08Z",
+    "projectName": "starbody-core",
+    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
+    "lastUpdated": "2026-12-30T22:07:42Z",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "Cardinal",
+    "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal",
+    "lastUpdated": "2026-12-30T15:12:14Z",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0
+  },
+  {
+    "projectName": "gooserag-path-reranker",
+    "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
+    "lastUpdated": "2026-12-30T12:14:24Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
@@ -88,14 +136,6 @@
     "watchers": 1
   },
   {
-    "projectName": "starbody-core",
-    "repositoryUrl": "https://github.com/cesarcastrodev/starbody-core",
-    "lastUpdated": "2026-12-29T14:58:53Z",
-    "stars": 1,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "sowcpp-main",
     "repositoryUrl": "https://github.com/tritueviet001/sowcpp-main",
     "lastUpdated": "2026-12-29T06:13:43Z",
@@ -104,26 +144,10 @@
     "watchers": 0
   },
   {
-    "projectName": "dsh-rwkv-plugin",
-    "repositoryUrl": "https://github.com/No-22-Github/dsh-rwkv-plugin",
-    "lastUpdated": "2026-12-29T06:00:39Z",
-    "stars": 4,
-    "forks": 3,
-    "watchers": 0
-  },
-  {
     "projectName": "CUA-RSI",
     "repositoryUrl": "https://github.com/cgisky1980/CUA-RSI",
     "lastUpdated": "2026-12-28T15:09:12Z",
     "stars": 3,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "AI-for-bilibili",
-    "repositoryUrl": "https://github.com/downc301-hue/AI-for-bilibili",
-    "lastUpdated": "2026-12-28T13:57:17Z",
-    "stars": 0,
     "forks": 0,
     "watchers": 0
   },
@@ -184,14 +208,6 @@
     "watchers": 0
   },
   {
-    "projectName": "gooserag-path-reranker",
-    "repositoryUrl": "https://github.com/Shutong-Hou/gooserag-path-reranker",
-    "lastUpdated": "2026-12-25T05:57:00Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
     "projectName": "memory-lab",
     "repositoryUrl": "https://github.com/OnixResearch/memory-lab",
     "lastUpdated": "2026-12-25T05:30:49Z",
@@ -211,14 +227,6 @@
     "projectName": "Cardinal1",
     "repositoryUrl": "https://github.com/SirCollins-Agency/Cardinal1",
     "lastUpdated": "2026-12-24T14:20:22Z",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0
-  },
-  {
-    "projectName": "Zefa77",
-    "repositoryUrl": "https://github.com/Zefa77/Zefa77",
-    "lastUpdated": "2026-12-23T23:15:49Z",
     "stars": 0,
     "forks": 0,
     "watchers": 0
